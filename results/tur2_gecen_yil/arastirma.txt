@@ -1,0 +1,18 @@
+ARAŞTIRMA · tur2_gecen_yil · 583 coin · 2024-12-07 00:00 → 2025-12-07 00:00 UTC · doğrulama başlangıcı 2025-08-07 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+R00 v3: hedef 3 ATR, 4s Lassron çıkışı: n=303152 öğr ort=-0.163% (top -29701.1) | doğr ort=-0.091% (top -10988.5) | bot -23.24 USD (öğr -10.88 / doğr -12.36), düşüş 25.06, artı ay 6/13
+F1 Lassron renk dönüşünde gir, ters dönüşte çık (long+short): n=16193 öğr ort=0.708% (top 6812.2) | doğr ort=-1.183% (top -7778.9) | bot -39.56 USD (öğr -17.49 / doğr -22.06), düşüş 46.01, artı ay 4/13
+F2 F1 sadece long: n=7182 öğr ort=-0.607% (top -2619.6) | doğr ort=-4.317% (top -12376.2) | bot -26.43 USD (öğr 2.53 / doğr -28.96), düşüş 50.16, artı ay 8/13
+F3 Lassron renk dönüşünde gir, renk bozulunca (sarı) çık (long+short): n=29858 öğr ort=0.545% (top 9418.0) | doğr ort=-0.812% (top -10214.9) | bot 0.11 USD (öğr 30.55 / doğr -30.44), düşüş 46.31, artı ay 6/13
+F4 F3 sadece long: n=10852 öğr ort=0.311% (top 2089.2) | doğr ort=-1.530% (top -6330.0) | bot 102.21 USD (öğr 151.53 / doğr -49.32), düşüş 64.86, artı ay 5/13
+D1 v3 dip sinyalinde gir, hedef yok, ters dönüşte çık (long+short): n=18167 öğr ort=-0.035% (top -389.3) | doğr ort=-1.218% (top -8755.2) | bot 7.43 USD (öğr 13.56 / doğr -6.13), düşüş 18.02, artı ay 5/13
+D2 D1 sadece long: n=8542 öğr ort=-1.149% (top -5941.9) | doğr ort=-3.959% (top -13336.9) | bot -85.75 USD (öğr -21.55 / doğr -64.20), düşüş 88.80, artı ay 2/13
+D3 v3 dip sinyalinde gir, hedef yok, renk bozulunca çık (long+short): n=33041 öğr ort=0.115% (top 2244.6) | doğr ort=-0.868% (top -11799.4) | bot -38.95 USD (öğr -4.25 / doğr -34.69), düşüş 53.39, artı ay 4/13
+D4 D3 sadece long: n=12904 öğr ort=-0.039% (top -309.9) | doğr ort=-1.274% (top -6276.6) | bot 5.90 USD (öğr 55.45 / doğr -49.55), düşüş 53.60, artı ay 7/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0

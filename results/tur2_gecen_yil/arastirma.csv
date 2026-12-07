@@ -1,0 +1,10 @@
+deneme,ad,kural,ogr_n,ogr_top,ogr_ort,dogr_n,dogr_top,dogr_ort,bot_alinan,bot_usd,bot_ogr_usd,bot_dogr_usd,bot_dusus_usd,bot_arti_ay,ay,likidasyon
+R00,v3: hedef 3 ATR, 4s Lassron çıkışı,filtresiz,181929,-29701.1,-0.163,121223,-10988.5,-0.091,2072,-23.24,-10.88,-12.36,25.06,6,13,0
+F1,Lassron renk dönüşünde gir, ters dönüşte çık (long+short),filtresiz,9617,6812.2,0.708,6576,-7778.9,-1.183,101,-39.56,-17.49,-22.06,46.01,4,13,1
+F2,F1 sadece long,filtresiz,4315,-2619.6,-0.607,2867,-12376.2,-4.317,162,-26.43,2.53,-28.96,50.16,8,13,0
+F3,Lassron renk dönüşünde gir, renk bozulunca (sarı) çık (long+short),filtresiz,17273,9418.0,0.545,12585,-10214.9,-0.812,429,0.11,30.55,-30.44,46.31,6,13,0
+F4,F3 sadece long,filtresiz,6716,2089.2,0.311,4136,-6330.0,-1.530,461,102.21,151.53,-49.32,64.86,5,13,0
+D1,v3 dip sinyalinde gir, hedef yok, ters dönüşte çık (long+short),filtresiz,10976,-389.3,-0.035,7191,-8755.2,-1.218,132,7.43,13.56,-6.13,18.02,5,13,0
+D2,D1 sadece long,filtresiz,5173,-5941.9,-1.149,3369,-13336.9,-3.959,169,-85.75,-21.55,-64.20,88.80,2,13,0
+D3,v3 dip sinyalinde gir, hedef yok, renk bozulunca çık (long+short),filtresiz,19448,2244.6,0.115,13593,-11799.4,-0.868,456,-38.95,-4.25,-34.69,53.39,4,13,0
+D4,D3 sadece long,filtresiz,7979,-309.9,-0.039,4925,-6276.6,-1.274,483,5.90,55.45,-49.55,53.60,7,13,0
