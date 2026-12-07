@@ -1,33 +1,58 @@
 {
-  "days": 365,
-  "shards": 16,
-  "mode": "research",
-  "tag": "arastirma_1",
-  "prices": false,
-  "topPerVariant": 12,
-  "minTrades": 2000,
-  "minShare": 0.01,
-  "minAvg": 0.02,
-  "variants": [
-    {"id": "R00", "name": "v3: hedef 3 ATR, 4s Lassron çıkışı"},
-    {"id": "R01", "name": "hedef 4,5 ATR", "tpMult": 1.5},
-    {"id": "R02", "name": "hedef 6 ATR", "tpMult": 2},
-    {"id": "R03", "name": "hedef 9 ATR", "tpMult": 3},
-    {"id": "R04", "name": "hedef 3 ATR, 1s Lassron çıkışı", "exitTf": "1h"},
-    {"id": "R05", "name": "hedef 4,5 ATR, 1s çıkış", "tpMult": 1.5, "exitTf": "1h"},
-    {"id": "R06", "name": "hedef 6 ATR, 1s çıkış", "tpMult": 2, "exitTf": "1h"},
-    {"id": "R07", "name": "hedef 9 ATR, 1s çıkış", "tpMult": 3, "exitTf": "1h"},
-    {"id": "R08", "name": "hedef 3 ATR, başa baş", "be": 0.5},
-    {"id": "R09", "name": "hedef 6 ATR, başa baş", "tpMult": 2, "be": 0.5},
-    {"id": "R10", "name": "hedef 9 ATR, başa baş", "tpMult": 3, "be": 0.5},
-    {"id": "R11", "name": "hedef 3 ATR, 1s çıkış, başa baş", "exitTf": "1h", "be": 0.5},
-    {"id": "R12", "name": "hedef 6 ATR, 1s çıkış, başa baş", "tpMult": 2, "exitTf": "1h", "be": 0.5},
-    {"id": "R13", "name": "hedef 9 ATR, 1s çıkış, başa baş", "tpMult": 3, "exitTf": "1h", "be": 0.5},
-    {"id": "R14", "name": "hedef 6 ATR, 24 saat süre stopu", "tpMult": 2, "timeH": 24},
-    {"id": "R15", "name": "hedef 6 ATR, 1s çıkış, 24 saat süre stopu", "tpMult": 2, "exitTf": "1h", "timeH": 24},
-    {"id": "R16", "name": "hedef 3 ATR, stop 3 x hedef", "cat": 3},
-    {"id": "R17", "name": "hedef 6 ATR, stop 2 x (3 ATR)", "tpMult": 2, "cat": 2},
-    {"id": "R18", "name": "hedef 9 ATR, 1s çıkış, stop 1,5 x (3 ATR)", "tpMult": 3, "exitTf": "1h", "cat": 1.5},
-    {"id": "R19", "name": "hedef 3 ATR, 12 saat süre stopu", "timeH": 12}
-  ]
+ "days": 365,
+ "shards": 16,
+ "mode": "research",
+ "prices": false,
+ "variants": [
+  {
+   "id": "R00",
+   "name": "v3: hedef 3 ATR, 4s Lassron çıkışı"
+  },
+  {
+   "id": "R03",
+   "name": "hedef 9 ATR, 4s Lassron çıkışı",
+   "tpMult": 3
+  }
+ ],
+ "rules": [
+  {
+   "variant": "R00",
+   "rule": "BTC rejimi işlem yönünde",
+   "parts": [
+    [
+     "btc",
+     ">",
+     0
+    ]
+   ]
+  },
+  {
+   "variant": "R03",
+   "rule": "BTC rejimi işlem yönünde",
+   "parts": [
+    [
+     "btc",
+     ">",
+     0
+    ]
+   ]
+  },
+  {
+   "variant": "R03",
+   "rule": "BTC rejimi işlem yönünde VE saat > 7 (UTC)",
+   "parts": [
+    [
+     "btc",
+     ">",
+     0
+    ],
+    [
+     "hour",
+     ">",
+     7
+    ]
+   ]
+  }
+ ],
+ "tag": "aday_bu_yil"
 }
