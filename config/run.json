@@ -62,5 +62,6 @@
   }
  ],
  "rules": [],
- "tag": "tur2_bu_yil"
+ "tag": "tur2_gecen_yil",
+ "end": "2025-12-07T00:00:00Z"
 }
