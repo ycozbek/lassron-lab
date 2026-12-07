@@ -201,8 +201,8 @@ var LAB = (function () {
     return { t: k4.t, c: c, diff: diff, mar: mar, reg: reg, ema99: et, atr: at, ageBull: ageBull, ageBear: ageBear, remain: remain };
   }
   // 1 dk mumun açılış zamanı için KAPANMIŞ son 4H mumunun indeksi
-  function htfIndexer(t4) {
-    var H4 = 4 * 3600000, n = t4.length, ptr = 0;
+  function htfIndexer(t4, barMs) {
+    var H4 = barMs || 4 * 3600000, n = t4.length, ptr = 0;
     return function (t1) {
       while (ptr + 1 < n && t4[ptr + 1] <= t1) ptr++;
       // ptr: t1'i içeren (veya t1'den önceki son) 4H mum; kapanmış olan ptr-1
@@ -217,6 +217,7 @@ var LAB = (function () {
   function simulate(d, pre, V, segCut) {
     var N = d.c.length, trades = [], pos = 0, ep = 0, et = 0, tp = 0, sl = NaN_, eIdx = -1, entryFeat = null;
     var pend = 0, pendTP = 0, pendSL = NaN_, pendFeat = null, pendClose = false, mae = 0, mfe = 0;
+    var tpM = V.tpMult || 1, beF = V.be || 0, beSet = false, dist = 0, pendDist = 0, use1h = V.exitTf === '1h' && pre.reg1h;
     function close(i, px, reason) {
       var ret = pos === 1 ? (px - ep) / ep : (ep - px) / ep;
       trades.push({ v: V.id, side: pos === 1 ? 'L' : 'S', et: et, ep: ep, xt: d.t[i], xp: px, reason: reason,
@@ -230,7 +231,7 @@ var LAB = (function () {
       pendClose = false;
       if (pend !== 0) {
         if (pos !== 0 && pos !== pend) close(i, O, 'Ters sinyal');
-        if (pos === 0) { pos = pend; ep = O; et = d.t[i]; tp = pendTP; sl = pendSL; eIdx = i; entryFeat = pendFeat; mae = 0; mfe = 0; }
+        if (pos === 0) { pos = pend; ep = O; et = d.t[i]; tp = pendTP; sl = pendSL; eIdx = i; entryFeat = pendFeat; mae = 0; mfe = 0; beSet = false; dist = pendDist; }
         pend = 0;
       }
       // 2) mum içi çıkışlar (TP limit, stop)
@@ -243,24 +244,26 @@ var LAB = (function () {
           var tpFirst;
           if (tpHit && slHit) tpFirst = pos === 1 ? hiFirst : !hiFirst; else tpFirst = tpHit;
           if (tpFirst) close(i, pos === 1 ? (O >= tp ? O : tp) : (O <= tp ? O : tp), 'TP');
-          else close(i, pos === 1 ? (O <= sl ? O : sl) : (O >= sl ? O : sl), 'Felaket stopu');
+          else close(i, pos === 1 ? (O <= sl ? O : sl) : (O >= sl ? O : sl), beSet ? 'Başa baş stop' : 'Felaket stopu');
         }
+        // başa baş: fiyat hedef mesafesinin beF katı kadar lehe gidince stop giriş fiyatına çekilir (sonraki mumdan itibaren)
+        if (pos !== 0 && beF > 0 && !beSet && mfe * ep >= beF * dist) { beSet = true; sl = pos === 1 ? (sl === sl ? Math.max(sl, ep) : ep) : (sl === sl ? Math.min(sl, ep) : ep); }
       }
       // 3) mum kapanışında kararlar
       var k = pre.k[i];
       var longSig = pre.long[i] === 1 && V.side !== 'S' && (!V.spread || pre.slope[i] > 0);
       var shortSig = pre.short[i] === 1 && V.side !== 'L' && (!V.spread || pre.slope[i] < 0);
       if (pos === 1) {
-        var exitL = V.neutral ? pre.reg[i] !== 1 : pre.reg[i] === -1;
-        if (exitL && !shortSig) pendClose = V.neutral && pre.reg[i] === 0 ? 'Lassron nötr' : 'Lassron dönüş';
+        var exitL = V.neutral ? pre.reg[i] !== 1 : pre.reg[i] === -1, ex1L = use1h && pre.reg1h[i] === -1;
+        if ((exitL || ex1L) && !shortSig) pendClose = exitL ? (V.neutral && pre.reg[i] === 0 ? 'Lassron nötr' : 'Lassron dönüş') : '1s Lassron dönüş';
         if (!pendClose && V.timeH > 0 && d.t[i] - et >= V.timeH * 3600000) pendClose = 'Süre stopu';
       } else if (pos === -1) {
-        var exitS = V.neutral ? pre.reg[i] !== -1 : pre.reg[i] === 1;
-        if (exitS && !longSig) pendClose = V.neutral && pre.reg[i] === 0 ? 'Lassron nötr' : 'Lassron dönüş';
+        var exitS = V.neutral ? pre.reg[i] !== -1 : pre.reg[i] === 1, ex1S = use1h && pre.reg1h[i] === 1;
+        if ((exitS || ex1S) && !longSig) pendClose = exitS ? (V.neutral && pre.reg[i] === 0 ? 'Lassron nötr' : 'Lassron dönüş') : '1s Lassron dönüş';
         if (!pendClose && V.timeH > 0 && d.t[i] - et >= V.timeH * 3600000) pendClose = 'Süre stopu';
       }
-      if (longSig && pos <= 0) { pend = 1; pendTP = C + pre.tpDist[i]; pendSL = V.cat > 0 ? C - pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
-      else if (shortSig && pos >= 0) { pend = -1; pendTP = C - pre.tpDist[i]; pendSL = V.cat > 0 ? C + pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
+      if (longSig && pos <= 0) { pend = 1; pendDist = pre.tpDist[i] * tpM; pendTP = C + pendDist; pendSL = V.cat > 0 ? C - pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
+      else if (shortSig && pos >= 0) { pend = -1; pendDist = pre.tpDist[i] * tpM; pendTP = C - pendDist; pendSL = V.cat > 0 ? C + pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
       if (pend !== 0 && pendClose) pendClose = false; // ters sinyal varsa kapanışı giriş emri yapar
     }
     if (pos !== 0) close(N - 1, d.c[N - 1], 'Açık (dönem sonu)');
@@ -285,14 +288,18 @@ var LAB = (function () {
     { id: 'V8', name: 'Sadece short', neutral: false, spread: false, timeH: 0, cat: 0, side: 'S' }
   ];
 
-  function runCoin(sym, m1, k4, btc, opt) {
+  function runCoin(sym, m1, k4, btc, opt, k1h) {
     var cfg = opt || DEFAULT, N = m1.c.length, i;
     var hm = htfModel(k4, cfg.htf), idx = htfIndexer(hm.t);
     var bIdx = btc ? htfIndexer(btc.t) : null;
     var di = divIndicators(m1.o, m1.h, m1.l, m1.c, m1.v);
     var dv = divergenceCounts(m1.c, di.list, cfg.div);
     var a1 = atr(m1.h, m1.l, m1.c, cfg.atrLen);
-    var pre = { k: new Int32Array(N), reg: new Int8Array(N), long: new Uint8Array(N), short: new Uint8Array(N), slope: new Float64Array(N), tpDist: new Float64Array(N) };
+    var pre = { k: new Int32Array(N), reg: new Int8Array(N), long: new Uint8Array(N), short: new Uint8Array(N), slope: new Float64Array(N), tpDist: new Float64Array(N), reg1h: null };
+    if (k1h && k1h.c.length > 100) {
+      var h1 = htfModel(k1h, cfg.htf), i1 = htfIndexer(h1.t, 3600000); pre.reg1h = new Int8Array(N);
+      for (var q1 = 0; q1 < N; q1++) { var kk = i1(m1.t[q1]); pre.reg1h[q1] = kk >= 0 ? h1.reg[kk] : 0; }
+    }
     var dayOpen = NaN_, dayStart = -1, DAY = 86400000;
     var feats = new Array(N);
     for (i = 0; i < N; i++) {

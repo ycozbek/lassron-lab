@@ -73,7 +73,7 @@ async function pool(items, k, fn) {
 
 // Bir coinin [from, to) aralığındaki mumları: tam aylar aylık zip'ten, yarım ay ve eksik aylar günlük zip'ten.
 async function klines(sym, interval, from, to, conc = 6) {
-  const barMs = interval === '1m' ? MIN : H4;
+  const barMs = interval === '1m' ? MIN : interval === '1h' ? 3600000 : H4;
   const cur = Date.UTC(new Date(to).getUTCFullYear(), new Date(to).getUTCMonth(), 1);
   const jobs = [];
   for (const mm of monthsBetween(from, to)) {

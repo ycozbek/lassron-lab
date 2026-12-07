@@ -23,6 +23,7 @@ const files = walk(WORK);
 const planFile = files.find(f => path.basename(f) === 'plan.json');
 const plan = planFile ? JSON.parse(fs.readFileSync(planFile, 'utf8')) : null;
 const status = { created: new Date().toISOString(), plan: plan ? { start: plan.start && iso(plan.start), end: plan.end && iso(plan.end), syms: plan.syms && plan.syms.length, method: plan.method, archiveOk: plan.archiveOk, shards: plan.shards, log: plan.log, error: plan.error } : 'plan yok', shards: [] };
+if (plan && plan.cfg && plan.cfg.mode === 'research') { require('./research.js')(files, plan, RES); process.exit(0); }
 if (!plan || plan.error || !plan.syms) { fs.writeFileSync(path.join(RES, 'durum.json'), JSON.stringify(status, null, 1)); console.log('plan yok/hatalı'); process.exit(0); }
 
 // ---------- parçaları yükle ----------

@@ -68,7 +68,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: work
-      - run: node --max-old-space-size=12000 lab/analyze.js work results || echo "analiz hatası" > results_hata.txt
+      - run: node --max-old-space-size=6000 lab/analyze.js work results || echo "analiz hatası" > results_hata.txt
       - name: Sonuçları dala yaz
         run: |
           mkdir -p results

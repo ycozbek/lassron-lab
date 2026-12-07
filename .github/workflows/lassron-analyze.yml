@@ -27,7 +27,7 @@ jobs:
           run-id: ${{ steps.cfg.outputs.run_id }}
           github-token: ${{ github.token }}
       - if: steps.cfg.outputs.run_id != '0'
-        run: node --max-old-space-size=12000 lab/analyze.js work results
+        run: node --max-old-space-size=6000 lab/analyze.js work results
       - name: Sonuçları dala yaz
         if: steps.cfg.outputs.run_id != '0'
         run: |

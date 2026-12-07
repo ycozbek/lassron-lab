@@ -10,9 +10,13 @@ const K = +process.argv[2];
 const plan = JSON.parse(fs.readFileSync(process.env.PLAN || 'work/plan.json', 'utf8'));
 const OUT = process.env.OUT || 'work/out';
 fs.mkdirSync(OUT, { recursive: true });
+// Araştırma çalıştırmasında denemeler ayar dosyasından gelir
+if (plan.cfg && Array.isArray(plan.cfg.variants)) { LAB.VARIANTS.length = 0; for (const V of plan.cfg.variants) LAB.VARIANTS.push(Object.assign({ neutral: false, spread: false, timeH: 0, cat: 0, side: 'B' }, V)); }
+const NEED1H = LAB.VARIANTS.some(V => V.exitTf === '1h');
+const PRICES = !(plan.cfg && plan.cfg.prices === false);
 const FK = ['age', 'remain', 'spread', 'slope', 'ema99', 'rsi', 'utc', 'atr1', 'atr4', 'btc', 'hour'];
 const VIDX = Object.fromEntries(LAB.VARIANTS.map((V, i) => [V.id, i]));
-const REASONS = ['TP', 'Lassron dönüş', 'Lassron nötr', 'Ters sinyal', 'Süre stopu', 'Felaket stopu', 'Açık (dönem sonu)'];
+const REASONS = ['TP', 'Lassron dönüş', 'Lassron nötr', 'Ters sinyal', 'Süre stopu', 'Felaket stopu', 'Açık (dönem sonu)', 'Başa baş stop', '1s Lassron dönüş'];
 const RIDX = Object.fromEntries(REASONS.map((r, i) => [r, i]));
 
 const T = { coin: [], v: [], side: [], rsn: [], et: [], xt: [], ep: [], xp: [], ret: [], fund: [], mae: [], mfe: [], feat: [] };
@@ -42,7 +46,8 @@ function fundingFor(t, F) {
       const m1 = await C.klines(sym, '1m', plan.start, plan.end);
       if (m1.c.length < 3 * 1440) { skipped.push(sym + ': 1 dakikalık veri 3 günden az'); return; }
       const F = await C.funding(sym, m1.t[0], plan.end);
-      const r = LAB.runCoin(sym, m1, k4, btc, LAB.DEFAULT);
+      const k1h = NEED1H ? await C.klines(sym, '1h', plan.start - 600 * 3600000, plan.end) : null;
+      const r = LAB.runCoin(sym, m1, k4, btc, LAB.DEFAULT, k1h);
       const ci = coins.length; coins.push(sym);
       const fmap = new Map();
       for (const t of r.trades) {
@@ -67,14 +72,15 @@ function fundingFor(t, F) {
 
   const cols = {
     coin: Uint16Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), rsn: Uint8Array.from(T.rsn),
-    et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ep: Float64Array.from(T.ep), xp: Float64Array.from(T.xp),
-    ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), mfe: Float32Array.from(T.mfe), feat: Int32Array.from(T.feat),
+    et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt),
+    ...(PRICES ? { ep: Float64Array.from(T.ep), xp: Float64Array.from(T.xp), mfe: Float32Array.from(T.mfe) } : {}),
+    ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), feat: Int32Array.from(T.feat),
     feats: Float32Array.from(FEAT.flat())
   };
   const meta = []; const bufs = []; let off = 0;
   for (const [name, arr] of Object.entries(cols)) { const b = Buffer.from(arr.buffer, arr.byteOffset, arr.byteLength); meta.push({ name, type: arr.constructor.name, off, len: arr.length }); bufs.push(b); off += b.length; }
   fs.writeFileSync(`${OUT}/shard_${K}.bin.gz`, zlib.gzipSync(Buffer.concat(bufs), { level: 6 }));
-  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info, skipped, featKeys: FK, stats: C.stats, sec: Math.round((Date.now() - t0) / 1000) }));
+  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info, skipped, featKeys: FK, variants: LAB.VARIANTS.map(V => V.id), reasons: REASONS, stats: C.stats, sec: Math.round((Date.now() - t0) / 1000) }));
   console.log(`[${K}] bitti: ${coins.length} coin, ${skipped.length} atlandı, ${T.coin.length} işlem, ${(C.stats.bytes / 1048576).toFixed(0)} MB, ${Math.round((Date.now() - t0) / 60000)} dk`);
 })().catch(e => {
   fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, error: String(e && e.stack || e), coins, skipped }));
