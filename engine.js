@@ -251,8 +251,9 @@ var LAB = (function () {
       }
       // 3) mum kapanışında kararlar
       var k = pre.k[i];
-      var longSig = pre.long[i] === 1 && V.side !== 'S' && (!V.spread || pre.slope[i] > 0);
-      var shortSig = pre.short[i] === 1 && V.side !== 'L' && (!V.spread || pre.slope[i] < 0);
+      var flipE = V.entry === 'flip';
+      var longSig = (flipE ? pre.flipL[i] === 1 : pre.long[i] === 1) && V.side !== 'S' && (!V.spread || pre.slope[i] > 0);
+      var shortSig = (flipE ? pre.flipS[i] === 1 : pre.short[i] === 1) && V.side !== 'L' && (!V.spread || pre.slope[i] < 0);
       if (pos === 1) {
         var exitL = V.neutral ? pre.reg[i] !== 1 : pre.reg[i] === -1, ex1L = use1h && pre.reg1h[i] === -1;
         if ((exitL || ex1L) && !shortSig) pendClose = exitL ? (V.neutral && pre.reg[i] === 0 ? 'Lassron nötr' : 'Lassron dönüş') : '1s Lassron dönüş';
@@ -262,8 +263,8 @@ var LAB = (function () {
         if ((exitS || ex1S) && !longSig) pendClose = exitS ? (V.neutral && pre.reg[i] === 0 ? 'Lassron nötr' : 'Lassron dönüş') : '1s Lassron dönüş';
         if (!pendClose && V.timeH > 0 && d.t[i] - et >= V.timeH * 3600000) pendClose = 'Süre stopu';
       }
-      if (longSig && pos <= 0) { pend = 1; pendDist = pre.tpDist[i] * tpM; pendTP = C + pendDist; pendSL = V.cat > 0 ? C - pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
-      else if (shortSig && pos >= 0) { pend = -1; pendDist = pre.tpDist[i] * tpM; pendTP = C - pendDist; pendSL = V.cat > 0 ? C + pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
+      if (longSig && pos <= 0) { pend = 1; pendDist = pre.tpDist[i] * tpM; pendTP = V.noTP ? NaN_ : C + pendDist; pendSL = V.cat > 0 ? C - pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
+      else if (shortSig && pos >= 0) { pend = -1; pendDist = pre.tpDist[i] * tpM; pendTP = V.noTP ? NaN_ : C - pendDist; pendSL = V.cat > 0 ? C + pre.tpDist[i] * V.cat : NaN_; pendFeat = i; }
       if (pend !== 0 && pendClose) pendClose = false; // ters sinyal varsa kapanışı giriş emri yapar
     }
     if (pos !== 0) close(N - 1, d.c[N - 1], 'Açık (dönem sonu)');
@@ -295,7 +296,7 @@ var LAB = (function () {
     var di = divIndicators(m1.o, m1.h, m1.l, m1.c, m1.v);
     var dv = divergenceCounts(m1.c, di.list, cfg.div);
     var a1 = atr(m1.h, m1.l, m1.c, cfg.atrLen);
-    var pre = { k: new Int32Array(N), reg: new Int8Array(N), long: new Uint8Array(N), short: new Uint8Array(N), slope: new Float64Array(N), tpDist: new Float64Array(N), reg1h: null };
+    var pre = { k: new Int32Array(N), reg: new Int8Array(N), long: new Uint8Array(N), short: new Uint8Array(N), slope: new Float64Array(N), tpDist: new Float64Array(N), reg1h: null, flipL: new Uint8Array(N), flipS: new Uint8Array(N) };
     if (k1h && k1h.c.length > 100) {
       var h1 = htfModel(k1h, cfg.htf), i1 = htfIndexer(h1.t, 3600000); pre.reg1h = new Int8Array(N);
       for (var q1 = 0; q1 < N; q1++) { var kk = i1(m1.t[q1]); pre.reg1h[q1] = kk >= 0 ? h1.reg[kk] : 0; }
@@ -316,7 +317,11 @@ var LAB = (function () {
       var r = di.rsi[i];
       if (reg === 1 && hm.c[k] > hm.ema99[k] && r < cfg.rsiLong && dv.bull[i] && utcL && a1[i] === a1[i]) pre.long[i] = 1;
       if (reg === -1 && hm.c[k] < hm.ema99[k] && r > cfg.rsiShort && dv.bear[i] && utcS && a1[i] === a1[i]) pre.short[i] = 1;
-      if (pre.long[i] || pre.short[i]) {
+      if (i > 0 && k !== pre.k[i - 1] && k >= 1 && a1[i] === a1[i]) {
+        if (reg === 1 && hm.reg[k - 1] !== 1 && hm.c[k] > hm.ema99[k]) pre.flipL[i] = 1;
+        if (reg === -1 && hm.reg[k - 1] !== -1 && hm.c[k] < hm.ema99[k]) pre.flipS[i] = 1;
+      }
+      if (pre.long[i] || pre.short[i] || pre.flipL[i] || pre.flipS[i]) {
         var bk = bIdx ? bIdx(t) : -1;
         feats[i] = {
           age: reg === 1 ? hm.ageBull[k] : hm.ageBear[k],
