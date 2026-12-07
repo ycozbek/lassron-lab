@@ -339,7 +339,7 @@ var LAB = (function () {
     var all = [];
     for (var vi = 0; vi < VARIANTS.length; vi++) {
       var tr = simulate(m1, pre, VARIANTS[vi], segCut);
-      for (var q = 0; q < tr.length; q++) { tr[q].sym = sym; tr[q].f = feats[tr[q].f] || null; all.push(tr[q]); }
+      for (var q = 0; q < tr.length; q++) { tr[q].sym = sym; tr[q].sig = tr[q].f; tr[q].f = feats[tr[q].f] || null; all.push(tr[q]); }
     }
     return { trades: all, signals: { long: sumU(pre.long), short: sumU(pre.short) }, bars: N };
   }

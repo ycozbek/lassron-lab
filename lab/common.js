@@ -38,10 +38,10 @@ function unzipFirst(buf) {
 }
 
 // Büyüyebilen mum dizisi
-const COLS = ['t', 'o', 'h', 'l', 'c', 'v'];
+const COLS = ['t', 'o', 'h', 'l', 'c', 'v', 'q', 'cnt', 'tb'];
 function builder(cap) { cap = Math.max(16, cap | 0); const b = { n: 0, cap }; for (const k of COLS) b[k] = new Float64Array(cap); return b; }
 function grow(b, need) { let c = b.cap; while (c < need) c *= 2; if (c === b.cap) return; for (const k of COLS) { const a = new Float64Array(c); a.set(b[k].subarray(0, b.n)); b[k] = a; } b.cap = c; }
-function push(b, t, o, h, l, c, v) { if (b.n >= b.cap) grow(b, b.n + 1); const i = b.n++; b.t[i] = t; b.o[i] = o; b.h[i] = h; b.l[i] = l; b.c[i] = c; b.v[i] = v; }
+function push(b, t, o, h, l, c, v, q, n, tb) { if (b.n >= b.cap) grow(b, b.n + 1); const i = b.n++; b.t[i] = t; b.o[i] = o; b.h[i] = h; b.l[i] = l; b.c[i] = c; b.v[i] = v; b.q[i] = q || 0; b.cnt[i] = n || 0; b.tb[i] = tb || 0; }
 function done(b) { const o = {}; for (const k of COLS) o[k] = b[k].subarray(0, b.n); return o; }
 
 // Arşiv CSV'sini ekle: [from, to) aralığındaki kapanmış mumlar, artan zaman sırasıyla.
@@ -51,9 +51,9 @@ function addCsv(b, csvBuf, from, to, barMs) {
     let e = txt.indexOf('\n', pos); if (e < 0) e = L;
     const c0 = txt.charCodeAt(pos);
     if (c0 >= 48 && c0 <= 57) {
-      const f = txt.slice(pos, e).split(',', 6);
+      const f = txt.slice(pos, e).split(',', 10);
       let t = +f[0]; if (t > 1e14) t = Math.floor(t / 1000);
-      if (t >= from && t + barMs <= to && (!b.n || t > b.t[b.n - 1])) push(b, t, +f[1], +f[2], +f[3], +f[4], +f[5]);
+      if (t >= from && t + barMs <= to && (!b.n || t > b.t[b.n - 1])) push(b, t, +f[1], +f[2], +f[3], +f[4], +f[5], +f[7], +f[8], +f[9]);
     }
     pos = e + 1;
   }
