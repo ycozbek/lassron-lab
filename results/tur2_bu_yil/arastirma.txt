@@ -1,0 +1,18 @@
+ARAŞTIRMA · tur2_bu_yil · 887 coin · 2025-12-07 00:00 → 2026-12-07 00:00 UTC · doğrulama başlangıcı 2026-08-07 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+R00 v3: hedef 3 ATR, 4s Lassron çıkışı: n=483927 öğr ort=-0.077% (top -21375.5) | doğr ort=-0.074% (top -15257.5) | bot -53.04 USD (öğr -43.84 / doğr -9.20), düşüş 57.25, artı ay 2/13
+F1 Lassron renk dönüşünde gir, ters dönüşte çık (long+short): n=22737 öğr ort=-0.555% (top -7906.6) | doğr ort=1.282% (top 10889.5) | bot 79.87 USD (öğr -9.63 / doğr 89.50), düşüş 26.80, artı ay 8/13
+F2 F1 sadece long: n=10481 öğr ort=-1.083% (top -7159.1) | doğr ort=0.199% (top 771.6) | bot 1.88 USD (öğr 8.94 / doğr -7.06), düşüş 61.34, artı ay 4/13
+F3 Lassron renk dönüşünde gir, renk bozulunca (sarı) çık (long+short): n=43820 öğr ort=-0.408% (top -11084.9) | doğr ort=0.271% (top 4527.7) | bot 9.69 USD (öğr 15.18 / doğr -5.49), düşüş 39.25, artı ay 7/13
+F4 F3 sadece long: n=17564 öğr ort=-0.693% (top -7632.4) | doğr ort=0.399% (top 2612.8) | bot 12.04 USD (öğr -48.74 / doğr 60.78), düşüş 70.20, artı ay 7/13
+D1 v3 dip sinyalinde gir, hedef yok, ters dönüşte çık (long+short): n=25001 öğr ort=-0.512% (top -7966.3) | doğr ort=0.933% (top 8798.0) | bot 1.92 USD (öğr -0.67 / doğr 2.59), düşüş 14.57, artı ay 5/13
+D2 D1 sadece long: n=11842 öğr ort=-0.987% (top -7343.7) | doğr ort=-0.144% (top -634.9) | bot -50.93 USD (öğr -39.13 / doğr -11.81), düşüş 55.24, artı ay 4/13
+D3 v3 dip sinyalinde gir, hedef yok, renk bozulunca çık (long+short): n=47527 öğr ort=-0.353% (top -10354.4) | doğr ort=0.155% (top 2823.1) | bot 16.66 USD (öğr -5.86 / doğr 22.52), düşüş 16.42, artı ay 8/13
+D4 D3 sadece long: n=19593 öğr ort=-0.569% (top -6966.1) | doğr ort=0.273% (top 2006.3) | bot -78.56 USD (öğr -60.14 / doğr -18.42), düşüş 81.64, artı ay 3/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
