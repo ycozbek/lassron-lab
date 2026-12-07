@@ -7,61 +7,25 @@
   {
    "id": "R00",
    "name": "v3: hedef 3 ATR, 4s Lassron çıkışı"
-  },
-  {
-   "id": "F1",
-   "name": "Lassron renk dönüşünde gir, ters dönüşte çık (long+short)",
-   "entry": "flip",
-   "noTP": true
-  },
-  {
-   "id": "F2",
-   "name": "F1 sadece long",
-   "entry": "flip",
-   "noTP": true,
-   "side": "L"
-  },
-  {
-   "id": "F3",
-   "name": "Lassron renk dönüşünde gir, renk bozulunca (sarı) çık (long+short)",
-   "entry": "flip",
-   "noTP": true,
-   "neutral": true
-  },
-  {
-   "id": "F4",
-   "name": "F3 sadece long",
-   "entry": "flip",
-   "noTP": true,
-   "neutral": true,
-   "side": "L"
-  },
-  {
-   "id": "D1",
-   "name": "v3 dip sinyalinde gir, hedef yok, ters dönüşte çık (long+short)",
-   "noTP": true
-  },
-  {
-   "id": "D2",
-   "name": "D1 sadece long",
-   "noTP": true,
-   "side": "L"
-  },
-  {
-   "id": "D3",
-   "name": "v3 dip sinyalinde gir, hedef yok, renk bozulunca çık (long+short)",
-   "noTP": true,
-   "neutral": true
-  },
-  {
-   "id": "D4",
-   "name": "D3 sadece long",
-   "noTP": true,
-   "neutral": true,
-   "side": "L"
   }
  ],
- "rules": [],
- "tag": "tur2_gecen_yil",
- "end": "2025-12-07T00:00:00Z"
+ "rules": [
+  {
+   "variant": "R00",
+   "rule": "UTC açılışından düşüş %9'dan fazla VE 1 dk ATR %0,9 altı",
+   "parts": [
+    [
+     "utc",
+     "<=",
+     -8.996
+    ],
+    [
+     "atr1",
+     "<=",
+     0.899
+    ]
+   ]
+  }
+ ],
+ "tag": "aday2_bu_yil"
 }
