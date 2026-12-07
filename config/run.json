@@ -1,0 +1,5 @@
+{
+  "days": 365,
+  "shards": 16,
+  "not": "Bu dosya değişip bu dala gönderildiğinde test baştan çalışır."
+}

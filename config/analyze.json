@@ -1,0 +1,9 @@
+{
+  "run_id": 0,
+  "slots": 3,
+  "usd": 10,
+  "leverage": 1,
+  "export_v0": true,
+  "export_all": true,
+  "not": "run_id doldurulup gönderilirse o çalışmanın verisiyle sadece analiz tekrarlanır."
+}

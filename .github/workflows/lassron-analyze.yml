@@ -1,0 +1,38 @@
+name: lassron-analyze
+on:
+  push:
+    branches: [lassron-lab]
+    paths: ['config/analyze.json', 'lab/analyze.js']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: lassron-analyze
+  cancel-in-progress: true
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - id: cfg
+        run: echo "run_id=$(node -p "require('./config/analyze.json').run_id")" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        if: steps.cfg.outputs.run_id != '0'
+        with:
+          path: work
+          run-id: ${{ steps.cfg.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - if: steps.cfg.outputs.run_id != '0'
+        run: node --max-old-space-size=12000 lab/analyze.js work results
+      - name: Sonuçları dala yaz
+        if: steps.cfg.outputs.run_id != '0'
+        run: |
+          git config user.name "lassron-lab"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "Lassron lab yeniden analiz (çalışma ${{ steps.cfg.outputs.run_id }})" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin lassron-lab && git push origin HEAD:lassron-lab && break; sleep 10; done

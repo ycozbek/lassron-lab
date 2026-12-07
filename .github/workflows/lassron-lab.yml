@@ -1,0 +1,81 @@
+name: lassron-lab
+on:
+  push:
+    branches: [lassron-lab]
+    paths: ['config/run.json']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: lassron-lab
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      ok: ${{ steps.plan.outputs.ok }}
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - id: plan
+        run: node lab/plan.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: plan
+          path: work/plan.json
+          retention-days: 7
+  shard:
+    needs: plan
+    if: needs.plan.outputs.ok == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: work
+      - run: node --max-old-space-size=6000 lab/shard.js ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.shard }}
+          path: work/out/
+          retention-days: 7
+          compression-level: 0
+  analyze:
+    needs: [plan, shard]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          path: work
+      - run: node --max-old-space-size=12000 lab/analyze.js work results || echo "analiz hatası" > results_hata.txt
+      - name: Sonuçları dala yaz
+        run: |
+          mkdir -p results
+          [ -f results_hata.txt ] && mv results_hata.txt results/ || true
+          echo '{"run_id":"${{ github.run_id }}","plan":"${{ needs.plan.result }}","shard":"${{ needs.shard.result }}"}' > results/calisma.json
+          git config user.name "lassron-lab"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "Lassron lab sonuçları (çalışma ${{ github.run_id }})" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin lassron-lab && git push origin HEAD:lassron-lab && break; sleep 10; done
