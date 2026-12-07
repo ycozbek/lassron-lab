@@ -1,0 +1,279 @@
+ARAŞTIRMA · arastirma_1 · 887 coin · 2025-12-07 00:00 → 2026-12-07 00:00 UTC · doğrulama başlangıcı 2026-08-07 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+R00 v3: hedef 3 ATR, 4s Lassron çıkışı: n=483927 öğr ort=-0.077% (top -21375.5) | doğr ort=-0.074% (top -15257.5) | bot -53.02 USD (öğr -43.82 / doğr -9.20), düşüş 57.23, artı ay 2/13
+R01 hedef 4,5 ATR: n=342348 öğr ort=-0.080% (top -15727.1) | doğr ort=-0.060% (top -8764.5) | bot 18.24 USD (öğr 13.58 / doğr 4.66), düşüş 10.11, artı ay 7/13
+R02 hedef 6 ATR: n=261860 öğr ort=-0.079% (top -11833.2) | doğr ort=-0.032% (top -3571.4) | bot -24.08 USD (öğr -33.96 / doğr 9.88), düşüş 56.50, artı ay 3/13
+R03 hedef 9 ATR: n=179834 öğr ort=-0.055% (top -5727.6) | doğr ort=0.022% (top 1637.8) | bot -6.32 USD (öğr -11.97 / doğr 5.66), düşüş 31.92, artı ay 7/13
+R04 hedef 3 ATR, 1s Lassron çıkışı: n=683427 öğr ort=-0.089% (top -34187.9) | doğr ort=-0.100% (top -29921.1) | bot -120.66 USD (öğr -114.74 / doğr -5.92), düşüş 132.13, artı ay 2/13
+R05 hedef 4,5 ATR, 1s çıkış: n=539253 öğr ort=-0.089% (top -26933.4) | doğr ort=-0.100% (top -23693.7) | bot -54.82 USD (öğr -44.13 / doğr -10.68), düşüş 72.19, artı ay 4/13
+R06 hedef 6 ATR, 1s çıkış: n=455090 öğr ort=-0.090% (top -22782.4) | doğr ort=-0.095% (top -19122.4) | bot -61.76 USD (öğr -29.86 / doğr -31.90), düşüş 72.69, artı ay 5/13
+R07 hedef 9 ATR, 1s çıkış: n=366459 öğr ort=-0.079% (top -16022.1) | doğr ort=-0.087% (top -14166.8) | bot -1.60 USD (öğr 8.33 / doğr -9.92), düşüş 40.63, artı ay 8/13
+R08 hedef 3 ATR, başa baş: n=773551 öğr ort=-0.087% (top -39259.9) | doğr ort=-0.087% (top -28061.3) | bot -56.73 USD (öğr -42.40 / doğr -14.33), düşüş 66.07, artı ay 2/13
+R09 hedef 6 ATR, başa baş: n=468117 öğr ort=-0.092% (top -24762.4) | doğr ort=-0.071% (top -14156.9) | bot -94.45 USD (öğr -77.83 / doğr -16.63), düşüş 103.47, artı ay 2/13
+R10 hedef 9 ATR, başa baş: n=323876 öğr ort=-0.081% (top -15173.6) | doğr ort=-0.048% (top -6625.0) | bot -38.86 USD (öğr -37.58 / doğr -1.29), düşüş 53.83, artı ay 7/13
+R11 hedef 3 ATR, 1s çıkış, başa baş: n=965482 öğr ort=-0.094% (top -52297.1) | doğr ort=-0.101% (top -41573.0) | bot -149.02 USD (öğr -77.35 / doğr -71.67), düşüş 150.00, artı ay 1/13
+R12 hedef 6 ATR, 1s çıkış, başa baş: n=666347 öğr ort=-0.098% (top -37000.0) | doğr ort=-0.100% (top -28907.0) | bot -151.32 USD (öğr -113.96 / doğr -37.36), düşüş 156.36, artı ay 0/13
+R13 hedef 9 ATR, 1s çıkış, başa baş: n=517271 öğr ort=-0.090% (top -26260.2) | doğr ort=-0.095% (top -21509.2) | bot -102.95 USD (öğr -78.96 / doğr -23.99), düşüş 110.32, artı ay 3/13
+R14 hedef 6 ATR, 24 saat süre stopu: n=354854 öğr ort=-0.071% (top -14315.4) | doğr ort=-0.085% (top -12977.8) | bot -23.83 USD (öğr -27.80 / doğr 3.97), düşüş 41.34, artı ay 5/13
+R15 hedef 6 ATR, 1s çıkış, 24 saat süre stopu: n=491372 öğr ort=-0.092% (top -25137.3) | doğr ort=-0.092% (top -20111.8) | bot -55.28 USD (öğr -37.53 / doğr -17.75), düşüş 58.48, artı ay 5/13
+R16 hedef 3 ATR, stop 3 x hedef: n=969194 öğr ort=-0.095% (top -52220.8) | doğr ort=-0.100% (top -41887.1) | bot -172.46 USD (öğr -102.96 / doğr -69.50), düşüş 180.25, artı ay 0/13
+R17 hedef 6 ATR, stop 2 x (3 ATR): n=864183 öğr ort=-0.089% (top -43603.0) | doğr ort=-0.099% (top -36759.9) | bot -206.69 USD (öğr -144.78 / doğr -61.91), düşüş 208.45, artı ay 0/13
+R18 hedef 9 ATR, 1s çıkış, stop 1,5 x (3 ATR): n=943279 öğr ort=-0.083% (top -44325.7) | doğr ort=-0.099% (top -40710.7) | bot -208.97 USD (öğr -139.07 / doğr -69.90), düşüş 209.20, artı ay 0/13
+R19 hedef 3 ATR, 12 saat süre stopu: n=656989 öğr ort=-0.088% (top -32878.9) | doğr ort=-0.097% (top -27512.9) | bot -59.04 USD (öğr -32.97 / doğr -26.06), düşüş 83.56, artı ay 4/13
+
+ÖĞRENME DÖNEMİNDE BULUNAN EN İYİ KURALLAR (her deneme için ilk 12)
+R03 | atr4 > 3.071 VE hour > 7.000 | öğr n=34790 ort=0.312% | doğr n=19431 ort=-0.124% top=-2413.2% | bot 34.21 USD (öğr 19.10 / doğr 15.12) düşüş 27.38 artı ay 7/13
+R03 | atr4 > 3.071 VE hour > 9.000 | öğr n=30522 ort=0.341% | doğr n=16999 ort=-0.170% top=-2886.3% | bot -6.53 USD (öğr -18.19 / doğr 11.66) düşüş 28.46 artı ay 5/13
+R03 | atr4 > 2.790 VE hour > 7.000 | öğr n=41848 ort=0.244% | doğr n=23811 ort=-0.092% top=-2190.8% | bot -2.54 USD (öğr -11.82 / doğr 9.29) düşüş 33.13 artı ay 7/13
+R03 | atr1 > 0.249 VE hour > 9.000 | öğr n=19188 ort=0.529% | doğr n=11028 ort=-0.277% top=-3050.1% | bot 37.73 USD (öğr 34.31 / doğr 3.42) düşüş 16.37 artı ay 9/13
+R03 | atr4 > 3.387 VE hour > 7.000 | öğr n=27793 ort=0.360% | doğr n=15025 ort=-0.170% top=-2559.9% | bot 28.56 USD (öğr -7.87 / doğr 36.43) düşüş 38.78 artı ay 7/13
+R03 | atr4 > 3.387 VE hour > 9.000 | öğr n=24335 ort=0.406% | doğr n=13192 ort=-0.231% top=-3042.6% | bot 6.19 USD (öğr 24.77 / doğr -18.58) düşüş 24.23 artı ay 5/13
+R03 | atr1 > 0.249 VE hour > 7.000 | öğr n=21626 ort=0.453% | doğr n=12337 ort=-0.145% top=-1793.6% | bot -16.25 USD (öğr -5.99 / doğr -10.26) düşüş 28.07 artı ay 6/13
+R03 | hour > 2.000 VE btc > 0.000 | öğr n=51653 ort=0.189% | doğr n=38007 ort=0.091% top=3458.3% | bot 2.91 USD (öğr -11.67 / doğr 14.59) düşüş 26.78 artı ay 7/13
+R03 | hour > 7.000 VE btc > 0.000 | öğr n=40447 ort=0.241% | doğr n=29532 ort=0.066% top=1936.8% | bot 32.93 USD (öğr 12.07 / doğr 20.87) düşüş 17.47 artı ay 8/13
+R03 | atr4 > 2.790 VE hour > 9.000 | öğr n=36695 ort=0.262% | doğr n=20835 ort=-0.141% top=-2931.4% | bot 10.81 USD (öğr 2.65 / doğr 8.16) düşüş 19.11 artı ay 7/13
+R03 | atr1 > 0.326 VE hour > 9.000 | öğr n=12668 ort=0.757% | doğr n=6903 ort=-0.563% top=-3887.6% | bot 45.03 USD (öğr 34.37 / doğr 10.66) düşüş 12.71 artı ay 8/13
+R03 | atr4 > 2.526 VE hour > 7.000 | öğr n=48960 ort=0.185% | doğr n=28139 ort=-0.068% top=-1904.8% | bot -23.64 USD (öğr -28.24 / doğr 4.59) düşüş 47.45 artı ay 6/13
+R02 | atr1 > 0.303 VE hour > 9.000 | öğr n=18264 ort=0.470% | doğr n=9905 ort=-0.365% top=-3619.8% | bot 65.92 USD (öğr 52.54 / doğr 13.38) düşüş 15.58 artı ay 9/13
+R10 | atr1 > 0.289 VE hour > 9.000 | öğr n=22627 ort=0.376% | doğr n=12284 ort=-0.212% top=-2600.2% | bot 17.71 USD (öğr 26.01 / doğr -8.30) düşüş 24.70 artı ay 8/13
+R10 | atr1 > 0.289 VE hour > 12.000 | öğr n=18694 ort=0.443% | doğr n=10225 ort=-0.232% top=-2377.1% | bot 25.56 USD (öğr 23.71 / doğr 1.85) düşüş 25.70 artı ay 8/13
+R02 | atr4 > 3.075 VE hour > 9.000 | öğr n=43919 ort=0.184% | doğr n=24271 ort=-0.128% top=-3109.9% | bot 3.24 USD (öğr 5.22 / doğr -1.99) düşüş 28.36 artı ay 7/13
+R02 | atr4 > 3.391 VE hour > 9.000 | öğr n=35041 ort=0.230% | doğr n=18733 ort=-0.157% top=-2943.7% | bot 46.35 USD (öğr 37.72 / doğr 8.63) düşüş 20.85 artı ay 10/13
+R02 | atr1 > 0.234 VE hour > 9.000 | öğr n=27584 ort=0.291% | doğr n=15638 ort=-0.202% top=-3155.3% | bot 57.82 USD (öğr 34.01 / doğr 23.81) düşüş 24.38 artı ay 10/13
+R07 | atr1 > 0.262 VE hour > 10.000 | öğr n=20774 ort=0.386% | doğr n=11945 ort=-0.323% top=-3860.8% | bot 6.60 USD (öğr 15.68 / doğr -9.08) düşüş 26.54 artı ay 8/13
+R02 | atr1 > 0.303 VE hour > 12.000 | öğr n=15057 ort=0.529% | doğr n=8206 ort=-0.457% top=-3752.6% | bot 28.47 USD (öğr 17.81 / doğr 10.66) düşüş 32.57 artı ay 6/13
+R07 | atr1 > 0.262 VE hour > 5.000 | öğr n=27963 ort=0.282% | doğr n=15540 ort=-0.219% top=-3404.3% | bot 10.41 USD (öğr 0.37 / doğr 10.03) düşüş 38.84 artı ay 8/13
+R10 | hour > 6.000 VE btc > 0.000 | öğr n=74818 ort=0.103% | doğr n=54949 ort=-0.043% top=-2375.6% | bot -2.94 USD (öğr -2.63 / doğr -0.30) düşüş 28.63 artı ay 9/13
+R07 | atr1 > 0.262 VE hour > 7.000 | öğr n=25078 ort=0.306% | doğr n=14188 ort=-0.237% top=-3362.1% | bot 3.70 USD (öğr 13.98 / doğr -10.28) düşüş 28.45 artı ay 6/12
+R02 | hour > 9.000 VE btc > 0.000 | öğr n=51079 ort=0.149% | doğr n=37381 ort=-0.062% top=-2311.3% | bot -5.14 USD (öğr -6.50 / doğr 1.36) düşüş 23.77 artı ay 7/13
+R07 | utc <= -2.504 VE hour <= 20.000 | öğr n=34265 ort=0.221% | doğr n=21098 ort=-0.122% top=-2584.5% | bot -17.03 USD (öğr -16.83 / doğr -0.20) düşüş 46.91 artı ay 7/13
+R02 | hour > 7.000 VE btc > 0.000 | öğr n=57870 ort=0.129% | doğr n=42732 ort=-0.050% top=-2127.8% | bot 11.13 USD (öğr -1.21 / doğr 12.34) düşüş 22.89 artı ay 8/13
+R10 | atr4 > 3.396 VE hour > 9.000 | öğr n=43137 ort=0.174% | doğr n=22797 ort=-0.141% top=-3217.5% | bot 14.51 USD (öğr -0.17 / doğr 14.68) düşüş 18.14 artı ay 8/13
+R14 | atr1 > 0.282 VE hour > 9.000 | öğr n=24077 ort=0.311% | doğr n=12869 ort=-0.301% top=-3870.3% | bot 50.03 USD (öğr 8.77 / doğr 41.26) düşüş 31.82 artı ay 9/13
+R02 | atr1 > 0.303 VE hour > 7.000 | öğr n=20600 ort=0.363% | doğr n=11141 ort=-0.296% top=-3299.1% | bot -21.54 USD (öğr -17.49 / doğr -4.05) düşüş 37.38 artı ay 7/13
+R10 | hour > 9.000 VE btc > 0.000 | öğr n=62677 ort=0.119% | doğr n=45489 ort=-0.064% top=-2930.1% | bot 5.09 USD (öğr 2.26 / doğr 2.83) düşüş 18.71 artı ay 7/13
+R06 | atr1 > 0.259 VE hour > 10.000 | öğr n=26342 ort=0.281% | doğr n=14746 ort=-0.264% top=-3894.5% | bot 13.26 USD (öğr 25.18 / doğr -11.92) düşüş 24.14 artı ay 6/13
+R02 | atr1 > 0.234 VE hour > 12.000 | öğr n=22921 ort=0.320% | doğr n=13092 ort=-0.262% top=-3432.9% | bot 25.75 USD (öğr 2.52 / doğr 23.22) düşüş 37.28 artı ay 9/13
+R10 | atr4 > 3.082 VE hour > 9.000 | öğr n=54089 ort=0.135% | doğr n=29606 ort=-0.116% top=-3432.8% | bot 47.11 USD (öğr 27.08 / doğr 20.03) düşüş 22.45 artı ay 9/13
+R01 | atr1 > 0.287 VE hour > 9.000 | öğr n=23769 ort=0.305% | doğr n=12783 ort=-0.333% top=-4263.0% | bot 4.43 USD (öğr -4.91 / doğr 9.34) düşüş 25.91 artı ay 9/13
+R10 | atr4 > 3.396 VE hour > 12.000 | öğr n=34507 ort=0.210% | doğr n=18446 ort=-0.183% top=-3378.1% | bot 53.06 USD (öğr 14.39 / doğr 38.67) düşüş 17.71 artı ay 8/13
+R02 | atr4 > 3.075 VE hour > 7.000 | öğr n=49936 ort=0.144% | doğr n=27962 ort=-0.128% top=-3592.3% | bot -6.02 USD (öğr -6.40 / doğr 0.38) düşüş 22.85 artı ay 6/13
+R02 | atr4 > 2.793 VE hour > 9.000 | öğr n=52831 ort=0.136% | doğr n=29803 ort=-0.125% top=-3732.7% | bot 1.05 USD (öğr 2.82 / doğr -1.77) düşüş 31.73 artı ay 7/13
+R02 | atr4 > 3.391 VE hour > 7.000 | öğr n=39903 ort=0.179% | doğr n=21510 ort=-0.155% top=-3337.1% | bot -26.89 USD (öğr -46.96 / doğr 20.08) düşüş 54.79 artı ay 5/13
+R10 | atr1 > 0.289 VE hour > 14.000 | öğr n=13926 ort=0.509% | doğr n=6809 ort=-0.433% top=-2948.8% | bot 26.45 USD (öğr 8.47 / doğr 17.98) düşüş 29.66 artı ay 8/13
+R13 | atr1 > 0.255 VE hour > 10.000 | öğr n=30453 ort=0.232% | doğr n=16944 ort=-0.183% top=-3092.7% | bot -8.89 USD (öğr 4.48 / doğr -13.37) düşüş 35.58 artı ay 5/13
+R07 | atr1 > 0.262 VE hour > 13.000 | öğr n=16307 ort=0.431% | doğr n=8569 ort=-0.297% top=-2546.6% | bot -40.07 USD (öğr -11.74 / doğr -28.33) düşüş 43.71 artı ay 6/13
+R10 | atr4 > 3.082 VE hour > 12.000 | öğr n=43239 ort=0.163% | doğr n=23881 ort=-0.152% top=-3640.7% | bot 52.94 USD (öğr 31.63 / doğr 21.31) düşüş 13.37 artı ay 8/13
+R10 | atr1 > 0.289 VE hour > 6.000 | öğr n=26902 ort=0.261% | doğr n=14348 ort=-0.137% top=-1958.6% | bot 1.97 USD (öğr 9.20 / doğr -7.23) düşüş 29.46 artı ay 7/13
+R13 | atr1 > 0.255 VE hour > 13.000 | öğr n=23788 ort=0.294% | doğr n=12184 ort=-0.195% top=-2374.0% | bot -31.46 USD (öğr -16.62 / doğr -14.84) düşüş 41.42 artı ay 4/13
+R14 | atr1 > 0.282 VE hour > 12.000 | öğr n=19862 ort=0.351% | doğr n=10685 ort=-0.366% top=-3908.3% | bot 33.07 USD (öğr -0.28 / doğr 33.35) düşüş 30.75 artı ay 8/13
+R06 | atr1 > 0.259 VE hour > 13.000 | öğr n=20640 ort=0.338% | doğr n=10565 ort=-0.286% top=-3025.1% | bot 55.99 USD (öğr 44.36 / doğr 11.63) düşüş 20.91 artı ay 9/13
+R10 | atr1 > 0.226 VE hour > 12.000 | öğr n=28391 ort=0.245% | doğr n=16114 ort=-0.130% top=-2095.3% | bot 5.11 USD (öğr 3.67 / doğr 1.44) düşüş 16.49 artı ay 7/13
+R10 | atr1 > 0.226 VE hour > 9.000 | öğr n=34169 ort=0.203% | doğr n=19237 ort=-0.111% top=-2138.3% | bot 8.74 USD (öğr -0.27 / doğr 9.00) düşüş 26.07 artı ay 7/13
+R15 | atr1 > 0.256 VE hour > 10.000 | öğr n=28288 ort=0.243% | doğr n=15649 ort=-0.253% top=-3955.5% | bot 25.40 USD (öğr 16.96 / doğr 8.44) düşüş 15.74 artı ay 8/13
+R07 | utc <= -1.642 VE hour <= 20.000 | öğr n=52743 ort=0.130% | doğr n=33784 ort=-0.114% top=-3859.7% | bot -10.15 USD (öğr -18.37 / doğr 8.22) düşüş 57.22 artı ay 7/13
+R01 | atr1 > 0.287 VE hour > 12.000 | öğr n=19624 ort=0.343% | doğr n=10623 ort=-0.369% top=-3923.2% | bot -15.78 USD (öğr -15.15 / doğr -0.63) düşüş 46.11 artı ay 6/13
+R07 | utc <= -4.116 VE hour <= 20.000 | öğr n=16378 ort=0.406% | doğr n=9772 ort=-0.127% top=-1244.3% | bot 36.44 USD (öğr 21.74 / doğr 14.70) düşüş 28.82 artı ay 8/13
+R06 | atr1 > 0.259 VE hour > 8.000 | öğr n=29579 ort=0.224% | doğr n=16459 ort=-0.228% top=-3754.0% | bot -9.37 USD (öğr -3.66 / doğr -5.71) düşüş 38.09 artı ay 6/13
+R07 | utc <= -4.116 VE hour > 5.000 | öğr n=19119 ort=0.345% | doğr n=12396 ort=-0.233% top=-2889.8% | bot 25.69 USD (öğr 30.40 / doğr -4.71) düşüş 39.28 artı ay 9/13
+R07 | atr1 > 0.206 VE hour > 10.000 | öğr n=30885 ort=0.212% | doğr n=18528 ort=-0.207% top=-3833.1% | bot -21.75 USD (öğr -5.28 / doğr -16.47) düşüş 47.42 artı ay 5/13
+R07 | utc <= -4.116 VE atr1 > 0.206 | öğr n=11460 ort=0.570% | doğr n=6644 ort=-0.443% top=-2945.1% | bot 68.37 USD (öğr 33.24 / doğr 35.13) düşüş 22.74 artı ay 8/13
+R15 | atr1 > 0.256 VE hour > 13.000 | öğr n=22231 ort=0.293% | doğr n=11198 ort=-0.258% top=-2886.7% | bot 40.02 USD (öğr 34.40 / doğr 5.62) düşüş 13.72 artı ay 10/13
+R07 | utc <= -2.504 VE atr1 > 0.206 | öğr n=17157 ort=0.379% | doğr n=9926 ort=-0.441% top=-4379.3% | bot 48.57 USD (öğr 35.39 / doğr 13.18) düşüş 18.90 artı ay 10/13
+R07 | atr1 > 0.206 VE hour > 5.000 | öğr n=41339 ort=0.156% | doğr n=24153 ort=-0.160% top=-3854.1% | bot -39.53 USD (öğr -32.84 / doğr -6.69) düşüş 72.26 artı ay 6/13
+R14 | atr1 > 0.282 VE hour > 6.000 | öğr n=28715 ort=0.220% | doğr n=15141 ort=-0.235% top=-3560.6% | bot -27.43 USD (öğr -55.54 / doğr 28.12) düşüş 78.46 artı ay 4/13
+R01 | atr4 > 3.397 VE hour > 9.000 | öğr n=45676 ort=0.137% | doğr n=23777 ort=-0.186% top=-4428.5% | bot 3.50 USD (öğr -0.57 / doğr 4.08) düşüş 40.89 artı ay 6/13
+R13 | atr1 > 0.367 VE hour > 10.000 | öğr n=15185 ort=0.409% | doğr n=8033 ort=-0.236% top=-1893.6% | bot 46.69 USD (öğr 27.63 / doğr 19.06) düşüş 21.48 artı ay 8/13
+R01 | atr4 > 3.080 VE hour > 9.000 | öğr n=57304 ort=0.107% | doğr n=30942 ort=-0.151% top=-4683.5% | bot 23.59 USD (öğr 25.30 / doğr -1.71) düşüş 18.97 artı ay 9/13
+R13 | atr1 > 0.255 VE hour > 8.000 | öğr n=34243 ort=0.178% | doğr n=18919 ort=-0.156% top=-2956.4% | bot -17.04 USD (öğr -25.84 / doğr 8.79) düşüş 44.66 artı ay 6/13
+R00 | atr1 > 0.271 VE hour > 9.000 | öğr n=33812 ort=0.180% | doğr n=17890 ort=-0.148% top=-2650.1% | bot -16.38 USD (öğr -19.83 / doğr 3.45) düşüş 40.76 artı ay 5/13
+R05 | atr1 > 0.255 VE hour > 10.000 | öğr n=31713 ort=0.190% | doğr n=17459 ort=-0.227% top=-3964.1% | bot -49.80 USD (öğr -26.87 / doğr -22.93) düşüş 62.33 artı ay 4/13
+R15 | atr1 > 0.256 VE hour > 8.000 | öğr n=31745 ort=0.190% | doğr n=17465 ort=-0.213% top=-3724.8% | bot 22.09 USD (öğr -4.60 / doğr 26.68) düşüş 23.75 artı ay 8/13
+R13 | atr1 > 0.367 VE hour > 13.000 | öğr n=11639 ort=0.518% | doğr n=5550 ort=-0.145% top=-806.2% | bot 45.77 USD (öğr 30.98 / doğr 14.79) düşüş 23.13 artı ay 7/13
+R01 | atr1 > 0.287 VE hour > 7.000 | öğr n=26832 ort=0.224% | doğr n=14344 ort=-0.287% top=-4115.4% | bot -8.03 USD (öğr -3.16 / doğr -4.87) düşüş 21.36 artı ay 6/13
+R00 | atr1 > 0.271 VE hour > 12.000 | öğr n=27894 ort=0.213% | doğr n=14868 ort=-0.182% top=-2704.5% | bot 2.83 USD (öğr 1.94 / doğr 0.89) düşüş 22.39 artı ay 7/13
+R01 | atr1 > 0.287 VE hour > 14.000 | öğr n=14767 ort=0.400% | doğr n=7158 ort=-0.609% top=-4361.3% | bot 7.11 USD (öğr 0.36 / doğr 6.76) düşüş 21.58 artı ay 6/13
+R06 | atr1 > 0.377 VE hour > 10.000 | öğr n=13198 ort=0.448% | doğr n=6873 ort=-0.361% top=-2482.0% | bot 40.67 USD (öğr 43.57 / doğr -2.90) düşüş 27.28 artı ay 8/13
+R05 | atr1 > 0.255 VE hour > 13.000 | öğr n=24854 ort=0.238% | doğr n=12591 ort=-0.292% top=-3674.5% | bot -22.08 USD (öğr 3.78 / doğr -25.86) düşüş 48.59 artı ay 6/13
+R01 | atr1 > 0.224 VE hour > 9.000 | öğr n=35970 ort=0.164% | doğr n=20012 ort=-0.184% top=-3673.6% | bot -3.35 USD (öğr -12.83 / doğr 9.49) düşüş 24.70 artı ay 6/13
+R01 | atr4 > 3.397 VE hour > 12.000 | öğr n=36592 ort=0.161% | doğr n=19230 ort=-0.226% top=-4344.0% | bot 37.00 USD (öğr 12.59 / doğr 24.41) düşüş 21.91 artı ay 9/13
+R14 | atr1 > 0.282 VE hour > 14.000 | öğr n=14966 ort=0.391% | doğr n=7092 ort=-0.310% top=-2201.4% | bot 68.57 USD (öğr 23.18 / doğr 45.39) düşüş 27.63 artı ay 9/13
+R14 | atr1 > 0.221 VE hour > 9.000 | öğr n=36571 ort=0.160% | doğr n=20131 ort=-0.221% top=-4439.2% | bot 0.90 USD (öğr -9.43 / doğr 10.33) düşüş 35.67 artı ay 7/13
+R06 | atr1 > 0.204 VE hour > 10.000 | öğr n=39376 ort=0.148% | doğr n=22958 ort=-0.187% top=-4283.7% | bot -1.63 USD (öğr -12.85 / doğr 11.22) düşüş 34.97 artı ay 7/13
+R01 | hour > 9.000 VE btc > 0.000 | öğr n=66240 ort=0.087% | doğr n=48258 ort=-0.081% top=-3888.9% | bot 38.08 USD (öğr 31.39 / doğr 6.69) düşüş 11.63 artı ay 11/13
+R15 | atr1 > 0.372 VE hour > 10.000 | öğr n=14104 ort=0.409% | doğr n=7312 ort=-0.354% top=-2590.4% | bot 76.69 USD (öğr 47.08 / doğr 29.61) düşüş 29.67 artı ay 10/13
+R06 | atr1 > 0.259 VE hour > 5.000 | öğr n=35414 ort=0.162% | doğr n=19225 ort=-0.223% top=-4277.9% | bot 18.11 USD (öğr 9.21 / doğr 8.90) düşüş 38.27 artı ay 8/13
+R01 | atr4 > 3.080 VE hour > 12.000 | öğr n=45867 ort=0.125% | doğr n=24976 ort=-0.188% top=-4707.7% | bot 17.06 USD (öğr 1.54 / doğr 15.52) düşüş 32.87 artı ay 8/13
+R00 | atr1 > 0.271 VE hour > 14.000 | öğr n=20995 ort=0.273% | doğr n=10131 ort=-0.363% top=-3680.5% | bot 28.53 USD (öğr 5.60 / doğr 22.94) düşüş 26.15 artı ay 9/13
+R01 | atr1 > 0.224 VE hour > 12.000 | öğr n=29863 ort=0.190% | doğr n=16759 ort=-0.211% top=-3538.1% | bot 8.93 USD (öğr -2.47 / doğr 11.40) düşüş 35.87 artı ay 6/13
+R06 | atr1 > 0.377 VE hour > 13.000 | öğr n=10139 ort=0.556% | doğr n=4699 ort=-0.272% top=-1277.4% | bot 62.76 USD (öğr 54.79 / doğr 7.97) düşüş 21.11 artı ay 10/13
+R15 | atr1 > 0.372 VE hour > 13.000 | öğr n=10864 ort=0.514% | doğr n=5009 ort=-0.265% top=-1326.1% | bot 52.64 USD (öğr 41.29 / doğr 11.35) düşüş 20.85 artı ay 7/13
+R13 | atr1 > 0.367 VE hour > 8.000 | öğr n=17162 ort=0.325% | doğr n=9028 ort=-0.212% top=-1912.1% | bot -61.85 USD (öğr -42.59 / doğr -19.27) düşüş 88.33 artı ay 6/13
+R09 | atr1 > 0.273 VE hour > 12.000 | öğr n=26972 ort=0.205% | doğr n=14379 ort=-0.202% top=-2903.9% | bot -31.79 USD (öğr -16.31 / doğr -15.49) düşüş 48.72 artı ay 5/13
+R01 | atr4 > 3.080 VE hour > 14.000 | öğr n=36997 ort=0.149% | doğr n=20182 ort=-0.280% top=-5651.2% | bot 37.02 USD (öğr 30.11 / doğr 6.92) düşüş 16.62 artı ay 10/13
+R14 | atr1 > 0.221 VE hour > 12.000 | öğr n=30326 ort=0.182% | doğr n=16857 ort=-0.260% top=-4386.0% | bot -6.90 USD (öğr 0.20 / doğr -7.10) düşüş 45.49 artı ay 6/13
+R06 | atr1 > 0.377 VE hour > 8.000 | öğr n=14915 ort=0.360% | doğr n=7734 ort=-0.338% top=-2616.6% | bot -19.51 USD (öğr -20.33 / doğr 0.82) düşüş 47.37 artı ay 6/13
+R00 | atr1 > 0.213 VE hour > 14.000 | öğr n=31916 ort=0.165% | doğr n=16363 ort=-0.256% top=-4195.4% | bot 6.12 USD (öğr 2.31 / doğr 3.81) düşüş 21.01 artı ay 6/13
+R06 | atr1 > 0.204 VE hour > 13.000 | öğr n=30779 ort=0.171% | doğr n=16877 ort=-0.218% top=-3673.3% | bot 29.73 USD (öğr 24.26 / doğr 5.47) düşüş 19.69 artı ay 9/13
+R00 | atr1 > 0.213 VE hour > 9.000 | öğr n=51000 ort=0.102% | doğr n=28046 ort=-0.089% top=-2500.1% | bot 31.53 USD (öğr 15.82 / doğr 15.72) düşüş 28.66 artı ay 10/13
+R05 | atr1 > 0.255 VE hour > 8.000 | öğr n=35642 ort=0.145% | doğr n=19469 ort=-0.212% top=-4121.5% | bot -42.09 USD (öğr -11.00 / doğr -31.09) düşüş 67.78 artı ay 5/13
+R00 | atr1 > 0.271 VE hour > 6.000 | öğr n=40052 ort=0.128% | doğr n=20880 ort=-0.136% top=-2844.9% | bot -44.15 USD (öğr -11.44 / doğr -32.71) düşüş 58.91 artı ay 4/13
+R14 | atr1 > 0.415 VE hour > 9.000 | öğr n=11692 ort=0.438% | doğr n=5913 ort=-0.252% top=-1491.9% | bot 26.41 USD (öğr 27.25 / doğr -0.84) düşüş 30.57 artı ay 6/13
+R15 | atr1 > 0.372 VE hour > 8.000 | öğr n=15929 ort=0.320% | doğr n=8218 ort=-0.319% top=-2621.7% | bot -16.77 USD (öğr -23.13 / doğr 6.36) düşüş 37.74 artı ay 7/13
+R09 | atr1 > 0.273 VE hour > 14.000 | öğr n=20270 ort=0.251% | doğr n=9760 ort=-0.408% top=-3981.7% | bot 43.56 USD (öğr 46.75 / doğr -3.19) düşüş 23.51 artı ay 7/13
+R00 | atr1 > 0.213 VE hour > 12.000 | öğr n=42254 ort=0.117% | doğr n=23373 ort=-0.115% top=-2698.9% | bot 2.58 USD (öğr -3.03 / doğr 5.60) düşüş 25.84 artı ay 9/13
+R04 | atr1 > 0.249 VE hour > 13.000 | öğr n=32203 ort=0.153% | doğr n=16153 ort=-0.219% top=-3535.6% | bot -41.22 USD (öğr -25.39 / doğr -15.83) düşüş 64.36 artı ay 3/13
+R06 | atr1 > 0.259 VE hour > 15.000 | öğr n=14665 ort=0.336% | doğr n=7370 ort=-0.331% top=-2439.5% | bot -6.84 USD (öğr -7.81 / doğr 0.96) düşüş 26.50 artı ay 6/13
+R09 | atr1 > 0.273 VE hour > 9.000 | öğr n=32683 ort=0.151% | doğr n=17332 ort=-0.173% top=-3002.3% | bot -20.09 USD (öğr -9.95 / doğr -10.14) düşüş 34.74 artı ay 5/13
+R15 | atr1 > 0.202 VE hour > 10.000 | öğr n=42407 ort=0.116% | doğr n=24472 ort=-0.173% top=-4226.9% | bot -44.20 USD (öğr -21.12 / doğr -23.07) düşüş 50.72 artı ay 4/13
+R04 | atr1 > 0.249 VE hour > 11.000 | öğr n=38916 ort=0.126% | doğr n=21050 ort=-0.181% top=-3800.1% | bot 29.22 USD (öğr 36.09 / doğr -6.87) düşüş 44.91 artı ay 8/13
+R14 | atr4 > 3.444 VE hour > 9.000 | öğr n=46201 ort=0.106% | doğr n=23981 ort=-0.185% top=-4429.1% | bot 53.30 USD (öğr 51.04 / doğr 2.26) düşüş 25.58 artı ay 10/13
+R05 | atr1 > 0.368 VE hour > 10.000 | öğr n=15801 ort=0.306% | doğr n=8271 ort=-0.301% top=-2491.3% | bot -22.97 USD (öğr 10.90 / doğr -33.87) düşüş 41.27 artı ay 5/13
+R13 | atr1 > 0.202 VE hour > 10.000 | öğr n=45599 ort=0.106% | doğr n=26292 ort=-0.141% top=-3708.9% | bot -42.91 USD (öğr -20.43 / doğr -22.49) düşüş 65.17 artı ay 6/13
+R13 | atr1 > 0.255 VE hour > 15.000 | öğr n=16707 ort=0.288% | doğr n=8405 ort=-0.269% top=-2260.4% | bot -3.03 USD (öğr 5.18 / doğr -8.21) düşüş 27.58 artı ay 6/13
+R00 | atr4 > 3.408 VE hour > 9.000 | öğr n=64526 ort=0.074% | doğr n=32980 ort=-0.141% top=-4648.7% | bot 14.41 USD (öğr 5.03 / doğr 9.37) düşüş 41.92 artı ay 8/13
+R00 | atr1 > 0.393 VE hour > 9.000 | öğr n=16542 ort=0.290% | doğr n=8426 ort=-0.175% top=-1476.0% | bot -30.92 USD (öğr -28.70 / doğr -2.22) düşüş 48.88 artı ay 5/13
+R14 | atr4 > 3.444 VE hour > 12.000 | öğr n=36437 ort=0.132% | doğr n=19352 ort=-0.225% top=-4354.1% | bot 29.98 USD (öğr 38.88 / doğr -8.90) düşüş 33.91 artı ay 9/13
+R14 | atr1 > 0.221 VE hour > 14.000 | öğr n=22862 ort=0.209% | doğr n=11612 ort=-0.218% top=-2528.6% | bot 37.14 USD (öğr 13.41 / doğr 23.73) düşüş 20.37 artı ay 10/13
+R13 | atr1 > 0.202 VE hour > 13.000 | öğr n=35444 ort=0.135% | doğr n=19367 ort=-0.163% top=-3152.8% | bot -51.17 USD (öğr -33.33 / doğr -17.84) düşüş 58.27 artı ay 4/13
+R05 | atr1 > 0.368 VE hour > 13.000 | öğr n=12152 ort=0.391% | doğr n=5736 ort=-0.306% top=-1753.0% | bot 27.20 USD (öğr 42.38 / doğr -15.18) düşüş 22.57 artı ay 9/13
+R14 | atr1 > 0.415 VE hour > 12.000 | öğr n=9372 ort=0.507% | doğr n=4784 ort=-0.350% top=-1675.5% | bot 49.51 USD (öğr 17.26 / doğr 32.25) düşüş 19.22 artı ay 8/13
+R06 | atr1 > 0.204 VE hour > 8.000 | öğr n=44210 ort=0.107% | doğr n=25579 ort=-0.164% top=-4204.7% | bot 4.28 USD (öğr -6.82 / doğr 11.10) düşüş 40.66 artı ay 7/13
+R13 | utc <= -2.307 VE btc > 0.000 | öğr n=33255 ort=0.140% | doğr n=23757 ort=-0.319% top=-7589.2% | bot -79.07 USD (öğr -35.59 / doğr -43.48) düşüş 94.63 artı ay 3/13
+R00 | atr1 > 0.393 VE hour > 12.000 | öğr n=13349 ort=0.349% | doğr n=6869 ort=-0.217% top=-1491.0% | bot 1.99 USD (öğr 2.84 / doğr -0.84) düşüş 19.52 artı ay 6/13
+R13 | utc <= -3.813 VE btc > 0.000 | öğr n=17733 ort=0.262% | doğr n=12345 ort=-0.424% top=-5233.3% | bot -35.29 USD (öğr -14.25 / doğr -21.04) düşüş 46.90 artı ay 4/13
+R06 | atr4 > 3.697 VE hour > 10.000 | öğr n=35604 ort=0.130% | doğr n=18763 ort=-0.221% top=-4146.5% | bot 2.52 USD (öğr -3.40 / doğr 5.91) düşüş 25.55 artı ay 8/13
+R13 | atr1 > 0.255 VE hour > 5.000 | öğr n=40785 ort=0.113% | doğr n=22066 ort=-0.159% top=-3509.4% | bot -18.83 USD (öğr -23.28 / doğr 4.45) düşüş 47.20 artı ay 6/13
+R14 | atr1 > 0.221 VE hour > 6.000 | öğr n=43273 ort=0.106% | doğr n=23621 ort=-0.187% top=-4422.3% | bot 13.20 USD (öğr -26.89 / doğr 40.09) düşüş 50.65 artı ay 8/13
+R12 | atr1 > 0.250 VE hour > 13.000 | öğr n=31338 ort=0.146% | doğr n=15742 ort=-0.221% top=-3486.6% | bot 4.48 USD (öğr 20.80 / doğr -16.31) düşüş 29.73 artı ay 7/13
+R15 | atr1 > 0.202 VE hour > 13.000 | öğr n=33234 ort=0.136% | doğr n=17997 ort=-0.190% top=-3422.7% | bot -6.80 USD (öğr 3.46 / doğr -10.26) düşüş 28.22 artı ay 7/13
+R04 | atr1 > 0.357 VE hour > 11.000 | öğr n=19262 ort=0.234% | doğr n=10066 ort=-0.216% top=-2170.3% | bot 35.31 USD (öğr 17.80 / doğr 17.51) düşüş 34.37 artı ay 7/13
+R15 | atr1 > 0.256 VE hour > 5.000 | öğr n=38028 ort=0.117% | doğr n=20462 ort=-0.209% top=-4283.3% | bot 8.68 USD (öğr -6.34 / doğr 15.02) düşüş 40.19 artı ay 7/13
+R04 | atr1 > 0.357 VE hour > 13.000 | öğr n=15774 ort=0.281% | doğr n=7472 ort=-0.247% top=-1842.2% | bot -5.59 USD (öğr 2.73 / doğr -8.32) düşüş 37.52 artı ay 7/13
+R00 | atr4 > 3.408 VE hour > 14.000 | öğr n=41828 ort=0.105% | doğr n=21490 ort=-0.267% top=-5732.0% | bot 13.43 USD (öğr 3.83 / doğr 9.60) düşüş 14.88 artı ay 8/13
+R15 | atr1 > 0.256 VE hour > 15.000 | öğr n=15706 ort=0.279% | doğr n=7766 ort=-0.267% top=-2077.4% | bot 4.10 USD (öğr -5.03 / doğr 9.13) düşüş 29.15 artı ay 6/13
+R05 | atr1 > 0.201 VE hour > 10.000 | öğr n=47586 ort=0.091% | doğr n=27283 ort=-0.166% top=-4520.8% | bot -57.04 USD (öğr -41.82 / doğr -15.22) düşüş 67.32 artı ay 3/13
+R00 | atr4 > 3.408 VE hour > 12.000 | öğr n=51523 ort=0.084% | doğr n=26529 ort=-0.180% top=-4763.0% | bot -11.11 USD (öğr -8.85 / doğr -2.26) düşüş 31.41 artı ay 7/13
+R05 | atr1 > 0.201 VE hour > 13.000 | öğr n=37160 ort=0.115% | doğr n=20178 ort=-0.218% top=-4399.1% | bot -28.41 USD (öğr -8.16 / doğr -20.25) düşüş 33.46 artı ay 6/13
+R05 | atr1 > 0.255 VE hour > 15.000 | öğr n=17597 ort=0.242% | doğr n=8760 ort=-0.349% top=-3058.9% | bot -27.26 USD (öğr -18.32 / doğr -8.93) düşüş 38.53 artı ay 6/13
+R09 | atr1 > 0.215 VE hour > 14.000 | öğr n=30785 ort=0.138% | doğr n=15786 ort=-0.291% top=-4601.6% | bot 23.48 USD (öğr 16.32 / doğr 7.16) düşüş 15.68 artı ay 9/13
+R12 | atr1 > 0.250 VE hour > 11.000 | öğr n=37908 ort=0.112% | doğr n=20564 ort=-0.191% top=-3918.4% | bot 27.83 USD (öğr 31.36 / doğr -3.54) düşüş 23.54 artı ay 9/13
+R18 | atr1 > 0.336 VE hour > 13.000 | öğr n=23254 ort=0.181% | doğr n=12169 ort=-0.105% top=-1282.7% | bot -13.67 USD (öğr 8.22 / doğr -21.89) düşüş 32.78 artı ay 7/13
+R12 | atr1 > 0.358 VE hour > 13.000 | öğr n=15321 ort=0.272% | doğr n=7251 ort=-0.262% top=-1897.6% | bot 29.96 USD (öğr 30.99 / doğr -1.03) düşüş 16.63 artı ay 8/13
+R09 | atr1 > 0.215 VE hour > 12.000 | öğr n=40855 ort=0.101% | doğr n=22626 ort=-0.131% top=-2964.4% | bot -22.72 USD (öğr -2.52 / doğr -20.20) düşüş 34.33 artı ay 7/13
+R05 | atr1 > 0.368 VE hour > 8.000 | öğr n=17861 ort=0.232% | doğr n=9301 ort=-0.301% top=-2799.2% | bot -2.81 USD (öğr 20.69 / doğr -23.50) düşüş 37.53 artı ay 7/13
+R19 | atr1 > 0.365 VE hour > 11.000 | öğr n=18996 ort=0.217% | doğr n=9749 ort=-0.099% top=-960.6% | bot 53.50 USD (öğr 42.86 / doğr 10.64) düşüş 17.92 artı ay 7/13
+R09 | atr1 > 0.396 VE hour > 12.000 | öğr n=12917 ort=0.317% | doğr n=6586 ort=-0.266% top=-1750.6% | bot -2.94 USD (öğr -21.53 / doğr 18.59) düşüş 47.08 artı ay 5/13
+R12 | atr1 > 0.358 VE hour > 11.000 | öğr n=18742 ort=0.209% | doğr n=9801 ort=-0.240% top=-2354.8% | bot 28.90 USD (öğr 3.27 / doğr 25.63) düşüş 43.69 artı ay 7/13
+R19 | atr1 > 0.365 VE hour > 9.000 | öğr n=21472 ort=0.182% | doğr n=10888 ort=-0.084% top=-910.5% | bot 19.15 USD (öğr -11.24 / doğr 30.39) düşüş 62.44 artı ay 6/13
+R05 | atr1 > 0.255 VE hour > 5.000 | öğr n=42540 ort=0.088% | doğr n=22726 ort=-0.215% top=-4882.3% | bot -6.78 USD (öğr 12.96 / doğr -19.75) düşüş 33.61 artı ay 6/13
+R15 | atr1 > 0.202 VE hour > 8.000 | öğr n=47562 ort=0.079% | doğr n=27252 ort=-0.149% top=-4055.6% | bot 28.98 USD (öğr 11.61 / doğr 17.37) düşüş 34.82 artı ay 8/13
+R09 | atr1 > 0.396 VE hour > 9.000 | öğr n=15992 ort=0.234% | doğr n=8102 ort=-0.220% top=-1783.9% | bot -4.12 USD (öğr 3.06 / doğr -7.17) düşüş 48.47 artı ay 7/13
+R15 | atr1 > 0.372 VE hour > 15.000 | öğr n=7803 ort=0.474% | doğr n=3508 ort=-0.407% top=-1428.4% | bot 16.09 USD (öğr 14.80 / doğr 1.29) düşüş 28.29 artı ay 8/13
+R04 | atr1 > 0.357 VE hour > 8.000 | öğr n=23222 ort=0.157% | doğr n=11946 ort=-0.202% top=-2418.9% | bot -9.72 USD (öğr -37.02 / doğr 27.30) düşüş 49.66 artı ay 5/13
+R09 | utc <= -4.547 VE btc > 0.000 | öğr n=17030 ort=0.211% | doğr n=11340 ort=-0.280% top=-3171.1% | bot -51.51 USD (öğr -29.41 / doğr -22.11) düşüş 62.66 artı ay 4/13
+R09 | atr1 > 0.396 VE hour > 14.000 | öğr n=9676 ort=0.370% | doğr n=4415 ort=-0.468% top=-2067.7% | bot 63.99 USD (öğr 78.26 / doğr -14.27) düşüş 35.77 artı ay 9/13
+R17 | atr1 > 0.341 VE hour > 13.000 | öğr n=21790 ort=0.164% | doğr n=11060 ort=-0.035% top=-392.1% | bot 32.82 USD (öğr 19.52 / doğr 13.30) düşüş 22.06 artı ay 9/13
+R04 | atr1 > 0.249 VE hour > 8.000 | öğr n=46442 ort=0.076% | doğr n=24801 ort=-0.155% top=-3844.1% | bot -52.66 USD (öğr -43.93 / doğr -8.72) düşüş 78.81 artı ay 4/13
+R18 | atr1 > 0.336 VE hour > 11.000 | öğr n=28287 ort=0.124% | doğr n=15805 ort=-0.190% top=-3010.0% | bot -45.56 USD (öğr -7.03 / doğr -38.52) düşüş 48.09 artı ay 3/13
+R09 | atr1 > 0.215 VE hour > 9.000 | öğr n=49333 ort=0.071% | doğr n=27170 ort=-0.109% top=-2968.9% | bot -47.20 USD (öğr -33.65 / doğr -13.54) düşüş 59.00 artı ay 6/13
+R09 | atr4 > 3.411 VE hour > 12.000 | öğr n=49824 ort=0.070% | doğr n=25785 ort=-0.187% top=-4824.3% | bot 9.49 USD (öğr -5.73 / doğr 15.22) düşüş 32.84 artı ay 8/13
+R09 | atr1 > 0.273 VE hour > 6.000 | öğr n=38771 ort=0.089% | doğr n=20260 ort=-0.143% top=-2891.2% | bot -50.94 USD (öğr -57.16 / doğr 6.22) düşüş 71.16 artı ay 5/13
+R04 | atr1 > 0.198 VE hour > 13.000 | öğr n=48207 ort=0.069% | doğr n=25808 ort=-0.177% top=-4561.6% | bot -12.45 USD (öğr -4.27 / doğr -8.18) düşüş 39.32 artı ay 8/13
+R05 | atr1 > 0.368 VE hour > 15.000 | öğr n=8744 ort=0.376% | doğr n=4046 ort=-0.459% top=-1858.4% | bot -16.73 USD (öğr -5.36 / doğr -11.37) düşüş 28.97 artı ay 5/13
+R18 | atr1 > 0.243 VE hour > 13.000 | öğr n=46504 ort=0.071% | doğr n=25096 ort=-0.100% top=-2519.7% | bot -52.94 USD (öğr -21.10 / doğr -31.84) düşüş 60.40 artı ay 3/13
+R05 | atr1 > 0.201 VE hour > 8.000 | öğr n=53405 ort=0.061% | doğr n=30399 ort=-0.158% top=-4818.0% | bot -74.83 USD (öğr -54.56 / doğr -20.26) düşüş 82.55 artı ay 3/13
+R19 | atr1 > 0.254 VE hour > 11.000 | öğr n=39272 ort=0.081% | doğr n=20753 ort=-0.120% top=-2494.7% | bot -17.34 USD (öğr -3.41 / doğr -13.93) düşüş 55.14 artı ay 6/13
+R04 | atr1 > 0.198 VE hour > 11.000 | öğr n=58350 ort=0.054% | doğr n=32917 ort=-0.141% top=-4637.3% | bot -20.06 USD (öğr -9.57 / doğr -10.49) düşüş 44.26 artı ay 5/13
+R08 | atr1 > 0.365 VE hour > 12.000 | öğr n=22103 ort=0.143% | doğr n=11422 ort=-0.117% top=-1332.8% | bot 23.61 USD (öğr 13.80 / doğr 9.81) düşüş 25.49 artı ay 7/13
+R18 | atr1 > 0.336 VE hour > 8.000 | öğr n=33740 ort=0.093% | doğr n=18486 ort=-0.160% top=-2951.5% | bot -26.00 USD (öğr -12.65 / doğr -13.35) düşüş 36.48 artı ay 5/13
+R19 | atr1 > 0.365 VE hour > 14.000 | öğr n=13020 ort=0.238% | doğr n=5950 ort=-0.084% top=-499.8% | bot 29.94 USD (öğr 20.71 / doğr 9.24) düşüş 23.87 artı ay 9/13
+R19 | atr1 > 0.365 VE hour > 6.000 | öğr n=25931 ort=0.119% | doğr n=12947 ort=-0.097% top=-1261.3% | bot -10.61 USD (öğr -6.01 / doğr -4.61) düşüş 63.09 artı ay 8/13
+R04 | atr1 > 0.357 VE hour > 6.000 | öğr n=26320 ort=0.109% | doğr n=13304 ort=-0.182% top=-2420.3% | bot -14.86 USD (öğr -42.18 / doğr 27.32) düşüş 57.89 artı ay 6/13
+R17 | atr1 > 0.341 VE hour > 11.000 | öğr n=26474 ort=0.107% | doğr n=14471 ort=-0.126% top=-1824.1% | bot -36.05 USD (öğr -27.92 / doğr -8.13) düşüş 68.23 artı ay 5/13
+R08 | atr1 > 0.256 VE hour > 14.000 | öğr n=34275 ort=0.082% | doğr n=16376 ort=-0.201% top=-3292.4% | bot -3.38 USD (öğr -4.27 / doğr 0.89) düşüş 20.08 artı ay 7/13
+R08 | atr1 > 0.365 VE hour > 14.000 | öğr n=16646 ort=0.167% | doğr n=7753 ort=-0.212% top=-1640.2% | bot -32.14 USD (öğr -1.66 / doğr -30.48) düşüş 50.04 artı ay 6/13
+R19 | atr1 > 0.254 VE hour > 9.000 | öğr n=43901 ort=0.063% | doğr n=23019 ort=-0.101% top=-2320.8% | bot -39.58 USD (öğr -64.80 / doğr 25.22) düşüş 86.25 artı ay 6/13
+R08 | atr1 > 0.365 VE hour > 9.000 | öğr n=27135 ort=0.101% | doğr n=13967 ort=-0.102% top=-1424.6% | bot -16.69 USD (öğr -12.03 / doğr -4.67) düşüş 33.27 artı ay 6/13
+R12 | atr1 > 0.358 VE hour > 8.000 | öğr n=22579 ort=0.119% | doğr n=11652 ort=-0.222% top=-2592.5% | bot -86.25 USD (öğr -72.41 / doğr -13.84) düşüş 104.52 artı ay 3/13
+R16 | atr1 > 0.335 VE hour > 13.000 | öğr n=24254 ort=0.110% | doğr n=11960 ort=-0.105% top=-1257.4% | bot -26.08 USD (öğr -11.15 / doğr -14.93) düşüş 28.03 artı ay 3/13
+R08 | atr1 > 0.256 VE hour > 12.000 | öğr n=45423 ort=0.059% | doğr n=23947 ort=-0.103% top=-2474.9% | bot 8.35 USD (öğr 2.83 / doğr 5.53) düşüş 19.17 artı ay 8/13
+R17 | atr1 > 0.245 VE hour > 13.000 | öğr n=44133 ort=0.060% | doğr n=23260 ort=-0.077% top=-1798.5% | bot -18.13 USD (öğr -2.07 / doğr -16.05) düşüş 38.30 artı ay 6/13
+R04 | atr1 > 0.249 VE hour > 16.000 | öğr n=18088 ort=0.146% | doğr n=8750 ort=-0.098% top=-855.4% | bot 44.46 USD (öğr 49.55 / doğr -5.09) düşüş 21.27 artı ay 8/13
+R04 | atr1 > 0.357 VE hour > 16.000 | öğr n=8885 ort=0.294% | doğr n=3921 ort=-0.051% top=-201.9% | bot 13.11 USD (öğr 14.62 / doğr -1.51) düşüş 20.64 artı ay 6/13
+R18 | atr1 > 0.336 VE hour > 15.000 | öğr n=16527 ort=0.158% | doğr n=8134 ort=-0.206% top=-1675.9% | bot -59.68 USD (öğr -29.96 / doğr -29.72) düşüş 64.41 artı ay 3/13
+R04 | atr1 > 0.249 VE hour > 6.000 | öğr n=52193 ort=0.050% | doğr n=27595 ort=-0.150% top=-4148.4% | bot 3.49 USD (öğr 1.79 / doğr 1.70) düşüş 37.64 artı ay 7/13
+R12 | atr1 > 0.199 VE hour > 13.000 | öğr n=46883 ort=0.055% | doğr n=25191 ort=-0.177% top=-4457.3% | bot -28.28 USD (öğr -12.88 / doğr -15.40) düşüş 40.30 artı ay 5/13
+R19 | atr1 > 0.254 VE hour > 14.000 | öğr n=27139 ort=0.094% | doğr n=12908 ort=-0.107% top=-1382.9% | bot -8.95 USD (öğr -38.11 / doğr 29.15) düşüş 44.64 artı ay 7/13
+R18 | atr1 > 0.336 VE hour > 6.000 | öğr n=37872 ort=0.067% | doğr n=20401 ort=-0.170% top=-3459.2% | bot -38.24 USD (öğr 10.59 / doğr -48.83) düşüş 51.20 artı ay 4/13
+R11 | atr1 > 0.345 VE hour > 13.000 | öğr n=23458 ort=0.107% | doğr n=11289 ort=-0.121% top=-1371.4% | bot -13.95 USD (öğr -3.05 / doğr -10.90) düşüş 39.87 artı ay 6/13
+R08 | atr1 > 0.365 VE hour > 16.000 | öğr n=11339 ort=0.212% | doğr n=5044 ort=-0.012% top=-61.3% | bot 31.70 USD (öğr 41.99 / doğr -10.29) düşüş 34.96 artı ay 8/13
+R12 | atr1 > 0.250 VE hour > 8.000 | öğr n=45232 ort=0.053% | doğr n=24244 ort=-0.164% top=-3972.3% | bot -61.63 USD (öğr -45.24 / doğr -16.40) düşüş 91.99 artı ay 5/13
+R16 | atr1 > 0.335 VE hour > 11.000 | öğr n=29411 ort=0.081% | doğr n=15640 ort=-0.137% top=-2138.7% | bot -17.97 USD (öğr -4.06 / doğr -13.91) düşüş 28.55 artı ay 4/13
+R18 | ema99 <= -3.099 VE atr1 > 0.336 | öğr n=14291 ort=0.164% | doğr n=8440 ort=-0.319% top=-2690.9% | bot 33.53 USD (öğr 20.18 / doğr 13.35) düşüş 16.99 artı ay 6/13
+R18 | ema99 <= -3.846 VE hour > 13.000 | öğr n=42271 ort=0.055% | doğr n=38978 ort=-0.126% top=-4900.2% | bot -76.07 USD (öğr -49.26 / doğr -26.81) düşüş 78.90 artı ay 2/13
+R18 | ema99 <= -4.848 VE hour > 13.000 | öğr n=21499 ort=0.108% | doğr n=21885 ort=-0.116% top=-2537.2% | bot -37.47 USD (öğr -28.66 / doğr -8.81) düşüş 52.82 artı ay 5/13
+R08 | atr1 > 0.256 VE hour > 16.000 | öğr n=23377 ort=0.098% | doğr n=11111 ort=-0.095% top=-1052.8% | bot 9.43 USD (öğr 13.95 / doğr -4.52) düşüş 20.19 artı ay 7/13
+R18 | ema99 <= -1.683 VE atr1 > 0.336 | öğr n=19152 ort=0.117% | doğr n=10794 ort=-0.291% top=-3146.0% | bot -28.74 USD (öğr -22.88 / doğr -5.85) düşüş 46.03 artı ay 6/13
+R18 | ema99 <= -3.099 VE atr1 > 0.243 | öğr n=32389 ort=0.068% | doğr n=19385 ort=-0.225% top=-4364.9% | bot -47.49 USD (öğr -44.63 / doğr -2.86) düşüş 59.83 artı ay 5/13
+R18 | ema99 <= -3.846 VE atr1 > 0.243 | öğr n=24702 ort=0.089% | doğr n=15450 ort=-0.226% top=-3493.7% | bot -10.83 USD (öğr -23.62 / doğr 12.79) düşüş 31.19 artı ay 5/13
+R12 | atr1 > 0.358 VE hour > 16.000 | öğr n=8579 ort=0.255% | doğr n=3783 ort=-0.155% top=-586.6% | bot -36.28 USD (öğr -15.20 / doğr -21.08) düşüş 48.82 artı ay 4/13
+R17 | atr1 > 0.341 VE hour > 8.000 | öğr n=31534 ort=0.068% | doğr n=16985 ort=-0.119% top=-2018.2% | bot 20.26 USD (öğr 14.13 / doğr 6.13) düşüş 29.01 artı ay 10/13
+R16 | atr1 > 0.335 VE hour > 9.000 | öğr n=33028 ort=0.065% | doğr n=17350 ort=-0.138% top=-2400.5% | bot -17.15 USD (öğr -6.62 / doğr -10.54) düşüş 45.97 artı ay 8/13
+R12 | atr1 > 0.199 VE hour > 11.000 | öğr n=56807 ort=0.037% | doğr n=32177 ort=-0.144% top=-4635.7% | bot -25.85 USD (öğr 0.15 / doğr -26.00) düşüş 44.85 artı ay 4/13
+R12 | atr1 > 0.250 VE hour > 16.000 | öğr n=17526 ort=0.119% | doğr n=8494 ort=-0.143% top=-1213.3% | bot 18.63 USD (öğr 34.82 / doğr -16.18) düşüş 29.07 artı ay 8/13
+R11 | atr1 > 0.345 VE hour > 11.000 | öğr n=28437 ort=0.073% | doğr n=14949 ort=-0.121% top=-1804.3% | bot 1.22 USD (öğr -2.14 / doğr 3.35) düşüş 36.06 artı ay 8/13
+R17 | atr1 > 0.341 VE hour > 6.000 | öğr n=35292 ort=0.058% | doğr n=18754 ort=-0.132% top=-2484.4% | bot 21.31 USD (öğr 19.32 / doğr 1.99) düşüş 25.04 artı ay 9/13
+R08 | atr1 > 0.256 VE hour > 9.000 | öğr n=54817 ort=0.037% | doğr n=28872 ort=-0.091% top=-2614.2% | bot -60.34 USD (öğr -65.82 / doğr 5.48) düşüş 65.49 artı ay 3/13
+R12 | atr1 > 0.358 VE hour > 18.000 | öğr n=5951 ort=0.332% | doğr n=2381 ort=-0.040% top=-94.5% | bot -20.21 USD (öğr 5.58 / doğr -25.79) düşüş 29.54 artı ay 5/13
+R08 | atr1 > 0.204 VE hour > 14.000 | öğr n=51534 ort=0.038% | doğr n=26012 ort=-0.162% top=-4212.8% | bot -51.10 USD (öğr -37.81 / doğr -13.29) düşüş 59.80 artı ay 7/13
+R11 | atr1 > 0.245 VE hour > 13.000 | öğr n=47518 ort=0.040% | doğr n=23753 ort=-0.148% top=-3508.0% | bot -10.63 USD (öğr -15.95 / doğr 5.32) düşüş 28.56 artı ay 7/13
+R19 | atr1 > 0.365 VE hour > 16.000 | öğr n=8755 ort=0.214% | doğr n=3797 ort=0.037% top=140.0% | bot 24.35 USD (öğr 29.75 / doğr -5.40) düşüş 23.01 artı ay 7/13
+R12 | utc <= -3.741 VE btc > 0.000 | öğr n=22910 ort=0.082% | doğr n=15383 ort=-0.393% top=-6049.8% | bot -68.22 USD (öğr -35.33 / doğr -32.89) düşüş 77.15 artı ay 5/13
+R08 | atr1 > 0.256 VE hour > 19.000 | öğr n=12640 ort=0.135% | doğr n=5386 ort=0.066% top=356.5% | bot 41.07 USD (öğr 23.27 / doğr 17.81) düşüş 12.04 artı ay 7/13
+R08 | atr1 > 0.365 VE hour > 19.000 | öğr n=5912 ort=0.281% | doğr n=2526 ort=0.185% top=467.9% | bot 11.69 USD (öğr 3.72 / doğr 7.97) düşüş 28.94 artı ay 8/13
+R08 | atr1 > 0.365 VE hour > 6.000 | öğr n=32401 ort=0.048% | doğr n=16393 ort=-0.108% top=-1773.5% | bot 4.27 USD (öğr 4.13 / doğr 0.15) düşüş 34.13 artı ay 9/13
+R11 | atr1 > 0.345 VE hour > 16.000 | öğr n=13262 ort=0.115% | doğr n=6000 ort=0.003% top=20.4% | bot 45.62 USD (öğr 58.54 / doğr -12.92) düşüş 24.53 artı ay 9/13
+R19 | atr1 > 0.254 VE hour > 6.000 | öğr n=52332 ort=0.027% | doğr n=27148 ort=-0.099% top=-2692.7% | bot -41.80 USD (öğr -30.57 / doğr -11.23) düşüş 64.63 artı ay 6/13
+R19 | utc > 2.777 VE atr4 > 3.441 | öğr n=16437 ort=0.086% | doğr n=6694 ort=0.000% top=1.4% | bot 64.29 USD (öğr 43.87 / doğr 20.42) düşüş 21.07 artı ay 10/13
+R19 | utc > 2.777 VE atr4 > 3.841 | öğr n=12498 ort=0.112% | doğr n=4551 ort=0.037% top=170.2% | bot 71.15 USD (öğr 58.46 / doğr 12.69) düşüş 26.59 artı ay 9/13
+R16 | atr1 > 0.335 VE hour > 6.000 | öğr n=39199 ort=0.034% | doğr n=20285 ort=-0.138% top=-2796.3% | bot -61.21 USD (öğr -38.47 / doğr -22.74) düşüş 72.36 artı ay 4/13
+R19 | atr1 > 0.202 VE hour > 14.000 | öğr n=41326 ort=0.033% | doğr n=20935 ort=-0.093% top=-1954.2% | bot -16.77 USD (öğr -12.31 / doğr -4.46) düşüş 30.04 artı ay 8/13
+R11 | atr1 > 0.345 VE hour > 18.000 | öğr n=9252 ort=0.125% | doğr n=3754 ort=0.060% top=224.7% | bot 19.51 USD (öğr 19.02 / doğr 0.49) düşüş 30.35 artı ay 6/13
+R17 | age > 34.000 VE hour > 13.000 | öğr n=17678 ort=0.064% | doğr n=16311 ort=-0.053% top=-866.2% | bot -23.79 USD (öğr -9.25 / doğr -14.53) düşüş 26.47 artı ay 5/13
+R16 | atr1 > 0.240 VE hour > 13.000 | öğr n=49164 ort=0.023% | doğr n=25371 ort=-0.118% top=-2982.4% | bot -7.28 USD (öğr 18.51 / doğr -25.79) düşüş 39.71 artı ay 7/13
+R11 | atr1 > 0.245 VE hour > 16.000 | öğr n=26894 ort=0.037% | doğr n=13012 ort=-0.083% top=-1076.4% | bot 51.47 USD (öğr 51.28 / doğr 0.19) düşüş 12.56 artı ay 9/13
+R17 | ema99 <= -4.912 VE hour > 13.000 | öğr n=20097 ort=0.041% | doğr n=20484 ort=-0.114% top=-2341.1% | bot -54.91 USD (öğr -42.33 / doğr -12.57) düşüş 66.73 artı ay 3/13
+R17 | age > 34.000 VE atr1 > 0.245 | öğr n=10874 ort=0.073% | doğr n=5755 ort=-0.037% top=-211.5% | bot -17.37 USD (öğr -8.34 / doğr -9.02) düşüş 20.34 artı ay 6/13
+R17 | spread <= 2.649 VE atr1 > 0.341 | öğr n=23508 ort=0.033% | doğr n=11257 ort=-0.238% top=-2678.5% | bot -63.46 USD (öğr -47.26 / doğr -16.21) düşüş 75.58 artı ay 5/13
+R11 | atr1 > 0.345 VE hour > 8.000 | öğr n=34205 ort=0.022% | doğr n=17734 ort=-0.125% top=-2215.6% | bot -59.41 USD (öğr -26.37 / doğr -33.05) düşüş 89.54 artı ay 6/13
+R17 | age > 34.000 VE hour > 11.000 | öğr n=22400 ort=0.031% | doğr n=20704 ort=-0.078% top=-1623.3% | bot -42.80 USD (öğr -27.11 / doğr -15.69) düşüş 44.90 artı ay 3/13
+R11 | atr1 > 0.245 VE hour > 21.000 | öğr n=6502 ort=0.093% | doğr n=2581 ort=-0.049% top=-126.8% | bot -12.35 USD (öğr -3.88 / doğr -8.46) düşüş 32.67 artı ay 7/13
+R11 | atr1 > 0.245 VE hour > 18.000 | öğr n=18617 ort=0.032% | doğr n=8060 ort=0.006% top=49.2% | bot 35.51 USD (öğr 19.26 / doğr 16.25) düşüş 13.39 artı ay 8/13
+R17 | atr1 > 0.245 VE hour > 21.000 | öğr n=6005 ort=0.098% | doğr n=2625 ort=-0.061% top=-160.4% | bot -3.34 USD (öğr -16.01 / doğr 12.67) düşüş 19.63 artı ay 7/13
+R17 | age > 34.000 VE atr1 > 0.341 | öğr n=5151 ort=0.112% | doğr n=2668 ort=-0.037% top=-97.9% | bot -2.70 USD (öğr -0.56 / doğr -2.15) düşüş 28.69 artı ay 6/13
+R16 | atr1 > 0.335 VE hour > 16.000 | öğr n=13737 ort=0.040% | doğr n=6510 ort=-0.060% top=-387.4% | bot 10.40 USD (öğr 23.27 / doğr -12.86) düşüş 28.51 artı ay 8/13
+R16 | atr1 > 0.240 VE hour > 21.000 | öğr n=6885 ort=0.070% | doğr n=2983 ort=-0.059% top=-174.8% | bot 6.36 USD (öğr -14.78 / doğr 21.13) düşüş 24.38 artı ay 7/13
+R16 | utc > 2.531 VE atr4 > 4.329 | öğr n=13154 ort=0.028% | doğr n=4935 ort=-0.128% top=-630.8% | bot -48.54 USD (öğr -0.04 / doğr -48.50) düşüş 70.42 artı ay 4/13
+R11 | ema99 > 3.696 VE hour > 18.000 | öğr n=11531 ort=0.020% | doğr n=12039 ort=-0.030% top=-366.9% | bot -8.07 USD (öğr 14.08 / doğr -22.15) düşüş 28.17 artı ay 7/13
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 8/234
+R03 | hour > 2.000 VE btc > 0.000 | öğr ort=0.189% n=51653 | doğr ort=0.091% n=38007 | bot öğr -11.67 / doğr 14.59 USD, düşüş 26.78, artı ay 7/13
+   aylar: 2025-12 -3.28 · 2026-01 4.36 · 2026-02 -11.71 · 2026-03 -7.36 · 2026-04 -0.03 · 2026-05 -2.57 · 2026-06 9.87 · 2026-07 1.29 · 2026-08 7.73 · 2026-09 4.01 · 2026-10 -5.16 · 2026-11 3.74 · 2026-12 2.04
+R03 | hour > 7.000 VE btc > 0.000 | öğr ort=0.241% n=40447 | doğr ort=0.066% n=29532 | bot öğr 12.07 / doğr 20.87 USD, düşüş 17.47, artı ay 8/13
+   aylar: 2025-12 -0.20 · 2026-01 -3.77 · 2026-02 -3.22 · 2026-03 -0.84 · 2026-04 6.23 · 2026-05 1.90 · 2026-06 12.07 · 2026-07 3.13 · 2026-08 6.85 · 2026-09 4.94 · 2026-10 -6.74 · 2026-11 9.86 · 2026-12 2.74
+R08 | atr1 > 0.256 VE hour > 19.000 | öğr ort=0.135% n=12640 | doğr ort=0.066% n=5386 | bot öğr 23.27 / doğr 17.81 USD, düşüş 12.04, artı ay 7/13
+   aylar: 2025-12 13.43 · 2026-01 -1.71 · 2026-02 -0.02 · 2026-03 2.42 · 2026-04 9.92 · 2026-05 2.61 · 2026-06 -1.36 · 2026-07 -2.90 · 2026-08 10.17 · 2026-09 -2.27 · 2026-10 -1.13 · 2026-11 10.17 · 2026-12 1.75
+R08 | atr1 > 0.365 VE hour > 19.000 | öğr ort=0.281% n=5912 | doğr ort=0.185% n=2526 | bot öğr 3.72 / doğr 7.97 USD, düşüş 28.94, artı ay 8/13
+   aylar: 2025-12 12.67 · 2026-01 -4.38 · 2026-02 -21.71 · 2026-03 5.27 · 2026-04 8.14 · 2026-05 7.73 · 2026-06 -0.70 · 2026-07 5.54 · 2026-08 -5.23 · 2026-09 0.56 · 2026-10 3.20 · 2026-11 1.61 · 2026-12 -1.01
+R19 | utc > 2.777 VE atr4 > 3.441 | öğr ort=0.086% n=16437 | doğr ort=0.000% n=6694 | bot öğr 43.87 / doğr 20.42 USD, düşüş 21.07, artı ay 10/13
+   aylar: 2025-12 3.63 · 2026-01 -8.43 · 2026-02 0.30 · 2026-03 7.11 · 2026-04 15.84 · 2026-05 11.06 · 2026-06 -1.89 · 2026-07 13.82 · 2026-08 1.08 · 2026-09 1.45 · 2026-10 3.10 · 2026-11 18.52 · 2026-12 -1.31
+R19 | utc > 2.777 VE atr4 > 3.841 | öğr ort=0.112% n=12498 | doğr ort=0.037% n=4551 | bot öğr 58.46 / doğr 12.69 USD, düşüş 26.59, artı ay 9/13
+   aylar: 2025-12 7.42 · 2026-01 -6.49 · 2026-02 11.95 · 2026-03 6.77 · 2026-04 17.16 · 2026-05 8.36 · 2026-06 8.54 · 2026-07 15.84 · 2026-08 -15.92 · 2026-09 5.91 · 2026-10 -10.04 · 2026-11 24.91 · 2026-12 -3.27
+R11 | atr1 > 0.345 VE hour > 18.000 | öğr ort=0.125% n=9252 | doğr ort=0.060% n=3754 | bot öğr 19.02 / doğr 0.49 USD, düşüş 30.35, artı ay 6/13
+   aylar: 2025-12 1.40 · 2026-01 12.55 · 2026-02 -5.22 · 2026-03 -0.24 · 2026-04 2.99 · 2026-05 20.21 · 2026-06 -1.70 · 2026-07 -6.43 · 2026-08 -3.40 · 2026-09 7.22 · 2026-10 -14.36 · 2026-11 10.51 · 2026-12 -4.03
+R11 | atr1 > 0.245 VE hour > 18.000 | öğr ort=0.032% n=18617 | doğr ort=0.006% n=8060 | bot öğr 19.26 / doğr 16.25 USD, düşüş 13.39, artı ay 8/13
+   aylar: 2025-12 5.05 · 2026-01 2.40 · 2026-02 -0.58 · 2026-03 1.89 · 2026-04 2.65 · 2026-05 12.38 · 2026-06 -7.55 · 2026-07 6.19 · 2026-08 -2.28 · 2026-09 10.95 · 2026-10 -4.54 · 2026-11 14.81 · 2026-12 -5.85
