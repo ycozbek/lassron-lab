@@ -1,0 +1,13 @@
+ARAŞTIRMA · aday2_gecen_yil · 583 coin · 2024-12-07 00:00 → 2025-12-07 00:00 UTC · doğrulama başlangıcı 2025-08-07 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+R00 v3: hedef 3 ATR, 4s Lassron çıkışı: n=303152 öğr ort=-0.163% (top -29701.1) | doğr ort=-0.091% (top -10988.5) | bot -23.24 USD (öğr -10.88 / doğr -12.36), düşüş 25.06, artı ay 6/13
+
+VERİLEN KURALLAR
+R00 | UTC açılışından düşüş %9'dan fazla VE 1 dk ATR %0,9 altı | öğr n=5790 ort=-0.778% | doğr n=5245 ort=0.050% top=260.6% | bot -6.31 USD (öğr -10.36 / doğr 4.04) düşüş 32.14 artı ay 5/13
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 1/1
+R00 | UTC açılışından düşüş %9'dan fazla VE 1 dk ATR %0,9 altı | öğr ort=-0.778% n=5790 | doğr ort=0.050% n=5245 | bot öğr -10.36 / doğr 4.04 USD, düşüş 32.14, artı ay 5/13
+   aylar: 2024-12 1.74 · 2025-01 -0.41 · 2025-02 -6.08 · 2025-03 7.42 · 2025-04 -0.86 · 2025-05 -7.71 · 2025-06 -17.14 · 2025-07 11.33 · 2025-08 6.04 · 2025-09 -1.02 · 2025-10 -2.33 · 2025-11 3.25 · 2025-12 -0.55
