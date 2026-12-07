@@ -1,0 +1,6 @@
+deneme,ad,kural,ogr_n,ogr_top,ogr_ort,dogr_n,dogr_top,dogr_ort,bot_alinan,bot_usd,bot_ogr_usd,bot_dogr_usd,bot_dusus_usd,bot_arti_ay,ay,likidasyon
+R00,v3: hedef 3 ATR, 4s Lassron çıkışı,filtresiz,278072,-21375.5,-0.077,205855,-15257.5,-0.074,2750,-44.64,-43.84,-0.80,51.25,3,13,2
+R03,hedef 9 ATR, 4s Lassron çıkışı,filtresiz,103852,-5727.6,-0.055,75982,1637.8,0.022,1040,-6.32,-11.97,5.66,31.92,7,13,2
+R00,v3: hedef 3 ATR, 4s Lassron çıkışı,"BTC rejimi işlem yönünde",157266,-5760.4,-0.037,115064,-5664.6,-0.049,2296,7.77,8.82,-1.05,20.48,6,13,1
+R03,hedef 9 ATR, 4s Lassron çıkışı,"BTC rejimi işlem yönünde",59718,4760.4,0.080,43345,6853.1,0.158,847,-6.01,-9.47,3.46,17.12,5,13,1
+R03,hedef 9 ATR, 4s Lassron çıkışı,"BTC rejimi işlem yönünde VE saat > 7 (UTC)",40447,9733.3,0.241,29532,1936.8,0.066,811,32.93,12.07,20.87,17.47,8,13,0
