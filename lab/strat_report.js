@@ -68,6 +68,31 @@ module.exports = function report(files, plan, RES) {
     }
     L.push('');
   });
+  // aynı anda açık işlem sınırı değişirse ne olur (her işlem 10 USD, kaldıraç 1)
+  function portfolioK(sel, K) {
+    const o = sel.slice().sort((a, b) => A.et[a] - A.et[b] || A.coin[a] - A.coin[b]); const open = [], taken = []; let peak = 0;
+    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] <= A.et[i]) open.splice(j, 1); if (open.length < K) { open.push(A.xt[i]); taken.push(i); peak = Math.max(peak, open.length); } }
+    let a = 0, b = 0, eq = 0, pk = 0, dd = 0; const mon = new Map();
+    for (const i of taken.sort((x, y) => A.xt[x] - A.xt[y])) { const p = A.mae[i] >= 0.9 ? -USD : USD * A.ret[i]; if (A.et[i] < CUT) a += p; else b += p; eq += p; pk = Math.max(pk, eq); dd = Math.max(dd, pk - eq); const d = new Date(A.xt[i] * 60000), mk = d.getUTCFullYear() * 100 + d.getUTCMonth(); mon.set(mk, (mon.get(mk) || 0) + p); }
+    return { n: taken.length, usd: a + b, a, b, dd, peak, pos: [...mon.values()].filter(x => x > 0).length, months: mon.size };
+  }
+  const S = ['SLOT SAYISINA GÖRE (her işlem ' + USD + ' USD, kaldıraç 1; gereken teminat = en çok aynı anda açık işlem x ' + USD + ' USD)', ''];
+  const scsv = ['deneme,filtre,slot,alinan,usd,ogr_usd,dogr_usd,dusus,en_cok_acik,gereken_teminat,arti_ay,ay'];
+  variants.forEach((vid, vi) => {
+    const base = []; for (let i = 0; i < N; i++) if (A.v[i] === vi) base.push(i);
+    for (const [nm, fn] of filters.filter(f => ['tümü', 'olay ≥10 coin', 'olay ≥5 coin', 'BTC 15 dk aynı yönde ≤ -%1', 'olay ≥5 coin VE BTC ≤ -%0,5'].includes(f[0]))) {
+      const sel = base.filter(fn);
+      S.push(`${vid} · ${nm}`);
+      for (const K of [3, 10, 20, 50, 100000]) {
+        const p = portfolioK(sel, K);
+        S.push(`  ${(K > 1000 ? 'sınırsız' : K + ' slot').padEnd(9)} alınan ${String(p.n).padStart(6)} · ${f2(p.usd).padStart(9)} USD (öğr ${f2(p.a)} / doğr ${f2(p.b)}) · düşüş ${f2(p.dd)} · en çok açık ${p.peak} (teminat ${p.peak * USD} USD) · artı ay ${p.pos}/${p.months}`);
+        scsv.push([vid, `"${nm}"`, K > 1000 ? 'sinirsiz' : K, p.n, f2(p.usd), f2(p.a), f2(p.b), f2(p.dd), p.peak, p.peak * USD, p.pos, p.months].join(','));
+      }
+    }
+    S.push('');
+  });
+  fs.writeFileSync(path.join(OUT, 'slotlar.txt'), S.join('\n'));
+  fs.writeFileSync(path.join(OUT, 'slotlar.csv'), scsv.join('\n'));
   fs.writeFileSync(path.join(OUT, 'ayrinti.txt'), L.join('\n'));
   fs.writeFileSync(path.join(OUT, 'ayrinti.csv'), csv.join('\n'));
   console.log('ayrıntı raporu yazıldı');
