@@ -47,7 +47,9 @@ function signals(V, d, aux) {
       const q15 = pq[i + 1] - pq[i - 14], qAvg = (pq[j + 1] - pq[j + 1 - n]) / n * 15;
       if (Math.abs(z) < V.Z || !(qAvg > 0) || q15 < V.volx * qAvg) continue;
       const dd = Math.abs(d.c[i] - d.c[i - 15]), s = Math.sign(mv);
-      side[i] = V.fam === 'fade' ? -s : s; tpd[i] = V.tpK * dd; sld[i] = V.slK * dd;
+      const sd = V.fam === 'fade' ? -s : s;
+      if ((V.side === 'L' && sd < 0) || (V.side === 'S' && sd > 0)) continue;
+      side[i] = sd; tpd[i] = V.tpK * dd; sld[i] = V.slK * dd;
     }
   } else if (V.fam === 'leadlag') {
     const { btcIdx, btc } = aux;
@@ -80,7 +82,8 @@ function simulate(V, d, sg) {
   const N = d.c.length, out = [];
   let pos = 0, ep = 0, et = 0, ei = 0, tp = 0, sl = 0, mae = 0, pend = 0, pTP = 0, pSL = 0;
   const close = (i, px, why) => {
-    const r = pos * (px - ep) / ep - 2 * FEE;
+    // kâr al limit emirle (maker %0,02) verilirse çıkış komisyonu düşer; diğer çıkışlar market (taker %0,05)
+    const r = pos * (px - ep) / ep - FEE - (V.makerTP && why === 'TP' ? 0.0002 : FEE);
     out.push({ side: pos, et, xt: d.t[i], ret: r, mae, rsn: REASONS.indexOf(why) });
     pos = 0;
   };
