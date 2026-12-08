@@ -1,0 +1,16 @@
+ARAŞTIRMA · yeni3_gecen_yil · 596 coin · 2024-12-07 00:00 → 2025-12-07 00:00 UTC · doğrulama başlangıcı 2025-08-07 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+Z10_55_60 z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, iki yön, kâr al limit emir: n=21160 öğr ort=0.265% (top 2457.5) | doğr ort=1.022% (top 12152.7) | bot -220.65 USD (öğr -69.08 / doğr -151.57), düşüş 227.86, artı ay 3/13
+Z10_710_60 z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, iki yön, kâr al limit emir: n=15422 öğr ort=0.408% (top 2803.7) | doğr ort=1.473% (top 12593.2) | bot -145.26 USD (öğr -55.91 / doğr -89.36), düşüş 163.62, artı ay 4/13
+Z10_55_60_L z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=11840 öğr ort=0.318% (top 1509.5) | doğr ort=1.983% (top 14061.9) | bot -225.00 USD (öğr -95.21 / doğr -129.79), düşüş 229.64, artı ay 2/13
+Z10_710_60_L z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=9259 öğr ort=0.591% (top 2207.7) | doğr ort=2.203% (top 12161.2) | bot -177.63 USD (öğr -73.44 / doğr -104.19), düşüş 180.91, artı ay 1/13
+Z8_55_60_L z≥8, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=19922 öğr ort=0.036% (top 329.7) | doğr ort=1.285% (top 13736.0) | bot -340.56 USD (öğr -175.70 / doğr -164.86), düşüş 347.76, artı ay 0/13
+Z8_710_60_L z≥8, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=15498 öğr ort=0.132% (top 945.0) | doğr ort=1.265% (top 10565.4) | bot -240.60 USD (öğr -99.63 / doğr -140.97), düşüş 245.92, artı ay 1/13
+Z10_710_240_L z≥10, hedef %70 geri çekilme, stop %100 uzama, 240 dk, sadece düşüş sonrası long, kâr al limit emir: n=9239 öğr ort=0.763% (top 2848.2) | doğr ort=2.597% (top 14301.6) | bot -156.88 USD (öğr -69.59 / doğr -87.29), düşüş 160.17, artı ay 2/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
