@@ -1,0 +1,5 @@
+{
+ "not": "Geçen yıl sonuçlarına bakılmadan ÖNCE, sadece bu yılın ilk 8 ayına göre seçildi (2026-12-08).",
+ "birincil": {"deneme": "Z10_710_60_L", "filtre": "olay ≥10 coin", "kural": "Coin 15 dakikada olağan oynaklığının 10 katı düşmüş ve hacim 3 katına çıkmışsa, son 15 dakikada en az 10 coin aynı sinyali verdiyse long; hedef düşüşün %70'i geri gelmesi (limit emir), stop düşüşün %100'ü kadar daha inmesi, en fazla 60 dakika."},
+ "ikincil": {"deneme": "Z10_710_60_L", "filtre": "BTC 15 dk aynı yönde ≤ -%1", "kural": "Aynı giriş, filtre olarak BTC'nin son 15 dakikada en az %1 düşmüş olması."}
+}
