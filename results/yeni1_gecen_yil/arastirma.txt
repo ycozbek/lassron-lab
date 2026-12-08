@@ -1,0 +1,21 @@
+ARAŞTIRMA · yeni1_gecen_yil · 596 coin · 2024-12-07 00:00 → 2025-12-07 00:00 UTC · doğrulama başlangıcı 2025-08-07 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+S01 Sert hareket sonrası dönüş: z≥4, hacim≥3x, hedef %50 geri çekilme, stop %50 uzama, 60 dk: n=231398 öğr ort=-0.111% (top -14954.3) | doğr ort=0.041% (top 3946.1) | bot -1142.45 USD (öğr -661.41 / doğr -481.04), düşüş 1144.85, artı ay 0/13
+S02 Dönüş: z≥4, hedef %30, stop %60, 60 dk: n=259746 öğr ort=-0.101% (top -15094.2) | doğr ort=-0.093% (top -10292.8) | bot -1097.24 USD (öğr -550.07 / doğr -547.17), düşüş 1129.93, artı ay 1/13
+S03 Dönüş: z≥6, hedef %50, stop %50, 60 dk: n=80174 öğr ort=-0.086% (top -3740.8) | doğr ort=0.232% (top 8558.7) | bot -773.83 USD (öğr -423.25 / doğr -350.58), düşüş 786.36, artı ay 0/13
+S04 Dönüş: z≥6, hedef %30, stop %60, 60 dk: n=90302 öğr ort=-0.080% (top -3847.0) | doğr ort=-0.109% (top -4630.7) | bot -779.37 USD (öğr -354.05 / doğr -425.32), düşüş 825.69, artı ay 1/13
+S05 Sert hareketin devamı: z≥4, hedef 1x hareket, stop %50, 60 dk: n=182416 öğr ort=-0.081% (top -8575.6) | doğr ort=-0.178% (top -13675.5) | bot -190.82 USD (öğr -87.44 / doğr -103.38), düşüş 217.36, artı ay 2/13
+S06 Devam: z≥6, hedef 1x, stop %50, 60 dk: n=64287 öğr ort=-0.080% (top -2784.7) | doğr ort=-0.279% (top -8196.8) | bot 18.73 USD (öğr 69.34 / doğr -50.62), düşüş 119.69, artı ay 5/13
+S07 BTC peşinden: BTC 5 dk ≥%0,4, coin geride, 15 dk: n=398704 öğr ort=-0.101% (top -25784.8) | doğr ort=-0.085% (top -12027.2) | bot -130.92 USD (öğr -90.14 / doğr -40.78), düşüş 131.00, artı ay 0/13
+S08 BTC peşinden: BTC 5 dk ≥%0,4, 30 dk: n=366402 öğr ort=-0.100% (top -23422.1) | doğr ort=-0.084% (top -11037.1) | bot -115.12 USD (öğr -83.54 / doğr -31.58), düşüş 116.06, artı ay 1/13
+S09 BTC peşinden: BTC 5 dk ≥%0,7, 15 dk: n=56979 öğr ort=-0.104% (top -4044.0) | doğr ort=-0.009% (top -154.2) | bot -12.17 USD (öğr -7.63 / doğr -4.54), düşüş 16.29, artı ay 2/13
+S10 BTC peşinden: BTC 5 dk ≥%0,7, 30 dk: n=52628 öğr ort=-0.102% (top -3641.9) | doğr ort=-0.007% (top -115.7) | bot -12.79 USD (öğr -10.19 / doğr -2.60), düşüş 15.27, artı ay 2/13
+S11 Hacimli 1 saatlik kırılım: hedef 3 ATR, stop 1,5 ATR, 120 dk: n=945716 öğr ort=-0.108% (top -62813.4) | doğr ort=-0.098% (top -35826.7) | bot -2455.23 USD (öğr -1604.73 / doğr -850.50), düşüş 2466.26, artı ay 0/13
+S12 Hacimli kırılım + 4s Lassron onayı: n=349101 öğr ort=-0.108% (top -24023.3) | doğr ort=-0.090% (top -11293.2) | bot -1618.56 USD (öğr -1032.76 / doğr -585.80), düşüş 1620.75, artı ay 0/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
