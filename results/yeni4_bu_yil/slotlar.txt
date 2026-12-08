@@ -1,0 +1,249 @@
+SLOT SAYISINA GÖRE (her işlem 10 USD, kaldıraç 1; gereken teminat = en çok aynı anda açık işlem x 10 USD)
+
+C1 · tümü
+  3 slot    alınan    727 ·    -12.83 USD (öğr 5.95 / doğr -18.77) · düşüş 25.21 · en çok açık 3 (teminat 30 USD) · artı ay 5/13
+  10 slot   alınan   1264 ·     10.38 USD (öğr 18.90 / doğr -8.52) · düşüş 18.45 · en çok açık 10 (teminat 100 USD) · artı ay 8/13
+  20 slot   alınan   1723 ·     28.36 USD (öğr 41.38 / doğr -13.02) · düşüş 28.65 · en çok açık 20 (teminat 200 USD) · artı ay 10/13
+  50 slot   alınan   2604 ·     91.30 USD (öğr 98.46 / doğr -7.15) · düşüş 63.83 · en çok açık 50 (teminat 500 USD) · artı ay 11/13
+  sınırsız  alınan   6159 ·    846.49 USD (öğr 647.65 / doğr 198.85) · düşüş 278.07 · en çok açık 452 (teminat 4520 USD) · artı ay 12/13
+C1 · olay ≥5 coin
+  3 slot    alınan    232 ·      0.48 USD (öğr 3.61 / doğr -3.13) · düşüş 8.26 · en çok açık 3 (teminat 30 USD) · artı ay 7/13
+  10 slot   alınan    608 ·     19.14 USD (öğr 16.49 / doğr 2.65) · düşüş 16.28 · en çok açık 10 (teminat 100 USD) · artı ay 9/13
+  20 slot   alınan    982 ·     38.22 USD (öğr 39.16 / doğr -0.94) · düşüş 26.95 · en çok açık 20 (teminat 200 USD) · artı ay 10/13
+  50 slot   alınan   1815 ·     91.35 USD (öğr 96.26 / doğr -4.91) · düşüş 62.25 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   5297 ·    843.42 USD (öğr 634.71 / doğr 208.71) · düşüş 273.47 · en çok açık 450 (teminat 4500 USD) · artı ay 11/13
+C1 · olay ≥10 coin
+  3 slot    alınan    147 ·     10.82 USD (öğr 9.16 / doğr 1.65) · düşüş 3.39 · en çok açık 3 (teminat 30 USD) · artı ay 10/12
+  10 slot   alınan    451 ·     21.66 USD (öğr 19.41 / doğr 2.25) · düşüş 15.67 · en çok açık 10 (teminat 100 USD) · artı ay 11/12
+  20 slot   alınan    782 ·     33.51 USD (öğr 41.35 / doğr -7.85) · düşüş 27.11 · en çok açık 20 (teminat 200 USD) · artı ay 10/12
+  50 slot   alınan   1564 ·     94.43 USD (öğr 100.75 / doğr -6.33) · düşüş 61.72 · en çok açık 50 (teminat 500 USD) · artı ay 10/12
+  sınırsız  alınan   4973 ·    832.07 USD (öğr 627.47 / doğr 204.60) · düşüş 272.29 · en çok açık 450 (teminat 4500 USD) · artı ay 11/12
+C1 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan    259 ·    -13.45 USD (öğr -5.63 / doğr -7.82) · düşüş 15.75 · en çok açık 3 (teminat 30 USD) · artı ay 7/13
+  10 slot   alınan    581 ·      7.43 USD (öğr 7.52 / doğr -0.09) · düşüş 15.97 · en çok açık 10 (teminat 100 USD) · artı ay 8/13
+  20 slot   alınan    920 ·     28.20 USD (öğr 29.82 / doğr -1.62) · düşüş 29.71 · en çok açık 20 (teminat 200 USD) · artı ay 9/13
+  50 slot   alınan   1707 ·     97.25 USD (öğr 88.43 / doğr 8.82) · düşüş 63.38 · en çok açık 50 (teminat 500 USD) · artı ay 9/13
+  sınırsız  alınan   5065 ·    860.55 USD (öğr 631.04 / doğr 229.51) · düşüş 279.12 · en çok açık 452 (teminat 4520 USD) · artı ay 10/13
+C1 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan    196 ·      1.78 USD (öğr 5.51 / doğr -3.74) · düşüş 8.05 · en çok açık 3 (teminat 30 USD) · artı ay 10/13
+  10 slot   alınan    530 ·     21.44 USD (öğr 19.21 / doğr 2.24) · düşüş 16.28 · en çok açık 10 (teminat 100 USD) · artı ay 11/13
+  20 slot   alınan    896 ·     39.91 USD (öğr 41.88 / doğr -1.96) · düşüş 26.95 · en çok açık 20 (teminat 200 USD) · artı ay 10/13
+  50 slot   alınan   1703 ·     93.18 USD (öğr 98.74 / doğr -5.56) · düşüş 62.25 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   5154 ·    845.69 USD (öğr 637.20 / doğr 208.49) · düşüş 273.47 · en çok açık 450 (teminat 4500 USD) · artı ay 11/13
+
+C2 · tümü
+  3 slot    alınan    583 ·      1.32 USD (öğr 7.76 / doğr -6.44) · düşüş 13.62 · en çok açık 3 (teminat 30 USD) · artı ay 5/13
+  10 slot   alınan   1027 ·     12.93 USD (öğr 12.09 / doğr 0.84) · düşüş 12.67 · en çok açık 10 (teminat 100 USD) · artı ay 8/13
+  20 slot   alınan   1379 ·     24.36 USD (öğr 28.57 / doğr -4.21) · düşüş 14.15 · en çok açık 20 (teminat 200 USD) · artı ay 8/13
+  50 slot   alınan   2067 ·     83.64 USD (öğr 74.98 / doğr 8.66) · düşüş 25.96 · en çok açık 50 (teminat 500 USD) · artı ay 11/13
+  sınırsız  alınan   5322 ·    214.03 USD (öğr 325.43 / doğr -111.40) · düşüş 240.17 · en çok açık 480 (teminat 4800 USD) · artı ay 10/13
+C2 · olay ≥5 coin
+  3 slot    alınan    177 ·      4.06 USD (öğr 0.72 / doğr 3.35) · düşüş 2.97 · en çok açık 3 (teminat 30 USD) · artı ay 9/13
+  10 slot   alınan    480 ·     16.13 USD (öğr 10.36 / doğr 5.77) · düşüş 7.30 · en çok açık 10 (teminat 100 USD) · artı ay 11/13
+  20 slot   alınan    768 ·     34.43 USD (öğr 26.51 / doğr 7.92) · düşüş 12.08 · en çok açık 20 (teminat 200 USD) · artı ay 12/13
+  50 slot   alınan   1407 ·     88.29 USD (öğr 71.51 / doğr 16.78) · düşüş 24.14 · en çok açık 50 (teminat 500 USD) · artı ay 12/13
+  sınırsız  alınan   4594 ·    213.04 USD (öğr 316.10 / doğr -103.05) · düşüş 237.32 · en çok açık 476 (teminat 4760 USD) · artı ay 11/13
+C2 · olay ≥10 coin
+  3 slot    alınan    129 ·      4.34 USD (öğr 3.30 / doğr 1.05) · düşüş 2.26 · en çok açık 3 (teminat 30 USD) · artı ay 8/12
+  10 slot   alınan    354 ·     14.77 USD (öğr 15.41 / doğr -0.64) · düşüş 6.97 · en çok açık 10 (teminat 100 USD) · artı ay 11/12
+  20 slot   alınan    612 ·     39.29 USD (öğr 31.34 / doğr 7.96) · düşüş 8.48 · en çok açık 20 (teminat 200 USD) · artı ay 11/12
+  50 slot   alınan   1217 ·     84.38 USD (öğr 73.75 / doğr 10.63) · düşüş 23.45 · en çok açık 50 (teminat 500 USD) · artı ay 10/12
+  sınırsız  alınan   4319 ·    205.56 USD (öğr 313.56 / doğr -108.00) · düşüş 234.06 · en çok açık 471 (teminat 4710 USD) · artı ay 10/12
+C2 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan    169 ·      0.33 USD (öğr -0.51 / doğr 0.83) · düşüş 3.99 · en çok açık 3 (teminat 30 USD) · artı ay 8/13
+  10 slot   alınan    379 ·     11.76 USD (öğr 5.16 / doğr 6.60) · düşüş 8.83 · en çok açık 10 (teminat 100 USD) · artı ay 9/13
+  20 slot   alınan    609 ·     26.80 USD (öğr 17.20 / doğr 9.60) · düşüş 14.04 · en çok açık 20 (teminat 200 USD) · artı ay 9/13
+  50 slot   alınan   1099 ·     73.29 USD (öğr 48.16 / doğr 25.13) · düşüş 25.84 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   3446 ·    149.04 USD (öğr 251.95 / doğr -102.92) · düşüş 240.05 · en çok açık 480 (teminat 4800 USD) · artı ay 9/13
+C2 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan    143 ·      6.14 USD (öğr 2.94 / doğr 3.20) · düşüş 2.97 · en çok açık 3 (teminat 30 USD) · artı ay 9/13
+  10 slot   alınan    397 ·     17.91 USD (öğr 11.19 / doğr 6.71) · düşüş 6.98 · en çok açık 10 (teminat 100 USD) · artı ay 10/13
+  20 slot   alınan    664 ·     36.89 USD (öğr 24.07 / doğr 12.81) · düşüş 11.77 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   1264 ·     80.91 USD (öğr 58.30 / doğr 22.61) · düşüş 23.82 · en çok açık 50 (teminat 500 USD) · artı ay 12/13
+  sınırsız  alınan   4226 ·    139.54 USD (öğr 237.34 / doğr -97.80) · düşüş 237.01 · en çok açık 476 (teminat 4760 USD) · artı ay 11/13
+
+C3 · tümü
+  3 slot    alınan    474 ·     10.64 USD (öğr 12.86 / doğr -2.23) · düşüş 9.91 · en çok açık 3 (teminat 30 USD) · artı ay 5/13
+  10 slot   alınan    874 ·     21.42 USD (öğr 22.03 / doğr -0.61) · düşüş 7.69 · en çok açık 10 (teminat 100 USD) · artı ay 7/13
+  20 slot   alınan   1202 ·     39.43 USD (öğr 42.63 / doğr -3.21) · düşüş 15.75 · en çok açık 20 (teminat 200 USD) · artı ay 8/13
+  50 slot   alınan   1896 ·     85.44 USD (öğr 87.81 / doğr -2.37) · düşüş 30.13 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   5132 ·    200.08 USD (öğr 333.27 / doğr -133.19) · düşüş 241.06 · en çok açık 480 (teminat 4800 USD) · artı ay 9/13
+C3 · olay ≥5 coin
+  3 slot    alınan    164 ·      3.35 USD (öğr 4.32 / doğr -0.97) · düşüş 1.92 · en çok açık 3 (teminat 30 USD) · artı ay 10/13
+  10 slot   alınan    453 ·     15.97 USD (öğr 17.09 / doğr -1.12) · düşüş 7.86 · en çok açık 10 (teminat 100 USD) · artı ay 11/13
+  20 slot   alınan    732 ·     32.88 USD (öğr 34.64 / doğr -1.76) · düşüş 14.02 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   1375 ·     77.02 USD (öğr 75.62 / doğr 1.40) · düşüş 28.03 · en çok açık 50 (teminat 500 USD) · artı ay 12/13
+  sınırsız  alınan   4537 ·    190.18 USD (öğr 317.15 / doğr -126.97) · düşüş 238.96 · en çok açık 476 (teminat 4760 USD) · artı ay 11/13
+C3 · olay ≥10 coin
+  3 slot    alınan    123 ·      7.09 USD (öğr 5.93 / doğr 1.16) · düşüş 2.11 · en çok açık 3 (teminat 30 USD) · artı ay 10/12
+  10 slot   alınan    334 ·     18.78 USD (öğr 18.90 / doğr -0.12) · düşüş 7.56 · en çok açık 10 (teminat 100 USD) · artı ay 10/12
+  20 slot   alınan    591 ·     37.77 USD (öğr 36.05 / doğr 1.72) · düşüş 12.89 · en çok açık 20 (teminat 200 USD) · artı ay 11/12
+  50 slot   alınan   1188 ·     80.68 USD (öğr 74.06 / doğr 6.62) · düşüş 27.86 · en çok açık 50 (teminat 500 USD) · artı ay 11/12
+  sınırsız  alınan   4271 ·    189.09 USD (öğr 310.90 / doğr -121.81) · düşüş 236.15 · en çok açık 471 (teminat 4710 USD) · artı ay 10/12
+C3 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan    134 ·      5.07 USD (öğr 2.49 / doğr 2.58) · düşüş 4.35 · en çok açık 3 (teminat 30 USD) · artı ay 9/13
+  10 slot   alınan    311 ·     15.24 USD (öğr 10.29 / doğr 4.95) · düşüş 7.81 · en çok açık 10 (teminat 100 USD) · artı ay 9/13
+  20 slot   alınan    507 ·     33.10 USD (öğr 23.87 / doğr 9.23) · düşüş 14.01 · en çok açık 20 (teminat 200 USD) · artı ay 10/13
+  50 slot   alınan    935 ·     70.74 USD (öğr 52.84 / doğr 17.90) · düşüş 30.50 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   3192 ·    140.63 USD (öğr 254.23 / doğr -113.60) · düşüş 241.43 · en çok açık 475 (teminat 4750 USD) · artı ay 10/13
+C3 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan    129 ·      4.61 USD (öğr 4.93 / doğr -0.31) · düşüş 1.31 · en çok açık 3 (teminat 30 USD) · artı ay 10/13
+  10 slot   alınan    360 ·     16.37 USD (öğr 16.81 / doğr -0.44) · düşüş 7.10 · en çok açık 10 (teminat 100 USD) · artı ay 11/13
+  20 slot   alınan    621 ·     31.43 USD (öğr 31.54 / doğr -0.11) · düşüş 12.32 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   1227 ·     64.58 USD (öğr 61.57 / doğr 3.01) · düşüş 27.10 · en çok açık 50 (teminat 500 USD) · artı ay 12/13
+  sınırsız  alınan   4170 ·    111.78 USD (öğr 237.42 / doğr -125.65) · düşüş 238.03 · en çok açık 471 (teminat 4710 USD) · artı ay 11/13
+
+C4 · tümü
+  3 slot    alınan    133 ·     14.07 USD (öğr 6.80 / doğr 7.27) · düşüş 1.77 · en çok açık 3 (teminat 30 USD) · artı ay 8/11
+  10 slot   alınan    301 ·     21.25 USD (öğr 13.40 / doğr 7.85) · düşüş 5.57 · en çok açık 10 (teminat 100 USD) · artı ay 8/11
+  20 slot   alınan    482 ·     36.99 USD (öğr 29.12 / doğr 7.87) · düşüş 11.47 · en çok açık 20 (teminat 200 USD) · artı ay 7/11
+  50 slot   alınan    911 ·     75.71 USD (öğr 66.23 / doğr 9.48) · düşüş 27.95 · en çok açık 50 (teminat 500 USD) · artı ay 8/11
+  sınırsız  alınan   3025 ·    142.41 USD (öğr 287.81 / doğr -145.40) · düşüş 238.89 · en çok açık 450 (teminat 4500 USD) · artı ay 7/11
+C4 · olay ≥5 coin
+  3 slot    alınan     72 ·      2.32 USD (öğr 2.28 / doğr 0.04) · düşüş 2.23 · en çok açık 3 (teminat 30 USD) · artı ay 6/10
+  10 slot   alınan    211 ·     13.80 USD (öğr 13.40 / doğr 0.40) · düşüş 8.84 · en çok açık 10 (teminat 100 USD) · artı ay 7/10
+  20 slot   alınan    387 ·     29.37 USD (öğr 27.31 / doğr 2.06) · düşüş 12.83 · en çok açık 20 (teminat 200 USD) · artı ay 7/10
+  50 slot   alınan    782 ·     63.82 USD (öğr 61.43 / doğr 2.39) · düşüş 27.85 · en çok açık 50 (teminat 500 USD) · artı ay 7/10
+  sınırsız  alınan   2854 ·    127.46 USD (öğr 279.60 / doğr -152.13) · düşüş 237.90 · en çok açık 446 (teminat 4460 USD) · artı ay 7/10
+C4 · olay ≥10 coin
+  3 slot    alınan     58 ·      4.55 USD (öğr 5.10 / doğr -0.54) · düşüş 2.75 · en çok açık 3 (teminat 30 USD) · artı ay 7/9
+  10 slot   alınan    180 ·     17.71 USD (öğr 15.53 / doğr 2.18) · düşüş 5.51 · en çok açık 10 (teminat 100 USD) · artı ay 7/9
+  20 slot   alınan    349 ·     31.18 USD (öğr 29.18 / doğr 2.00) · düşüş 12.44 · en çok açık 20 (teminat 200 USD) · artı ay 7/9
+  50 slot   alınan    719 ·     65.18 USD (öğr 61.76 / doğr 3.41) · düşüş 26.75 · en çok açık 50 (teminat 500 USD) · artı ay 7/9
+  sınırsız  alınan   2742 ·    125.22 USD (öğr 275.42 / doğr -150.20) · düşüş 233.89 · en çok açık 441 (teminat 4410 USD) · artı ay 7/9
+C4 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan     83 ·      9.06 USD (öğr 4.89 / doğr 4.17) · düşüş 1.74 · en çok açık 3 (teminat 30 USD) · artı ay 8/9
+  10 slot   alınan    206 ·     11.98 USD (öğr 10.77 / doğr 1.21) · düşüş 5.57 · en çok açık 10 (teminat 100 USD) · artı ay 6/9
+  20 slot   alınan    338 ·     20.41 USD (öğr 22.07 / doğr -1.65) · düşüş 13.86 · en çok açık 20 (teminat 200 USD) · artı ay 7/9
+  50 slot   alınan    628 ·     37.94 USD (öğr 49.12 / doğr -11.18) · düşüş 32.83 · en çok açık 50 (teminat 500 USD) · artı ay 6/9
+  sınırsız  alınan   2013 ·     67.42 USD (öğr 246.29 / doğr -178.86) · düşüş 238.64 · en çok açık 444 (teminat 4440 USD) · artı ay 7/9
+C4 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan     67 ·      3.25 USD (öğr 2.62 / doğr 0.63) · düşüş 2.23 · en çok açık 3 (teminat 30 USD) · artı ay 6/9
+  10 slot   alınan    191 ·     12.94 USD (öğr 11.69 / doğr 1.25) · düşüş 8.00 · en çok açık 10 (teminat 100 USD) · artı ay 7/9
+  20 slot   alınan    345 ·     24.73 USD (öğr 22.80 / doğr 1.92) · düşüş 11.98 · en çok açık 20 (teminat 200 USD) · artı ay 7/9
+  50 slot   alınan    704 ·     50.89 USD (öğr 46.73 / doğr 4.15) · düşüş 27.00 · en çok açık 50 (teminat 500 USD) · artı ay 7/9
+  sınırsız  alınan   2620 ·     64.27 USD (öğr 214.50 / doğr -150.23) · düşüş 237.06 · en çok açık 446 (teminat 4460 USD) · artı ay 7/9
+
+C5 · tümü
+  3 slot    alınan    730 ·      8.65 USD (öğr 12.21 / doğr -3.56) · düşüş 10.65 · en çok açık 3 (teminat 30 USD) · artı ay 4/13
+  10 slot   alınan   1436 ·     15.59 USD (öğr 16.33 / doğr -0.75) · düşüş 14.45 · en çok açık 10 (teminat 100 USD) · artı ay 5/13
+  20 slot   alınan   2084 ·     43.25 USD (öğr 35.06 / doğr 8.19) · düşüş 14.39 · en çok açık 20 (teminat 200 USD) · artı ay 7/13
+  50 slot   alınan   3423 ·     70.82 USD (öğr 77.35 / doğr -6.53) · düşüş 36.31 · en çok açık 50 (teminat 500 USD) · artı ay 8/13
+  sınırsız  alınan   9255 ·    350.59 USD (öğr 441.80 / doğr -91.21) · düşüş 257.11 · en çok açık 491 (teminat 4910 USD) · artı ay 10/13
+C5 · olay ≥5 coin
+  3 slot    alınan    289 ·      2.80 USD (öğr 1.89 / doğr 0.91) · düşüş 5.11 · en çok açık 3 (teminat 30 USD) · artı ay 8/13
+  10 slot   alınan    811 ·     13.72 USD (öğr 10.48 / doğr 3.24) · düşüş 7.36 · en çok açık 10 (teminat 100 USD) · artı ay 7/13
+  20 slot   alınan   1365 ·     37.98 USD (öğr 26.75 / doğr 11.23) · düşüş 11.94 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   2604 ·     67.84 USD (öğr 68.67 / doğr -0.83) · düşüş 28.83 · en çok açık 50 (teminat 500 USD) · artı ay 9/13
+  sınırsız  alınan   8292 ·    341.69 USD (öğr 425.66 / doğr -83.97) · düşüş 254.09 · en çok açık 487 (teminat 4870 USD) · artı ay 10/13
+C5 · olay ≥10 coin
+  3 slot    alınan    221 ·      1.77 USD (öğr 1.10 / doğr 0.67) · düşüş 2.68 · en çok açık 3 (teminat 30 USD) · artı ay 8/13
+  10 slot   alınan    646 ·     22.99 USD (öğr 13.45 / doğr 9.53) · düşüş 5.43 · en çok açık 10 (teminat 100 USD) · artı ay 10/13
+  20 slot   alınan   1144 ·     37.02 USD (öğr 26.85 / doğr 10.17) · düşüş 12.75 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   2303 ·     69.68 USD (öğr 69.51 / doğr 0.16) · düşüş 28.70 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   7829 ·    336.49 USD (öğr 420.09 / doğr -83.60) · düşüş 251.64 · en çok açık 483 (teminat 4830 USD) · artı ay 10/13
+C5 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan    193 ·      1.36 USD (öğr 4.26 / doğr -2.90) · düşüş 5.77 · en çok açık 3 (teminat 30 USD) · artı ay 8/13
+  10 slot   alınan    476 ·     10.49 USD (öğr 10.99 / doğr -0.50) · düşüş 10.22 · en çok açık 10 (teminat 100 USD) · artı ay 8/13
+  20 slot   alınan    787 ·     32.15 USD (öğr 24.93 / doğr 7.23) · düşüş 13.90 · en çok açık 20 (teminat 200 USD) · artı ay 10/13
+  50 slot   alınan   1506 ·     73.00 USD (öğr 63.08 / doğr 9.93) · düşüş 29.49 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   5327 ·    273.28 USD (öğr 335.35 / doğr -62.07) · düşüş 254.74 · en çok açık 481 (teminat 4810 USD) · artı ay 10/13
+C5 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan    227 ·      5.13 USD (öğr 3.62 / doğr 1.51) · düşüş 3.59 · en çok açık 3 (teminat 30 USD) · artı ay 8/13
+  10 slot   alınan    648 ·     16.06 USD (öğr 15.81 / doğr 0.25) · düşüş 6.87 · en çok açık 10 (teminat 100 USD) · artı ay 9/13
+  20 slot   alınan   1109 ·     43.09 USD (öğr 35.21 / doğr 7.89) · düşüş 10.85 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   2190 ·     63.48 USD (öğr 69.72 / doğr -6.24) · düşüş 28.30 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   7411 ·    235.91 USD (öğr 326.67 / doğr -90.76) · düşüş 251.45 · en çok açık 477 (teminat 4770 USD) · artı ay 11/13
+
+C6 · tümü
+  3 slot    alınan    525 ·     -2.03 USD (öğr 0.12 / doğr -2.15) · düşüş 16.07 · en çok açık 3 (teminat 30 USD) · artı ay 4/13
+  10 slot   alınan    967 ·      0.80 USD (öğr 0.46 / doğr 0.35) · düşüş 14.86 · en çok açık 10 (teminat 100 USD) · artı ay 4/13
+  20 slot   alınan   1331 ·     16.18 USD (öğr 13.14 / doğr 3.05) · düşüş 14.91 · en çok açık 20 (teminat 200 USD) · artı ay 8/13
+  50 slot   alınan   2088 ·     59.79 USD (öğr 40.55 / doğr 19.25) · düşüş 24.73 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   5491 ·    179.69 USD (öğr 215.31 / doğr -35.61) · düşüş 214.50 · en çok açık 461 (teminat 4610 USD) · artı ay 8/13
+C6 · olay ≥5 coin
+  3 slot    alınan    194 ·      0.15 USD (öğr 0.02 / doğr 0.13) · düşüş 2.51 · en çok açık 3 (teminat 30 USD) · artı ay 7/13
+  10 slot   alınan    524 ·      9.29 USD (öğr 4.93 / doğr 4.36) · düşüş 6.16 · en çok açık 10 (teminat 100 USD) · artı ay 10/13
+  20 slot   alınan    829 ·     25.89 USD (öğr 18.44 / doğr 7.45) · düşüş 9.59 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   1548 ·     65.45 USD (öğr 41.02 / doğr 24.43) · düşüş 24.92 · en çok açık 50 (teminat 500 USD) · artı ay 11/13
+  sınırsız  alınan   4884 ·    185.11 USD (öğr 215.94 / doğr -30.83) · düşüş 213.72 · en çok açık 457 (teminat 4570 USD) · artı ay 10/13
+C6 · olay ≥10 coin
+  3 slot    alınan    144 ·      5.38 USD (öğr 2.39 / doğr 2.99) · düşüş 2.31 · en çok açık 3 (teminat 30 USD) · artı ay 9/12
+  10 slot   alınan    387 ·     16.45 USD (öğr 10.76 / doğr 5.68) · düşüş 4.68 · en çok açık 10 (teminat 100 USD) · artı ay 9/12
+  20 slot   alınan    671 ·     32.62 USD (öğr 21.48 / doğr 11.14) · düşüş 9.01 · en çok açık 20 (teminat 200 USD) · artı ay 9/12
+  50 slot   alınan   1344 ·     69.67 USD (öğr 44.11 / doğr 25.56) · düşüş 24.73 · en çok açık 50 (teminat 500 USD) · artı ay 10/12
+  sınırsız  alınan   4612 ·    187.43 USD (öğr 218.09 / doğr -30.66) · düşüş 211.12 · en çok açık 454 (teminat 4540 USD) · artı ay 9/12
+C6 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan    142 ·      3.06 USD (öğr 0.97 / doğr 2.09) · düşüş 2.73 · en çok açık 3 (teminat 30 USD) · artı ay 7/13
+  10 slot   alınan    341 ·     12.14 USD (öğr 3.92 / doğr 8.23) · düşüş 6.37 · en çok açık 10 (teminat 100 USD) · artı ay 7/13
+  20 slot   alınan    556 ·     27.79 USD (öğr 12.08 / doğr 15.71) · düşüş 10.06 · en çok açık 20 (teminat 200 USD) · artı ay 10/13
+  50 slot   alınan   1030 ·     62.21 USD (öğr 24.48 / doğr 37.73) · düşüş 25.06 · en çok açık 50 (teminat 500 USD) · artı ay 10/13
+  sınırsız  alınan   3379 ·    163.63 USD (öğr 178.67 / doğr -15.05) · düşüş 214.83 · en çok açık 451 (teminat 4510 USD) · artı ay 10/13
+C6 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan    149 ·      1.15 USD (öğr 0.85 / doğr 0.29) · düşüş 2.56 · en çok açık 3 (teminat 30 USD) · artı ay 9/13
+  10 slot   alınan    413 ·      9.52 USD (öğr 5.71 / doğr 3.81) · düşüş 6.16 · en çok açık 10 (teminat 100 USD) · artı ay 11/13
+  20 slot   alınan    699 ·     22.72 USD (öğr 15.85 / doğr 6.88) · düşüş 8.74 · en çok açık 20 (teminat 200 USD) · artı ay 11/13
+  50 slot   alınan   1372 ·     52.95 USD (öğr 28.96 / doğr 23.99) · düşüş 24.07 · en çok açık 50 (teminat 500 USD) · artı ay 11/13
+  sınırsız  alınan   4442 ·    115.78 USD (öğr 146.71 / doğr -30.93) · düşüş 212.87 · en çok açık 447 (teminat 4470 USD) · artı ay 10/13
+
+C7 · tümü
+  3 slot    alınan    446 ·      6.89 USD (öğr 13.17 / doğr -6.27) · düşüş 11.89 · en çok açık 3 (teminat 30 USD) · artı ay 5/13
+  10 slot   alınan    841 ·     18.78 USD (öğr 19.74 / doğr -0.96) · düşüş 12.67 · en çok açık 10 (teminat 100 USD) · artı ay 7/13
+  20 slot   alınan   1174 ·     28.28 USD (öğr 36.62 / doğr -8.35) · düşüş 21.73 · en çok açık 20 (teminat 200 USD) · artı ay 7/13
+  50 slot   alınan   1865 ·     52.10 USD (öğr 67.94 / doğr -15.83) · düşüş 46.99 · en çok açık 50 (teminat 500 USD) · artı ay 7/13
+  sınırsız  alınan   5122 ·    139.39 USD (öğr 345.89 / doğr -206.50) · düşüş 285.52 · en çok açık 480 (teminat 4800 USD) · artı ay 7/13
+C7 · olay ≥5 coin
+  3 slot    alınan    157 ·      3.95 USD (öğr 5.31 / doğr -1.37) · düşüş 3.19 · en çok açık 3 (teminat 30 USD) · artı ay 9/13
+  10 slot   alınan    437 ·      8.61 USD (öğr 13.82 / doğr -5.21) · düşüş 12.06 · en çok açık 10 (teminat 100 USD) · artı ay 9/13
+  20 slot   alınan    713 ·     21.34 USD (öğr 27.25 / doğr -5.91) · düşüş 19.77 · en çok açık 20 (teminat 200 USD) · artı ay 8/13
+  50 slot   alınan   1353 ·     41.04 USD (öğr 54.56 / doğr -13.51) · düşüş 45.06 · en çok açık 50 (teminat 500 USD) · artı ay 8/13
+  sınırsız  alınan   4528 ·    126.35 USD (öğr 327.54 / doğr -201.19) · düşüş 280.33 · en çok açık 476 (teminat 4760 USD) · artı ay 8/13
+C7 · olay ≥10 coin
+  3 slot    alınan    118 ·      1.28 USD (öğr 2.69 / doğr -1.40) · düşüş 3.49 · en çok açık 3 (teminat 30 USD) · artı ay 7/12
+  10 slot   alınan    324 ·     10.93 USD (öğr 13.05 / doğr -2.12) · düşüş 11.10 · en çok açık 10 (teminat 100 USD) · artı ay 7/12
+  20 slot   alınan    578 ·     20.97 USD (öğr 23.77 / doğr -2.80) · düşüş 20.81 · en çok açık 20 (teminat 200 USD) · artı ay 8/12
+  50 slot   alınan   1170 ·     43.12 USD (öğr 52.99 / doğr -9.87) · düşüş 42.46 · en çok açık 50 (teminat 500 USD) · artı ay 7/12
+  sınırsız  alınan   4262 ·    123.54 USD (öğr 319.90 / doğr -196.35) · düşüş 274.55 · en çok açık 471 (teminat 4710 USD) · artı ay 7/12
+C7 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan    133 ·      0.79 USD (öğr -2.13 / doğr 2.92) · düşüş 4.29 · en çok açık 3 (teminat 30 USD) · artı ay 5/13
+  10 slot   alınan    310 ·      9.02 USD (öğr 4.76 / doğr 4.26) · düşüş 8.30 · en çok açık 10 (teminat 100 USD) · artı ay 7/13
+  20 slot   alınan    503 ·     19.69 USD (öğr 14.15 / doğr 5.54) · düşüş 14.50 · en çok açık 20 (teminat 200 USD) · artı ay 7/13
+  50 slot   alınan    927 ·     37.66 USD (öğr 37.27 / doğr 0.38) · düşüş 30.99 · en çok açık 50 (teminat 500 USD) · artı ay 6/13
+  sınırsız  alınan   3185 ·     69.35 USD (öğr 234.40 / doğr -165.06) · düşüş 257.01 · en çok açık 475 (teminat 4750 USD) · artı ay 6/13
+C7 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan    125 ·      3.94 USD (öğr 4.09 / doğr -0.15) · düşüş 3.19 · en çok açık 3 (teminat 30 USD) · artı ay 7/13
+  10 slot   alınan    349 ·      8.53 USD (öğr 11.08 / doğr -2.55) · düşüş 10.97 · en çok açık 10 (teminat 100 USD) · artı ay 9/13
+  20 slot   alınan    601 ·     16.20 USD (öğr 18.83 / doğr -2.62) · düşüş 19.18 · en çok açık 20 (teminat 200 USD) · artı ay 8/13
+  50 slot   alınan   1205 ·     24.84 USD (öğr 35.14 / doğr -10.30) · düşüş 44.15 · en çok açık 50 (teminat 500 USD) · artı ay 8/13
+  sınırsız  alınan   4161 ·     41.30 USD (öğr 238.95 / doğr -197.65) · düşüş 276.62 · en çok açık 471 (teminat 4710 USD) · artı ay 8/13
+
+C8 · tümü
+  3 slot    alınan    221 ·      1.59 USD (öğr 3.31 / doğr -1.72) · düşüş 6.82 · en çok açık 3 (teminat 30 USD) · artı ay 7/11
+  10 slot   alınan    632 ·      8.00 USD (öğr 6.20 / doğr 1.80) · düşüş 10.96 · en çok açık 10 (teminat 100 USD) · artı ay 7/11
+  20 slot   alınan   1099 ·     19.90 USD (öğr 15.16 / doğr 4.74) · düşüş 17.10 · en çok açık 20 (teminat 200 USD) · artı ay 7/11
+  50 slot   alınan   2247 ·     47.65 USD (öğr 47.41 / doğr 0.24) · düşüş 39.89 · en çok açık 50 (teminat 500 USD) · artı ay 6/11
+  sınırsız  alınan   9453 ·    293.98 USD (öğr 398.25 / doğr -104.27) · düşüş 317.05 · en çok açık 495 (teminat 4950 USD) · artı ay 6/11
+C8 · olay ≥5 coin
+  3 slot    alınan    175 ·      1.91 USD (öğr 2.20 / doğr -0.29) · düşüş 3.45 · en çok açık 3 (teminat 30 USD) · artı ay 5/11
+  10 slot   alınan    535 ·     14.62 USD (öğr 9.17 / doğr 5.45) · düşüş 7.48 · en çok açık 10 (teminat 100 USD) · artı ay 7/11
+  20 slot   alınan    960 ·     22.97 USD (öğr 16.69 / doğr 6.28) · düşüş 13.32 · en çok açık 20 (teminat 200 USD) · artı ay 7/11
+  50 slot   alınan   2070 ·     49.61 USD (öğr 48.46 / doğr 1.14) · düşüş 37.92 · en çok açık 50 (teminat 500 USD) · artı ay 6/11
+  sınırsız  alınan   9141 ·    293.24 USD (öğr 394.42 / doğr -101.18) · düşüş 311.97 · en çok açık 491 (teminat 4910 USD) · artı ay 6/11
+C8 · olay ≥10 coin
+  3 slot    alınan    156 ·      9.26 USD (öğr 6.27 / doğr 2.98) · düşüş 1.82 · en çok açık 3 (teminat 30 USD) · artı ay 9/11
+  10 slot   alınan    470 ·     16.24 USD (öğr 11.79 / doğr 4.45) · düşüş 6.67 · en çok açık 10 (teminat 100 USD) · artı ay 7/11
+  20 slot   alınan    870 ·     26.25 USD (öğr 22.31 / doğr 3.95) · düşüş 14.86 · en çok açık 20 (teminat 200 USD) · artı ay 6/11
+  50 slot   alınan   1936 ·     53.93 USD (öğr 53.53 / doğr 0.39) · düşüş 36.39 · en çok açık 50 (teminat 500 USD) · artı ay 7/11
+  sınırsız  alınan   8849 ·    294.63 USD (öğr 394.00 / doğr -99.37) · düşüş 306.52 · en çok açık 486 (teminat 4860 USD) · artı ay 6/11
+C8 · BTC 15 dk aynı yönde ≤ -%1
+  3 slot    alınan    127 ·      4.81 USD (öğr 3.94 / doğr 0.87) · düşüş 3.07 · en çok açık 3 (teminat 30 USD) · artı ay 7/9
+  10 slot   alınan    386 ·      9.70 USD (öğr 9.22 / doğr 0.48) · düşüş 9.42 · en çok açık 10 (teminat 100 USD) · artı ay 7/9
+  20 slot   alınan    705 ·     17.23 USD (öğr 16.50 / doğr 0.73) · düşüş 16.13 · en çok açık 20 (teminat 200 USD) · artı ay 7/9
+  50 slot   alınan   1541 ·     36.90 USD (öğr 42.52 / doğr -5.62) · düşüş 36.46 · en çok açık 50 (teminat 500 USD) · artı ay 7/9
+  sınırsız  alınan   6489 ·    137.17 USD (öğr 316.80 / doğr -179.63) · düşüş 302.99 · en çok açık 488 (teminat 4880 USD) · artı ay 6/9
+C8 · olay ≥5 coin VE BTC ≤ -%0,5
+  3 slot    alınan    154 ·      2.23 USD (öğr 2.63 / doğr -0.40) · düşüş 3.37 · en çok açık 3 (teminat 30 USD) · artı ay 5/11
+  10 slot   alınan    468 ·     15.34 USD (öğr 10.30 / doğr 5.04) · düşüş 7.43 · en çok açık 10 (teminat 100 USD) · artı ay 8/11
+  20 slot   alınan    866 ·     24.75 USD (öğr 19.10 / doğr 5.65) · düşüş 13.89 · en çok açık 20 (teminat 200 USD) · artı ay 7/11
+  50 slot   alınan   1908 ·     52.54 USD (öğr 46.51 / doğr 6.03) · düşüş 33.69 · en çok açık 50 (teminat 500 USD) · artı ay 8/11
+  sınırsız  alınan   8242 ·    198.49 USD (öğr 307.46 / doğr -108.97) · düşüş 307.57 · en çok açık 491 (teminat 4910 USD) · artı ay 7/11
