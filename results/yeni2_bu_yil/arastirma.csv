@@ -1,0 +1,17 @@
+deneme,ad,kural,ogr_n,ogr_top,ogr_ort,dogr_n,dogr_top,dogr_ort,bot_alinan,bot_usd,bot_ogr_usd,bot_dogr_usd,bot_dusus_usd,bot_arti_ay,ay,likidasyon
+Z6_55_60,Sert hareket sonrası dönüş: z≥6, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir,filtresiz,78404,-1595.4,-0.020,64664,-3860.3,-0.060,54883,-586.77,-379.50,-207.27,587.35,0,13,0
+Z6_55_240,Sert hareket sonrası dönüş: z≥6, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir,filtresiz,78134,-2877.5,-0.037,64424,-4315.7,-0.067,39552,-469.13,-257.51,-211.61,475.58,0,13,0
+Z6_710_60,Sert hareket sonrası dönüş: z≥6, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir,filtresiz,58308,4089.5,0.070,47773,-1561.0,-0.033,32234,-176.74,-155.74,-20.99,218.50,1,13,0
+Z6_710_240,Sert hareket sonrası dönüş: z≥6, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir,filtresiz,56761,1980.7,0.035,46672,-2909.6,-0.062,16608,-82.78,-54.70,-28.08,104.12,4,13,0
+Z8_55_60,Sert hareket sonrası dönüş: z≥8, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir,filtresiz,34142,2660.9,0.078,29029,-278.5,-0.010,34031,-292.62,-158.93,-133.69,312.00,3,13,0
+Z8_55_240,Sert hareket sonrası dönüş: z≥8, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir,filtresiz,34074,1451.7,0.043,28972,-828.9,-0.029,26357,-276.66,-144.85,-131.81,293.59,3,13,0
+Z8_710_60,Sert hareket sonrası dönüş: z≥8, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir,filtresiz,25623,5915.8,0.231,21699,909.6,0.042,22017,-64.60,-59.99,-4.61,111.14,5,13,0
+Z8_710_240,Sert hareket sonrası dönüş: z≥8, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir,filtresiz,25088,3418.0,0.136,21371,-831.9,-0.039,13019,-85.41,-79.89,-5.53,141.74,6,13,0
+Z10_55_60,Sert hareket sonrası dönüş: z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir,filtresiz,17886,3800.2,0.212,15732,1089.1,0.069,21418,-207.50,-132.82,-74.68,243.26,4,13,0
+Z10_55_240,Sert hareket sonrası dönüş: z≥10, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir,filtresiz,17863,3042.1,0.170,15716,714.4,0.045,18190,-275.13,-219.08,-56.05,303.06,2,13,0
+Z10_710_60,Sert hareket sonrası dönüş: z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir,filtresiz,13639,5813.8,0.426,11885,1760.6,0.148,14740,-121.29,-82.42,-38.87,151.15,5,13,0
+Z10_710_240,Sert hareket sonrası dönüş: z≥10, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir,filtresiz,13396,4712.4,0.352,11757,480.9,0.041,10112,-168.15,-91.52,-76.63,173.70,3,13,0
+Z6_55_60_L,z≥6, hedef %50, stop %50, 60 dk, sadece düşüş sonrası long, kâr al limit emir,filtresiz,38480,2366.0,0.061,34197,-997.6,-0.029,29359,-297.72,-147.25,-150.47,305.63,1,13,0
+Z6_55_60_S,z≥6, hedef %50, stop %50, 60 dk, sadece yükseliş sonrası short, kâr al limit emir,filtresiz,41533,-4633.3,-0.112,32046,-3169.1,-0.099,45540,-345.55,-221.16,-124.39,366.66,2,13,0
+Z10_55_60_L,z≥10, hedef %50, stop %50, 60 dk, sadece düşüş sonrası long, kâr al limit emir,filtresiz,8268,4588.8,0.555,8837,1645.1,0.186,8952,-128.57,-73.67,-54.90,145.80,4,13,0
+Z10_55_60_S,z≥10, hedef %50, stop %50, 60 dk, sadece yükseliş sonrası short, kâr al limit emir,filtresiz,9943,-999.4,-0.101,7384,-679.3,-0.092,14657,-91.69,-67.41,-24.27,143.35,6,13,0

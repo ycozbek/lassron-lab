@@ -1,0 +1,25 @@
+ARAŞTIRMA · yeni2_bu_yil · 899 coin · 2025-12-08 00:00 → 2026-12-08 00:00 UTC · doğrulama başlangıcı 2026-08-08 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+Z6_55_60 Sert hareket sonrası dönüş: z≥6, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir: n=143068 öğr ort=-0.020% (top -1595.4) | doğr ort=-0.060% (top -3860.3) | bot -586.77 USD (öğr -379.50 / doğr -207.27), düşüş 587.35, artı ay 0/13
+Z6_55_240 Sert hareket sonrası dönüş: z≥6, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir: n=142558 öğr ort=-0.037% (top -2877.5) | doğr ort=-0.067% (top -4315.7) | bot -469.13 USD (öğr -257.51 / doğr -211.61), düşüş 475.58, artı ay 0/13
+Z6_710_60 Sert hareket sonrası dönüş: z≥6, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir: n=106081 öğr ort=0.070% (top 4089.5) | doğr ort=-0.033% (top -1561.0) | bot -176.74 USD (öğr -155.74 / doğr -20.99), düşüş 218.50, artı ay 1/13
+Z6_710_240 Sert hareket sonrası dönüş: z≥6, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir: n=103433 öğr ort=0.035% (top 1980.7) | doğr ort=-0.062% (top -2909.6) | bot -82.78 USD (öğr -54.70 / doğr -28.08), düşüş 104.12, artı ay 4/13
+Z8_55_60 Sert hareket sonrası dönüş: z≥8, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir: n=63171 öğr ort=0.078% (top 2660.9) | doğr ort=-0.010% (top -278.5) | bot -292.62 USD (öğr -158.93 / doğr -133.69), düşüş 312.00, artı ay 3/13
+Z8_55_240 Sert hareket sonrası dönüş: z≥8, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir: n=63046 öğr ort=0.043% (top 1451.7) | doğr ort=-0.029% (top -828.9) | bot -276.66 USD (öğr -144.85 / doğr -131.81), düşüş 293.59, artı ay 3/13
+Z8_710_60 Sert hareket sonrası dönüş: z≥8, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir: n=47322 öğr ort=0.231% (top 5915.8) | doğr ort=0.042% (top 909.6) | bot -64.60 USD (öğr -59.99 / doğr -4.61), düşüş 111.14, artı ay 5/13
+Z8_710_240 Sert hareket sonrası dönüş: z≥8, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir: n=46459 öğr ort=0.136% (top 3418.0) | doğr ort=-0.039% (top -831.9) | bot -85.41 USD (öğr -79.89 / doğr -5.53), düşüş 141.74, artı ay 6/13
+Z10_55_60 Sert hareket sonrası dönüş: z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir: n=33618 öğr ort=0.212% (top 3800.2) | doğr ort=0.069% (top 1089.1) | bot -207.50 USD (öğr -132.82 / doğr -74.68), düşüş 243.26, artı ay 4/13
+Z10_55_240 Sert hareket sonrası dönüş: z≥10, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir: n=33579 öğr ort=0.170% (top 3042.1) | doğr ort=0.045% (top 714.4) | bot -275.13 USD (öğr -219.08 / doğr -56.05), düşüş 303.06, artı ay 2/13
+Z10_710_60 Sert hareket sonrası dönüş: z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir: n=25524 öğr ort=0.426% (top 5813.8) | doğr ort=0.148% (top 1760.6) | bot -121.29 USD (öğr -82.42 / doğr -38.87), düşüş 151.15, artı ay 5/13
+Z10_710_240 Sert hareket sonrası dönüş: z≥10, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir: n=25153 öğr ort=0.352% (top 4712.4) | doğr ort=0.041% (top 480.9) | bot -168.15 USD (öğr -91.52 / doğr -76.63), düşüş 173.70, artı ay 3/13
+Z6_55_60_L z≥6, hedef %50, stop %50, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=72677 öğr ort=0.061% (top 2366.0) | doğr ort=-0.029% (top -997.6) | bot -297.72 USD (öğr -147.25 / doğr -150.47), düşüş 305.63, artı ay 1/13
+Z6_55_60_S z≥6, hedef %50, stop %50, 60 dk, sadece yükseliş sonrası short, kâr al limit emir: n=73579 öğr ort=-0.112% (top -4633.3) | doğr ort=-0.099% (top -3169.1) | bot -345.55 USD (öğr -221.16 / doğr -124.39), düşüş 366.66, artı ay 2/13
+Z10_55_60_L z≥10, hedef %50, stop %50, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=17105 öğr ort=0.555% (top 4588.8) | doğr ort=0.186% (top 1645.1) | bot -128.57 USD (öğr -73.67 / doğr -54.90), düşüş 145.80, artı ay 4/13
+Z10_55_60_S z≥10, hedef %50, stop %50, 60 dk, sadece yükseliş sonrası short, kâr al limit emir: n=17327 öğr ort=-0.101% (top -999.4) | doğr ort=-0.092% (top -679.3) | bot -91.69 USD (öğr -67.41 / doğr -24.27), düşüş 143.35, artı ay 6/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
