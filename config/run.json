@@ -5,118 +5,19 @@
  "prices": false,
  "variants": [
   {
-   "id": "Z6_55_60",
-   "name": "Sert hareket sonrası dönüş: z≥6, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 6,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 60,
-   "makerTP": true
-  },
-  {
-   "id": "Z6_55_240",
-   "name": "Sert hareket sonrası dönüş: z≥6, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 6,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 240,
-   "makerTP": true
-  },
-  {
-   "id": "Z6_710_60",
-   "name": "Sert hareket sonrası dönüş: z≥6, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 6,
-   "volx": 3,
-   "tpK": 0.7,
-   "slK": 1.0,
-   "timeM": 60,
-   "makerTP": true
-  },
-  {
-   "id": "Z6_710_240",
-   "name": "Sert hareket sonrası dönüş: z≥6, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 6,
-   "volx": 3,
-   "tpK": 0.7,
-   "slK": 1.0,
-   "timeM": 240,
-   "makerTP": true
-  },
-  {
-   "id": "Z8_55_60",
-   "name": "Sert hareket sonrası dönüş: z≥8, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 8,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 60,
-   "makerTP": true
-  },
-  {
-   "id": "Z8_55_240",
-   "name": "Sert hareket sonrası dönüş: z≥8, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 8,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 240,
-   "makerTP": true
-  },
-  {
-   "id": "Z8_710_60",
-   "name": "Sert hareket sonrası dönüş: z≥8, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 8,
-   "volx": 3,
-   "tpK": 0.7,
-   "slK": 1.0,
-   "timeM": 60,
-   "makerTP": true
-  },
-  {
-   "id": "Z8_710_240",
-   "name": "Sert hareket sonrası dönüş: z≥8, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 8,
-   "volx": 3,
-   "tpK": 0.7,
-   "slK": 1.0,
-   "timeM": 240,
-   "makerTP": true
-  },
-  {
    "id": "Z10_55_60",
-   "name": "Sert hareket sonrası dönüş: z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, kâr al limit emir",
+   "name": "z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, iki yön, kâr al limit emir",
    "fam": "fade",
    "Z": 10,
    "volx": 3,
    "tpK": 0.5,
    "slK": 0.5,
    "timeM": 60,
-   "makerTP": true
-  },
-  {
-   "id": "Z10_55_240",
-   "name": "Sert hareket sonrası dönüş: z≥10, hedef %50 geri çekilme, stop %50 uzama, 240 dk, kâr al limit emir",
-   "fam": "fade",
-   "Z": 10,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 240,
    "makerTP": true
   },
   {
    "id": "Z10_710_60",
-   "name": "Sert hareket sonrası dönüş: z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, kâr al limit emir",
+   "name": "z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, iki yön, kâr al limit emir",
    "fam": "fade",
    "Z": 10,
    "volx": 3,
@@ -126,66 +27,66 @@
    "makerTP": true
   },
   {
-   "id": "Z10_710_240",
-   "name": "Sert hareket sonrası dönüş: z≥10, hedef %70 geri çekilme, stop %100 uzama, 240 dk, kâr al limit emir",
+   "id": "Z10_55_60_L",
+   "name": "z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir",
+   "fam": "fade",
+   "Z": 10,
+   "volx": 3,
+   "tpK": 0.5,
+   "slK": 0.5,
+   "timeM": 60,
+   "makerTP": true,
+   "side": "L"
+  },
+  {
+   "id": "Z10_710_60_L",
+   "name": "z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir",
+   "fam": "fade",
+   "Z": 10,
+   "volx": 3,
+   "tpK": 0.7,
+   "slK": 1.0,
+   "timeM": 60,
+   "makerTP": true,
+   "side": "L"
+  },
+  {
+   "id": "Z8_55_60_L",
+   "name": "z≥8, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir",
+   "fam": "fade",
+   "Z": 8,
+   "volx": 3,
+   "tpK": 0.5,
+   "slK": 0.5,
+   "timeM": 60,
+   "makerTP": true,
+   "side": "L"
+  },
+  {
+   "id": "Z8_710_60_L",
+   "name": "z≥8, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir",
+   "fam": "fade",
+   "Z": 8,
+   "volx": 3,
+   "tpK": 0.7,
+   "slK": 1.0,
+   "timeM": 60,
+   "makerTP": true,
+   "side": "L"
+  },
+  {
+   "id": "Z10_710_240_L",
+   "name": "z≥10, hedef %70 geri çekilme, stop %100 uzama, 240 dk, sadece düşüş sonrası long, kâr al limit emir",
    "fam": "fade",
    "Z": 10,
    "volx": 3,
    "tpK": 0.7,
    "slK": 1.0,
    "timeM": 240,
-   "makerTP": true
-  },
-  {
-   "id": "Z6_55_60_L",
-   "name": "z≥6, hedef %50, stop %50, 60 dk, sadece düşüş sonrası long, kâr al limit emir",
-   "fam": "fade",
-   "Z": 6,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 60,
    "makerTP": true,
    "side": "L"
-  },
-  {
-   "id": "Z6_55_60_S",
-   "name": "z≥6, hedef %50, stop %50, 60 dk, sadece yükseliş sonrası short, kâr al limit emir",
-   "fam": "fade",
-   "Z": 6,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 60,
-   "makerTP": true,
-   "side": "S"
-  },
-  {
-   "id": "Z10_55_60_L",
-   "name": "z≥10, hedef %50, stop %50, 60 dk, sadece düşüş sonrası long, kâr al limit emir",
-   "fam": "fade",
-   "Z": 10,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 60,
-   "makerTP": true,
-   "side": "L"
-  },
-  {
-   "id": "Z10_55_60_S",
-   "name": "z≥10, hedef %50, stop %50, 60 dk, sadece yükseliş sonrası short, kâr al limit emir",
-   "fam": "fade",
-   "Z": 10,
-   "volx": 3,
-   "tpK": 0.5,
-   "slK": 0.5,
-   "timeM": 60,
-   "makerTP": true,
-   "side": "S"
   }
  ],
  "rules": [],
- "tag": "yeni2_gecen_yil",
- "end": "2025-12-07T00:00:00Z"
+ "tag": "yeni3_bu_yil"
 }

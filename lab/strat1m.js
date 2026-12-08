@@ -36,7 +36,7 @@ function rollingMaxMin(x, n, isMax) {
 }
 
 function signals(V, d, aux) {
-  const N = d.c.length, side = new Int8Array(N), dist = new Float64Array(N), tpd = new Float64Array(N), sld = new Float64Array(N);
+  const N = d.c.length, side = new Int8Array(N), dist = new Float64Array(N), tpd = new Float64Array(N), sld = new Float64Array(N), zA = new Float32Array(N), vrA = new Float32Array(N);
   if (V.fam === 'fade' || V.fam === 'follow') {
     const { pr, pr2, pq } = aux;
     for (let i = W7 + 16; i < N; i++) {
@@ -49,7 +49,7 @@ function signals(V, d, aux) {
       const dd = Math.abs(d.c[i] - d.c[i - 15]), s = Math.sign(mv);
       const sd = V.fam === 'fade' ? -s : s;
       if ((V.side === 'L' && sd < 0) || (V.side === 'S' && sd > 0)) continue;
-      side[i] = sd; tpd[i] = V.tpK * dd; sld[i] = V.slK * dd;
+      side[i] = sd; tpd[i] = V.tpK * dd; sld[i] = V.slK * dd; zA[i] = z; vrA[i] = q15 / qAvg;
     }
   } else if (V.fam === 'leadlag') {
     const { btcIdx, btc } = aux;
@@ -75,7 +75,7 @@ function signals(V, d, aux) {
       side[i] = s; tpd[i] = V.tpK * atr60[i]; sld[i] = V.slK * atr60[i];
     }
   }
-  return { side, tpd, sld };
+  return { side, tpd, sld, zA, vrA };
 }
 
 function simulate(V, d, sg) {
@@ -84,7 +84,7 @@ function simulate(V, d, sg) {
   const close = (i, px, why) => {
     // kâr al limit emirle (maker %0,02) verilirse çıkış komisyonu düşer; diğer çıkışlar market (taker %0,05)
     const r = pos * (px - ep) / ep - FEE - (V.makerTP && why === 'TP' ? 0.0002 : FEE);
-    out.push({ side: pos, et, xt: d.t[i], ret: r, mae, rsn: REASONS.indexOf(why) });
+    out.push({ side: pos, et, xt: d.t[i], ret: r, mae, rsn: REASONS.indexOf(why), sig: ei - 1 });
     pos = 0;
   };
   for (let i = 0; i < N; i++) {
@@ -116,8 +116,8 @@ module.exports = async function strat(K, plan) {
   fs.mkdirSync(OUT, { recursive: true });
   const t0 = Date.now(), VARS = plan.cfg.variants;
   const syms = plan.syms.filter((_, i) => i % plan.shards === K);
-  const needBTC = VARS.some(V => V.fam === 'leadlag');
-  const btc = needBTC ? await C.klines('BTCUSDT', '1m', plan.start - 8 * DAY, plan.end) : null;
+  const btc = await C.klines('BTCUSDT', '1m', plan.start - 8 * DAY, plan.end);
+  const FK = ['btc_r15', 'btc_r60', 'z', 'mv15', 'volr']; const FEAT = [];
   const T = { coin: [], v: [], side: [], rsn: [], et: [], xt: [], ret: [], fund: [], mae: [], feat: [] };
   const coins = [], info = [], skipped = []; let doneN = 0;
   await C.pool(syms, 3, async sym => {
@@ -135,26 +135,29 @@ module.exports = async function strat(K, plan) {
         if (k4.c.length > 150) { const hm = LAB.htfModel(k4, LAB.DEFAULT.htf), ix = LAB.htfIndexer(hm.t); for (let i = 0; i < N; i++) { const k = ix(d.t[i]); reg[i] = k >= 0 ? hm.reg[k] : 0; } }
         aux.reg = reg;
       }
-      if (btc && sym !== 'BTCUSDT') { const bi = new Int32Array(N); let p = 0; for (let i = 0; i < N; i++) { while (p + 1 < btc.t.length && btc.t[p + 1] <= d.t[i]) p++; bi[i] = btc.t[p] === d.t[i] ? p : -1; } aux.btcIdx = bi; aux.btc = btc; }
+      if (btc) { const bi = new Int32Array(N); let p = 0; for (let i = 0; i < N; i++) { while (p + 1 < btc.t.length && btc.t[p + 1] <= d.t[i]) p++; bi[i] = btc.t[p] === d.t[i] ? p : -1; } aux.btcIdx = bi; aux.btc = btc; }
       const ci = coins.length; coins.push(sym); let nt = 0;
       VARS.forEach((V, vi) => {
         if (V.fam === 'leadlag' && sym === 'BTCUSDT') return;
-        const tr = simulate(V, d, signals(V, d, aux));
+        const sg = signals(V, d, aux), tr = simulate(V, d, sg);
         for (const t of tr) {
           if (t.et < plan.start) continue;   // ısınma dönemindeki işlemler sayılmaz
           let fs_ = 0; { let lo = 0, hi = F.t.length; while (lo < hi) { const m = (lo + hi) >> 1; if (F.t[m] < t.et) lo = m + 1; else hi = m; } for (let j = lo; j < F.t.length && F.t[j] < t.xt; j++) fs_ += F.r[j]; fs_ = t.side === 1 ? -fs_ : fs_; }
           T.coin.push(ci); T.v.push(vi); T.side.push(t.side); T.rsn.push(t.rsn); T.et.push(Math.round(t.et / MIN)); T.xt.push(Math.round(t.xt / MIN));
-          T.ret.push(t.ret + fs_); T.fund.push(fs_); T.mae.push(t.mae); T.feat.push(-1); nt++;
+          const k = t.sig, j = aux.btcIdx ? aux.btcIdx[k] : -1;
+          const br = back => j >= back ? Math.log(btc.c[j] / btc.c[j - back]) * 100 : NaN;
+          FEAT.push([br(15), br(60), sg.zA[k], k >= 15 ? Math.log(d.c[k] / d.c[k - 15]) * 100 : NaN, sg.vrA[k]]);
+          T.ret.push(t.ret + fs_); T.fund.push(fs_); T.mae.push(t.mae); T.feat.push(FEAT.length - 1); nt++;
         }
       });
       info.push({ sym, trades: nt, bars: N });
     } catch (e) { skipped.push(sym + ': ' + (e && e.message || e)); }
     finally { doneN++; if (doneN % 5 === 0 || doneN === syms.length) console.log(`[${K}] ${doneN}/${syms.length} coin · ${Math.round((Date.now() - t0) / 1000)} sn`); }
   });
-  const cols = { coin: Uint16Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), rsn: Uint8Array.from(T.rsn), et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), feat: Int32Array.from(T.feat), feats: new Float32Array(0) };
+  const cols = { coin: Uint16Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), rsn: Uint8Array.from(T.rsn), et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), feat: Int32Array.from(T.feat), feats: Float32Array.from(FEAT.flat()) };
   const meta = [], bufs = []; let off = 0;
   for (const [name, arr] of Object.entries(cols)) { const b = Buffer.from(arr.buffer, arr.byteOffset, arr.byteLength); meta.push({ name, type: arr.constructor.name, off, len: arr.length }); bufs.push(b); off += b.length; }
   fs.writeFileSync(`${OUT}/shard_${K}.bin.gz`, zlib.gzipSync(Buffer.concat(bufs), { level: 6 }));
-  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info, skipped, featKeys: ['yok'], variants: VARS.map(V => V.id), reasons: REASONS, sec: Math.round((Date.now() - t0) / 1000) }));
+  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info, skipped, featKeys: FK, variants: VARS.map(V => V.id), reasons: REASONS, sec: Math.round((Date.now() - t0) / 1000) }));
   console.log(`[${K}] bitti: ${coins.length} coin, ${T.coin.length} işlem`);
 };
