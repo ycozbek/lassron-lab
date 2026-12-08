@@ -126,5 +126,6 @@
   }
  ],
  "rules": [],
- "tag": "yeni1_bu_yil"
+ "tag": "yeni1_gecen_yil",
+ "end": "2025-12-07T00:00:00Z"
 }
