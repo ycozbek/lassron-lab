@@ -51,6 +51,28 @@ function signals(V, d, aux) {
       if ((V.side === 'L' && sd < 0) || (V.side === 'S' && sd > 0)) continue;
       side[i] = sd; tpd[i] = V.tpK * dd; sld[i] = V.slK * dd; zA[i] = z; vrA[i] = q15 / qAvg;
     }
+  } else if (V.fam === 'crashbuy') {
+    // Çöküş tespit edilir (z ≥ Z, hacim ≥ volx), armM dakika boyunca giriş beklenir:
+    // BTC son 60 dakikada en az btc60 % düşmüş olmalı (piyasa geneli) ve isteğe göre dönüş teyidi aranır.
+    const { pr, pr2, pq, btcIdx, btc } = aux;
+    let armK = -1, armDist = 0;
+    for (let i = W7 + 16; i < N; i++) {
+      const j = i - 15, n = W7;
+      const mu = (pr[j] - pr[j - n]) / n, va = (pr2[j] - pr2[j - n]) / n - mu * mu;
+      if (va > 0) {
+        const mv = Math.log(d.c[i] / d.c[i - 15]), z = mv / (Math.sqrt(va) * Math.sqrt(15));
+        const q15 = pq[i + 1] - pq[i - 14], qAvg = (pq[j + 1] - pq[j + 1 - n]) / n * 15;
+        if (z <= -V.Z && qAvg > 0 && q15 >= V.volx * qAvg) { armK = i; armDist = d.c[i - 15] - d.c[i]; zA[i] = z; vrA[i] = q15 / qAvg; }
+      }
+      if (armK < 0 || i - armK > V.armM) continue;
+      const b = btcIdx ? btcIdx[i] : -1; if (b < 60 || !btc) continue;
+      const b60 = Math.log(btc.c[b] / btc.c[b - 60]) * 100;
+      if (b60 > -V.btc60) continue;
+      if (V.confirm === 'coin' || V.confirm === 'coinbtc') { if (!(d.c[i] > d.c[i - 3])) continue; }
+      if (V.confirm === 'coinbtc') { if (!(btc.c[b] > btc.c[b - 3])) continue; }
+      side[i] = 1; tpd[i] = V.tpK * armDist; sld[i] = V.slK * armDist; if (!zA[i]) { zA[i] = zA[armK]; vrA[i] = vrA[armK]; }
+      armK = -1;
+    }
   } else if (V.fam === 'leadlag') {
     const { btcIdx, btc } = aux;
     if (!btc) return { side, tpd, sld };
