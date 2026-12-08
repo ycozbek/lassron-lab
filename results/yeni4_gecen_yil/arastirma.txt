@@ -1,0 +1,17 @@
+ARAŞTIRMA · yeni4_gecen_yil · 596 coin · 2024-12-07 00:00 → 2025-12-07 00:00 UTC · doğrulama başlangıcı 2025-08-07 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+C1 Çöküşte al: z≥10, BTC 1 saatte ≥%1 düşmüş, teyitsiz: n=5909 öğr ort=1.280% (top 2370.0) | doğr ort=3.185% (top 12920.8) | bot -23.74 USD (öğr 0.32 / doğr -24.06), düşüş 36.47, artı ay 7/13
+C2 Çöküşte al: z≥10, BTC ≥%1 düşüş, coin dönmeye başlamış: n=4443 öğr ort=-0.608% (top -1082.2) | doğr ort=12.351% (top 32889.4) | bot 2.45 USD (öğr 0.10 / doğr 2.34), düşüş 13.54, artı ay 8/13
+C3 Çöküşte al: z≥10, BTC ≥%1 düşüş, coin ve BTC dönmeye başlamış: n=4355 öğr ort=-0.665% (top -1165.6) | doğr ort=12.292% (top 31970.8) | bot 17.75 USD (öğr -3.22 / doğr 20.97), düşüş 8.20, artı ay 8/13
+C4 Çöküşte al: z≥10, BTC ≥%2 düşüş, coin ve BTC dönmüş: n=2419 öğr ort=-2.140% (top -2553.0) | doğr ort=27.709% (top 33971.8) | bot 14.06 USD (öğr -5.34 / doğr 19.40), düşüş 5.75, artı ay 6/11
+C5 Çöküşte al: z≥8, BTC ≥%1 düşüş, coin ve BTC dönmüş: n=6768 öğr ort=-0.582% (top -1853.0) | doğr ort=8.962% (top 32138.9) | bot 15.24 USD (öğr -5.65 / doğr 20.89), düşüş 12.29, artı ay 6/13
+C6 Çöküşte al: z≥10, BTC ≥%1, dönüş teyidi, hedef %50 stop %50: n=4528 öğr ort=-0.000% (top -0.6) | doğr ort=10.620% (top 28632.8) | bot 11.55 USD (öğr -7.99 / doğr 19.54), düşüş 13.24, artı ay 6/13
+C7 Çöküşte al: z≥10, BTC ≥%1, dönüş teyidi, 240 dk: n=4355 öğr ort=-0.264% (top -463.5) | doğr ort=13.192% (top 34311.2) | bot 17.62 USD (öğr -2.50 / doğr 20.12), düşüş 11.26, artı ay 6/13
+C8 Çöküşte al: z≥6, BTC ≥%2 düşüş, coin ve BTC dönmüş: n=6415 öğr ort=-0.685% (top -2806.0) | doğr ort=14.517% (top 33636.4) | bot 10.49 USD (öğr -10.46 / doğr 20.95), düşüş 10.55, artı ay 5/12
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
