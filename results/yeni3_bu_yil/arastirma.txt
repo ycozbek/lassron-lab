@@ -1,0 +1,16 @@
+ARAŞTIRMA · yeni3_bu_yil · 899 coin · 2025-12-08 00:00 → 2026-12-08 00:00 UTC · doğrulama başlangıcı 2026-08-08 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+Z10_55_60 z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, iki yön, kâr al limit emir: n=33618 öğr ort=0.212% (top 3800.2) | doğr ort=0.069% (top 1089.1) | bot -207.50 USD (öğr -132.82 / doğr -74.68), düşüş 243.26, artı ay 4/13
+Z10_710_60 z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, iki yön, kâr al limit emir: n=25524 öğr ort=0.426% (top 5813.8) | doğr ort=0.148% (top 1760.6) | bot -121.29 USD (öğr -82.42 / doğr -38.87), düşüş 151.15, artı ay 5/13
+Z10_55_60_L z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=17105 öğr ort=0.555% (top 4588.8) | doğr ort=0.186% (top 1645.1) | bot -128.57 USD (öğr -73.67 / doğr -54.90), düşüş 145.80, artı ay 4/13
+Z10_710_60_L z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=13782 öğr ort=0.836% (top 5749.9) | doğr ort=0.275% (top 1900.6) | bot -88.26 USD (öğr -61.62 / doğr -26.64), düşüş 121.24, artı ay 3/13
+Z8_55_60_L z≥8, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=32415 öğr ort=0.268% (top 4408.2) | doğr ort=0.068% (top 1087.1) | bot -189.76 USD (öğr -90.35 / doğr -99.41), düşüş 213.39, artı ay 3/13
+Z8_710_60_L z≥8, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir: n=25632 öğr ort=0.456% (top 6026.2) | doğr ort=0.146% (top 1819.6) | bot -117.54 USD (öğr -98.24 / doğr -19.29), düşüş 168.70, artı ay 2/13
+Z10_710_240_L z≥10, hedef %70 geri çekilme, stop %100 uzama, 240 dk, sadece düşüş sonrası long, kâr al limit emir: n=13654 öğr ort=0.726% (top 4926.3) | doğr ort=0.046% (top 314.9) | bot -125.04 USD (öğr -89.49 / doğr -35.55), düşüş 135.38, artı ay 4/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0

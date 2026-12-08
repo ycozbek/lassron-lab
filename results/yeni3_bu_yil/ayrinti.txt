@@ -1,0 +1,92 @@
+DÖNÜŞ STRATEJİSİ AYRINTI · yeni3_bu_yil · öğrenme / doğrulama ayrımı 2026-08-08
+
+Z10_55_60 z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, iki yön, kâr al limit emir
+  tümü                                         öğr n= 17886 ort=  0.212% | doğr n= 15732 ort=  0.069% | bot  -207.50 USD (öğr -132.82 / doğr -74.68) düşüş 243.26 artı ay 4/13
+  olay: tek coin (son 15 dk başka sinyal yok)  öğr n=  4551 ort= -0.109% | doğr n=  2487 ort= -0.060% | bot   -64.64 USD (öğr -49.69 / doğr -14.95) düşüş 84.58 artı ay 5/13
+  olay: 2-4 coin                               öğr n=  7422 ort= -0.132% | doğr n=  5005 ort= -0.041% | bot  -119.43 USD (öğr -99.28 / doğr -20.15) düşüş 145.05 artı ay 3/13
+  olay: 5-19 coin                              öğr n=  3089 ort=  0.080% | doğr n=  3292 ort= -0.031% | bot   -13.00 USD (öğr 22.60 / doğr -35.60) düşüş 56.22 artı ay 5/13
+  olay: 20+ coin                               öğr n=  2824 ort=  1.781% | doğr n=  4948 ort=  0.312% | bot    12.16 USD (öğr 31.86 / doğr -19.69) düşüş 26.19 artı ay 6/12
+  olay ≥5 coin                                 öğr n=  5913 ort=  0.892% | doğr n=  8240 ort=  0.175% | bot   -42.03 USD (öğr 10.54 / doğr -52.57) düşüş 70.51 artı ay 5/13
+  olay ≥10 coin                                öğr n=  3505 ort=  1.464% | doğr n=  6101 ort=  0.261% | bot    15.56 USD (öğr 41.30 / doğr -25.74) düşüş 36.97 artı ay 6/13
+  BTC 15 dk aynı yönde ≤ -%0,5 (işleme göre)   öğr n=  3743 ort=  1.398% | doğr n=  5465 ort=  0.203% | bot     8.67 USD (öğr 45.54 / doğr -36.87) düşüş 45.93 artı ay 7/13
+  BTC 15 dk aynı yönde ≤ -%1                   öğr n=  3161 ort=  1.669% | doğr n=  4473 ort=  0.403% | bot    36.35 USD (öğr 42.50 / doğr -6.14) düşüş 21.16 artı ay 8/13
+  BTC 15 dk sakin (|r| < %0,3)                 öğr n= 12517 ort= -0.055% | doğr n=  8650 ort= -0.050% | bot   -83.49 USD (öğr -53.48 / doğr -30.01) düşüş 140.82 artı ay 4/13
+  olay ≥5 coin VE BTC ≤ -%0,5                  öğr n=  3218 ort=  1.594% | doğr n=  5087 ort=  0.233% | bot    18.77 USD (öğr 40.70 / doğr -21.94) düşüş 23.77 artı ay 7/13
+
+Z10_710_60 z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, iki yön, kâr al limit emir
+  tümü                                         öğr n= 13639 ort=  0.426% | doğr n= 11885 ort=  0.148% | bot  -121.29 USD (öğr -82.42 / doğr -38.87) düşüş 151.15 artı ay 5/13
+  olay: tek coin (son 15 dk başka sinyal yok)  öğr n=  4767 ort= -0.176% | doğr n=  2641 ort= -0.101% | bot  -110.42 USD (öğr -83.67 / doğr -26.75) düşüş 128.83 artı ay 4/13
+  olay: 2-4 coin                               öğr n=  5264 ort=  0.051% | doğr n=  3767 ort=  0.058% | bot    47.06 USD (öğr 27.85 / doğr 19.21) düşüş 56.80 artı ay 9/13
+  olay: 5-19 coin                              öğr n=  1364 ort=  0.343% | doğr n=  2043 ort=  0.028% | bot    17.22 USD (öğr 32.49 / doğr -15.27) düşüş 21.09 artı ay 7/13
+  olay: 20+ coin                               öğr n=  2244 ort=  2.636% | doğr n=  3434 ort=  0.511% | bot     0.13 USD (öğr 1.69 / doğr -1.56) düşüş 9.50 artı ay 6/12
+  olay ≥5 coin                                 öğr n=  3608 ort=  1.769% | doğr n=  5477 ort=  0.331% | bot     8.25 USD (öğr 32.13 / doğr -23.89) düşüş 27.37 artı ay 7/13
+  olay ≥10 coin                                öğr n=  2555 ort=  2.429% | doğr n=  4318 ort=  0.444% | bot     6.05 USD (öğr 15.79 / doğr -9.74) düşüş 13.41 artı ay 9/13
+  BTC 15 dk aynı yönde ≤ -%0,5 (işleme göre)   öğr n=  3099 ort=  2.032% | doğr n=  4066 ort=  0.302% | bot   -31.13 USD (öğr 4.23 / doğr -35.36) düşüş 48.61 artı ay 3/13
+  BTC 15 dk aynı yönde ≤ -%1                   öğr n=  2697 ort=  2.293% | doğr n=  3218 ort=  0.719% | bot   -11.90 USD (öğr -2.35 / doğr -9.55) düşüş 14.18 artı ay 4/13
+  BTC 15 dk sakin (|r| < %0,3)                 öğr n=  9283 ort= -0.007% | doğr n=  6547 ort=  0.017% | bot   -16.29 USD (öğr -38.43 / doğr 22.13) düşüş 115.89 artı ay 7/13
+  olay ≥5 coin VE BTC ≤ -%0,5                  öğr n=  2620 ort=  2.373% | doğr n=  3705 ort=  0.384% | bot    -1.81 USD (öğr 6.14 / doğr -7.95) düşüş 14.43 artı ay 8/13
+
+Z10_55_60_L z≥10, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir
+  tümü                                         öğr n=  8268 ort=  0.555% | doğr n=  8837 ort=  0.186% | bot  -128.57 USD (öğr -73.67 / doğr -54.90) düşüş 145.80 artı ay 4/13
+  olay: tek coin (son 15 dk başka sinyal yok)  öğr n=  2919 ort= -0.175% | doğr n=  1825 ort= -0.033% | bot   -57.55 USD (öğr -51.59 / doğr -5.96) düşüş 87.15 artı ay 4/13
+  olay: 2-4 coin                               öğr n=  2201 ort= -0.111% | doğr n=  1878 ort= -0.073% | bot   -23.25 USD (öğr -16.95 / doğr -6.31) düşüş 42.75 artı ay 5/13
+  olay: 5-19 coin                              öğr n=   706 ort=  0.124% | doğr n=  1043 ort= -0.015% | bot   -13.30 USD (öğr 3.57 / doğr -16.88) düşüş 19.41 artı ay 5/13
+  olay: 20+ coin                               öğr n=  2442 ort=  2.153% | doğr n=  4091 ort=  0.454% | bot    14.95 USD (öğr 35.35 / doğr -20.40) düşüş 24.61 artı ay 7/12
+  olay ≥5 coin                                 öğr n=  3148 ort=  1.698% | doğr n=  5134 ort=  0.359% | bot   -34.64 USD (öğr -4.02 / doğr -30.61) düşüş 38.33 artı ay 5/13
+  olay ≥10 coin                                öğr n=  2685 ort=  1.989% | doğr n=  4527 ort=  0.423% | bot    15.72 USD (öğr 36.82 / doğr -21.10) düşüş 26.03 artı ay 8/13
+  BTC 15 dk aynı yönde ≤ -%0,5 (işleme göre)   öğr n=  3038 ort=  1.791% | doğr n=  4580 ort=  0.321% | bot    18.54 USD (öğr 43.41 / doğr -24.87) düşüş 29.00 artı ay 7/13
+  BTC 15 dk aynı yönde ≤ -%1                   öğr n=  2715 ort=  2.026% | doğr n=  3884 ort=  0.536% | bot    36.47 USD (öğr 41.91 / doğr -5.44) düşüş 21.02 artı ay 8/13
+  BTC 15 dk sakin (|r| < %0,3)                 öğr n=  4563 ort= -0.093% | doğr n=  3446 ort= -0.075% | bot   -42.05 USD (öğr -28.47 / doğr -13.58) düşüş 81.89 artı ay 4/13
+  olay ≥5 coin VE BTC ≤ -%0,5                  öğr n=  2733 ort=  1.972% | doğr n=  4315 ort=  0.340% | bot    26.67 USD (öğr 42.78 / doğr -16.11) düşüş 20.88 artı ay 8/13
+
+Z10_710_60_L z≥10, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir
+  tümü                                         öğr n=  6874 ort=  0.836% | doğr n=  6908 ort=  0.275% | bot   -88.26 USD (öğr -61.62 / doğr -26.64) düşüş 121.24 artı ay 3/13
+  olay: tek coin (son 15 dk başka sinyal yok)  öğr n=  2937 ort= -0.026% | doğr n=  1851 ort= -0.163% | bot   -36.37 USD (öğr -7.68 / doğr -28.69) düşüş 71.28 artı ay 4/13
+  olay: 2-4 coin                               öğr n=  1511 ort= -0.318% | doğr n=  1364 ort=  0.052% | bot   -32.22 USD (öğr -45.08 / doğr 12.85) düşüş 61.88 artı ay 5/13
+  olay: 5-19 coin                              öğr n=   477 ort=  0.497% | doğr n=   817 ort=  0.145% | bot    -9.40 USD (öğr 6.19 / doğr -15.60) düşüş 18.43 artı ay 6/13
+  olay: 20+ coin                               öğr n=  1949 ort=  3.114% | doğr n=  2876 ort=  0.700% | bot    -3.43 USD (öğr 2.01 / doğr -5.44) düşüş 14.64 artı ay 7/12
+  olay ≥5 coin                                 öğr n=  2426 ort=  2.599% | doğr n=  3693 ort=  0.577% | bot   -13.19 USD (öğr 7.32 / doğr -20.51) düşüş 21.47 artı ay 5/13
+  olay ≥10 coin                                öğr n=  2138 ort=  2.924% | doğr n=  3230 ort=  0.671% | bot    11.86 USD (öğr 7.48 / doğr 4.38) düşüş 10.96 artı ay 10/12
+  BTC 15 dk aynı yönde ≤ -%0,5 (işleme göre)   öğr n=  2516 ort=  2.544% | doğr n=  3383 ort=  0.479% | bot   -14.86 USD (öğr 0.47 / doğr -15.33) düşüş 17.48 artı ay 5/13
+  BTC 15 dk aynı yönde ≤ -%1                   öğr n=  2306 ort=  2.754% | doğr n=  2770 ort=  0.920% | bot    -6.89 USD (öğr -0.49 / doğr -6.39) düşüş 9.38 artı ay 8/13
+  BTC 15 dk sakin (|r| < %0,3)                 öğr n=  3796 ort= -0.060% | doğr n=  2842 ort= -0.063% | bot   -17.81 USD (öğr -19.40 / doğr 1.60) düşüş 94.88 artı ay 6/13
+  olay ≥5 coin VE BTC ≤ -%0,5                  öğr n=  2234 ort=  2.848% | doğr n=  3130 ort=  0.532% | bot     3.07 USD (öğr 6.30 / doğr -3.23) düşüş 12.29 artı ay 10/13
+
+Z8_55_60_L z≥8, hedef %50 geri çekilme, stop %50 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir
+  tümü                                         öğr n= 16428 ort=  0.268% | doğr n= 15987 ort=  0.068% | bot  -189.76 USD (öğr -90.35 / doğr -99.41) düşüş 213.39 artı ay 3/13
+  olay: tek coin (son 15 dk başka sinyal yok)  öğr n=  4428 ort= -0.185% | doğr n=  2534 ort= -0.161% | bot  -122.80 USD (öğr -81.99 / doğr -40.81) düşüş 144.87 artı ay 3/13
+  olay: 2-4 coin                               öğr n=  4948 ort= -0.108% | doğr n=  3635 ort=  0.000% | bot   -34.89 USD (öğr -30.40 / doğr -4.50) düşüş 75.84 artı ay 4/13
+  olay: 5-19 coin                              öğr n=  1808 ort= -0.031% | doğr n=  2551 ort= -0.125% | bot   -14.72 USD (öğr 6.43 / doğr -21.15) düşüş 31.55 artı ay 7/13
+  olay: 20+ coin                               öğr n=  5244 ort=  1.110% | doğr n=  7267 ort=  0.250% | bot   -44.30 USD (öğr -7.49 / doğr -36.80) düşüş 46.28 artı ay 6/13
+  olay ≥5 coin                                 öğr n=  7052 ort=  0.817% | doğr n=  9818 ort=  0.152% | bot   -45.46 USD (öğr 12.69 / doğr -58.15) düşüş 70.19 artı ay 6/13
+  olay ≥10 coin                                öğr n=  5852 ort=  0.999% | doğr n=  8395 ort=  0.217% | bot   -41.83 USD (öğr 5.18 / doğr -47.02) düşüş 52.76 artı ay 8/13
+  BTC 15 dk aynı yönde ≤ -%0,5 (işleme göre)   öğr n=  6319 ort=  0.937% | doğr n=  7665 ort=  0.167% | bot   -40.73 USD (öğr 9.60 / doğr -50.33) düşüş 53.60 artı ay 6/13
+  BTC 15 dk aynı yönde ≤ -%1                   öğr n=  5479 ort=  1.094% | doğr n=  5946 ort=  0.434% | bot    -9.09 USD (öğr 6.81 / doğr -15.90) düşüş 21.24 artı ay 7/13
+  BTC 15 dk sakin (|r| < %0,3)                 öğr n=  8700 ort= -0.121% | doğr n=  6705 ort= -0.089% | bot  -113.67 USD (öğr -76.86 / doğr -36.81) düşüş 145.00 artı ay 4/13
+  olay ≥5 coin VE BTC ≤ -%0,5                  öğr n=  5783 ort=  1.024% | doğr n=  7331 ort=  0.176% | bot   -38.83 USD (öğr 11.53 / doğr -50.36) düşüş 53.50 artı ay 6/13
+
+Z8_710_60_L z≥8, hedef %70 geri çekilme, stop %100 uzama, 60 dk, sadece düşüş sonrası long, kâr al limit emir
+  tümü                                         öğr n= 13204 ort=  0.456% | doğr n= 12428 ort=  0.146% | bot  -117.54 USD (öğr -98.24 / doğr -19.29) düşüş 168.70 artı ay 2/13
+  olay: tek coin (son 15 dk başka sinyal yok)  öğr n=  4492 ort= -0.125% | doğr n=  2606 ort= -0.138% | bot   -92.70 USD (öğr -56.28 / doğr -36.42) düşüş 133.01 artı ay 3/13
+  olay: 2-4 coin                               öğr n=  3599 ort= -0.202% | doğr n=  2783 ort=  0.093% | bot   -29.26 USD (öğr -61.02 / doğr 31.77) düşüş 73.67 artı ay 6/13
+  olay: 5-19 coin                              öğr n=  1163 ort=  0.059% | doğr n=  1960 ort=  0.030% | bot    -3.67 USD (öğr 7.16 / doğr -10.84) düşüş 13.02 artı ay 5/13
+  olay: 20+ coin                               öğr n=  3950 ort=  1.834% | doğr n=  5079 ort=  0.366% | bot     0.70 USD (öğr 3.93 / doğr -3.24) düşüş 7.73 artı ay 10/13
+  olay ≥5 coin                                 öğr n=  5113 ort=  1.431% | doğr n=  7039 ort=  0.273% | bot    -7.06 USD (öğr 9.59 / doğr -16.64) düşüş 17.87 artı ay 5/13
+  olay ≥10 coin                                öğr n=  4408 ort=  1.660% | doğr n=  6008 ort=  0.353% | bot     8.22 USD (öğr 4.53 / doğr 3.69) düşüş 10.94 artı ay 9/13
+  BTC 15 dk aynı yönde ≤ -%0,5 (işleme göre)   öğr n=  4987 ort=  1.510% | doğr n=  5653 ort=  0.274% | bot    -7.12 USD (öğr 0.57 / doğr -7.69) düşüş 17.16 artı ay 3/13
+  BTC 15 dk aynı yönde ≤ -%1                   öğr n=  4392 ort=  1.686% | doğr n=  4217 ort=  0.730% | bot    -7.48 USD (öğr -4.41 / doğr -3.07) düşüş 11.60 artı ay 6/13
+  BTC 15 dk sakin (|r| < %0,3)                 öğr n=  7050 ort= -0.191% | doğr n=  5422 ort= -0.049% | bot   -94.31 USD (öğr -96.30 / doğr 1.99) düşüş 145.97 artı ay 4/13
+  olay ≥5 coin VE BTC ≤ -%0,5                  öğr n=  4472 ort=  1.677% | doğr n=  5327 ort=  0.294% | bot     1.15 USD (öğr 5.58 / doğr -4.43) düşüş 7.00 artı ay 8/13
+
+Z10_710_240_L z≥10, hedef %70 geri çekilme, stop %100 uzama, 240 dk, sadece düşüş sonrası long, kâr al limit emir
+  tümü                                         öğr n=  6785 ort=  0.726% | doğr n=  6869 ort=  0.046% | bot  -125.04 USD (öğr -89.49 / doğr -35.55) düşüş 135.38 artı ay 4/13
+  olay: tek coin (son 15 dk başka sinyal yok)  öğr n=  2924 ort= -0.239% | doğr n=  1839 ort= -0.338% | bot  -127.72 USD (öğr -69.97 / doğr -57.75) düşüş 146.61 artı ay 4/13
+  olay: 2-4 coin                               öğr n=  1500 ort= -0.118% | doğr n=  1356 ort= -0.002% | bot   -20.28 USD (öğr -21.32 / doğr 1.04) düşüş 56.79 artı ay 5/13
+  olay: 5-19 coin                              öğr n=   477 ort=  0.406% | doğr n=   813 ort=  0.096% | bot    -3.48 USD (öğr 5.36 / doğr -8.84) düşüş 18.85 artı ay 7/13
+  olay: 20+ coin                               öğr n=  1884 ort=  2.976% | doğr n=  2861 ort=  0.301% | bot    -5.62 USD (öğr -1.15 / doğr -4.47) düşüş 14.23 artı ay 8/12
+  olay ≥5 coin                                 öğr n=  2361 ort=  2.457% | doğr n=  3674 ort=  0.256% | bot    -9.07 USD (öğr 6.61 / doğr -15.68) düşüş 22.78 artı ay 6/13
+  olay ≥10 coin                                öğr n=  2073 ort=  2.767% | doğr n=  3214 ort=  0.312% | bot    11.38 USD (öğr 6.13 / doğr 5.25) düşüş 10.94 artı ay 10/12
+  BTC 15 dk aynı yönde ≤ -%0,5 (işleme göre)   öğr n=  2451 ort=  2.368% | doğr n=  3369 ort=  0.106% | bot   -26.38 USD (öğr -3.58 / doğr -22.81) düşüş 26.60 artı ay 4/13
+  BTC 15 dk aynı yönde ≤ -%1                   öğr n=  2241 ort=  2.571% | doğr n=  2755 ort=  0.486% | bot   -10.13 USD (öğr -3.59 / doğr -6.53) düşüş 11.61 artı ay 5/13
+  BTC 15 dk sakin (|r| < %0,3)                 öğr n=  3772 ort= -0.129% | doğr n=  2818 ort= -0.136% | bot   -47.19 USD (öğr -39.35 / doğr -7.84) düşüş 86.30 artı ay 4/13
+  olay ≥5 coin VE BTC ≤ -%0,5                  öğr n=  2169 ort=  2.680% | doğr n=  3116 ort=  0.157% | bot     6.32 USD (öğr 5.44 / doğr 0.88) düşüş 12.02 artı ay 9/13
