@@ -1,0 +1,20 @@
+deneme,ad,kural,ogr_n,ogr_top,ogr_ort,dogr_n,dogr_top,dogr_ort,bot_alinan,bot_usd,bot_ogr_usd,bot_dogr_usd,bot_dusus_usd,bot_arti_ay,ay,likidasyon
+K01,4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,7900,-69.4,-0.009,4647,-3142.4,-0.676,589,33.41,38.51,-5.11,18.40,10,13,0
+K02,4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,4936,-493.0,-0.100,3323,-557.6,-0.168,520,15.39,15.34,0.06,15.27,7,13,0
+K03,4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,2711,-87.1,-0.032,1655,-184.7,-0.112,418,19.28,11.31,7.97,20.86,10,13,0
+K04,4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,7214,-435.4,-0.060,4512,-2235.9,-0.496,533,-5.22,5.07,-10.29,29.61,8,13,0
+K05,4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long,filtresiz,585,-182.2,-0.311,290,144.3,0.497,243,-8.95,-4.38,-4.57,20.77,6,13,0
+K06,4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long,filtresiz,902,942.1,1.044,606,303.6,0.501,279,-6.01,-12.83,6.82,23.14,7,13,0
+K07,4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long,filtresiz,743,829.1,1.116,481,739.5,1.537,106,13.90,4.51,9.39,9.25,8,13,0
+K08,4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,5055,1206.3,0.239,3041,-1519.7,-0.500,457,11.28,1.82,9.46,16.82,8,13,0
+K09,4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,4617,102.6,0.022,2728,-1533.7,-0.562,555,-5.11,11.34,-16.45,27.92,8,13,0
+K10,4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,4185,440.7,0.105,3004,-2067.0,-0.688,557,14.26,22.44,-8.18,28.72,7,13,0
+K11,4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,3912,-1186.3,-0.303,2780,-256.1,-0.092,494,16.17,17.13,-0.96,15.62,8,13,0
+K12,4h | E01 EMA 9/21 kesişimi | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön,filtresiz,4269,-658.6,-0.154,2792,-1201.6,-0.430,375,-1.62,-13.88,12.26,26.36,8,13,0
+K13,4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,3324,392.6,0.118,2460,-1393.6,-0.567,496,7.01,10.69,-3.68,22.77,7,13,0
+K14,4h | E21 Vortex kesişimi | F1 EMA200 yönünde | X6 süre stopu + ATR stop 2 | iki yön,filtresiz,10565,-2846.6,-0.269,6347,821.4,0.129,1221,-40.03,-28.12,-11.91,46.01,5,13,0
+K15,4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön,filtresiz,4237,448.7,0.106,3029,-1122.4,-0.371,619,6.51,17.50,-10.99,31.82,7,13,0
+K16,4h | E14 Ichimoku TK kesişimi bulut üstünde | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,2701,186.6,0.069,1982,-1735.1,-0.875,521,15.91,17.42,-1.51,16.99,9,13,0
+K17,4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön,filtresiz,3390,560.3,0.165,2514,-533.4,-0.212,597,0.64,0.40,0.23,28.78,7,13,0
+K18,4h | E14 Ichimoku TK kesişimi bulut üstünde | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,2803,261.8,0.093,2193,-1001.1,-0.456,485,4.32,15.69,-11.37,24.68,6,13,0
+K19,4h | E21 Vortex kesişimi | F3 üst zaman dilimi EMA50 yönünde | X6 süre stopu + ATR stop 2 | iki yön,filtresiz,9824,-2508.5,-0.255,6002,689.7,0.115,1226,-58.86,-29.99,-28.87,63.65,2,13,0

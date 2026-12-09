@@ -1,0 +1,28 @@
+ARAŞTIRMA · aday_2023 · 0 coin · 2022-12-10 00:00 → 2023-12-10 00:00 UTC · doğrulama başlangıcı 2023-08-10 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+K01 4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=12547 öğr ort=-0.009% (top -69.4) | doğr ort=-0.676% (top -3142.4) | bot 33.41 USD (öğr 38.51 / doğr -5.11), düşüş 18.40, artı ay 10/13
+K02 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=8259 öğr ort=-0.100% (top -493.0) | doğr ort=-0.168% (top -557.6) | bot 15.39 USD (öğr 15.34 / doğr 0.06), düşüş 15.27, artı ay 7/13
+K03 4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=4366 öğr ort=-0.032% (top -87.1) | doğr ort=-0.112% (top -184.7) | bot 19.28 USD (öğr 11.31 / doğr 7.97), düşüş 20.86, artı ay 10/13
+K04 4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=11726 öğr ort=-0.060% (top -435.4) | doğr ort=-0.496% (top -2235.9) | bot -5.22 USD (öğr 5.07 / doğr -10.29), düşüş 29.61, artı ay 8/13
+K05 4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long: n=875 öğr ort=-0.311% (top -182.2) | doğr ort=0.497% (top 144.3) | bot -8.95 USD (öğr -4.38 / doğr -4.57), düşüş 20.77, artı ay 6/13
+K06 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long: n=1508 öğr ort=1.044% (top 942.1) | doğr ort=0.501% (top 303.6) | bot -6.01 USD (öğr -12.83 / doğr 6.82), düşüş 23.14, artı ay 7/13
+K07 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long: n=1224 öğr ort=1.116% (top 829.1) | doğr ort=1.537% (top 739.5) | bot 13.90 USD (öğr 4.51 / doğr 9.39), düşüş 9.25, artı ay 8/13
+K08 4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön: n=8096 öğr ort=0.239% (top 1206.3) | doğr ort=-0.500% (top -1519.7) | bot 11.28 USD (öğr 1.82 / doğr 9.46), düşüş 16.82, artı ay 8/13
+K09 4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön: n=7345 öğr ort=0.022% (top 102.6) | doğr ort=-0.562% (top -1533.7) | bot -5.11 USD (öğr 11.34 / doğr -16.45), düşüş 27.92, artı ay 8/13
+K10 4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=7189 öğr ort=0.105% (top 440.7) | doğr ort=-0.688% (top -2067.0) | bot 14.26 USD (öğr 22.44 / doğr -8.18), düşüş 28.72, artı ay 7/13
+K11 4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=6692 öğr ort=-0.303% (top -1186.3) | doğr ort=-0.092% (top -256.1) | bot 16.17 USD (öğr 17.13 / doğr -0.96), düşüş 15.62, artı ay 8/13
+K12 4h | E01 EMA 9/21 kesişimi | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön: n=7061 öğr ort=-0.154% (top -658.6) | doğr ort=-0.430% (top -1201.6) | bot -1.62 USD (öğr -13.88 / doğr 12.26), düşüş 26.36, artı ay 8/13
+K13 4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=5784 öğr ort=0.118% (top 392.6) | doğr ort=-0.567% (top -1393.6) | bot 7.01 USD (öğr 10.69 / doğr -3.68), düşüş 22.77, artı ay 7/13
+K14 4h | E21 Vortex kesişimi | F1 EMA200 yönünde | X6 süre stopu + ATR stop 2 | iki yön: n=16912 öğr ort=-0.269% (top -2846.6) | doğr ort=0.129% (top 821.4) | bot -40.03 USD (öğr -28.12 / doğr -11.91), düşüş 46.01, artı ay 5/13
+K15 4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön: n=7266 öğr ort=0.106% (top 448.7) | doğr ort=-0.371% (top -1122.4) | bot 6.51 USD (öğr 17.50 / doğr -10.99), düşüş 31.82, artı ay 7/13
+K16 4h | E14 Ichimoku TK kesişimi bulut üstünde | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön: n=4683 öğr ort=0.069% (top 186.6) | doğr ort=-0.875% (top -1735.1) | bot 15.91 USD (öğr 17.42 / doğr -1.51), düşüş 16.99, artı ay 9/13
+K17 4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön: n=5904 öğr ort=0.165% (top 560.3) | doğr ort=-0.212% (top -533.4) | bot 0.64 USD (öğr 0.40 / doğr 0.23), düşüş 28.78, artı ay 7/13
+K18 4h | E14 Ichimoku TK kesişimi bulut üstünde | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=4996 öğr ort=0.093% (top 261.8) | doğr ort=-0.456% (top -1001.1) | bot 4.32 USD (öğr 15.69 / doğr -11.37), düşüş 24.68, artı ay 6/13
+K19 4h | E21 Vortex kesişimi | F3 üst zaman dilimi EMA50 yönünde | X6 süre stopu + ATR stop 2 | iki yön: n=15826 öğr ort=-0.255% (top -2508.5) | doğr ort=0.115% (top 689.7) | bot -58.86 USD (öğr -29.99 / doğr -28.87), düşüş 63.65, artı ay 2/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
