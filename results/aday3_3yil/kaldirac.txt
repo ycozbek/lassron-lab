@@ -2,101 +2,101 @@ SERMAYE BAZLI SONUÇ · aynı anda en fazla K işlem, her işleme sermayenin 1/K
 Öğrenme: ilk 2 yıl · Doğrulama: son yıl
 
 T13 · 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön · toplam 61118 sinyal
-  3 slot, 1x: aylık ort öğr %24.1 (en kötü ay %-37.1, düşüş %37.1, artı ay 19/24) | DOĞR %9.0 (en kötü ay %-25.5, düşüş %87.4, artı ay 7/13) · likidasyon 0
-  3 slot, 2x: aylık ort öğr %48.1 (en kötü ay %-74.3, düşüş %74.3, artı ay 19/24) | DOĞR %15.0 (en kötü ay %-51.0, düşüş %179.9, artı ay 7/13) · likidasyon 3
-  3 slot, 3x: aylık ort öğr %68.4 (en kötü ay %-111.4, düşüş %111.4, artı ay 19/24) | DOĞR %26.4 (en kötü ay %-76.5, düşüş %236.5, artı ay 7/13) · likidasyon 6
-  3 slot, 5x: aylık ort öğr %114.2 (en kötü ay %-182.6, düşüş %182.6, artı ay 19/24) | DOĞR %44.6 (en kötü ay %-127.9, düşüş %421.9, artı ay 5/13) · likidasyon 30
-  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 0.8x, o kaldıraçta öğrenmedeki düşüş ≈ %30.9
-  5 slot, 1x: aylık ort öğr %20.9 (en kötü ay %-19.8, düşüş %23.2, artı ay 19/24) | DOĞR %11.6 (en kötü ay %-13.2, düşüş %33.1, artı ay 8/13) · likidasyon 0
-  5 slot, 2x: aylık ort öğr %41.7 (en kötü ay %-39.7, düşüş %46.4, artı ay 19/24) | DOĞR %22.1 (en kötü ay %-26.3, düşüş %69.3, artı ay 8/13) · likidasyon 4
-  5 slot, 3x: aylık ort öğr %60.3 (en kötü ay %-59.5, düşüş %69.6, artı ay 19/24) | DOĞR %36.6 (en kötü ay %-39.5, düşüş %84.7, artı ay 8/13) · likidasyon 8
-  5 slot, 5x: aylık ort öğr %97.9 (en kötü ay %-99.1, düşüş %117.2, artı ay 20/24) | DOĞR %56.4 (en kötü ay %-85.7, düşüş %127.9, artı ay 7/13) · likidasyon 47
-  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 1.0x, o kaldıraçta öğrenmedeki düşüş ≈ %22.2
-  10 slot, 1x: aylık ort öğr %13.9 (en kötü ay %-17.4, düşüş %29.2, artı ay 19/24) | DOĞR %11.8 (en kötü ay %-10.7, düşüş %10.7, artı ay 12/13) · likidasyon 0
-  10 slot, 2x: aylık ort öğr %27.7 (en kötü ay %-34.7, düşüş %58.4, artı ay 19/24) | DOĞR %23.2 (en kötü ay %-21.5, düşüş %21.5, artı ay 12/13) · likidasyon 4
-  10 slot, 3x: aylık ort öğr %40.5 (en kötü ay %-52.1, düşüş %87.6, artı ay 19/24) | DOĞR %36.2 (en kötü ay %-30.3, düşüş %30.3, artı ay 12/13) · likidasyon 13
-  10 slot, 5x: aylık ort öğr %63.6 (en kötü ay %-87.4, düşüş %146.6, artı ay 19/24) | DOĞR %52.9 (en kötü ay %-41.5, düşüş %64.5, artı ay 10/13) · likidasyon 78
-  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 1.4x, o kaldıraçta öğrenmedeki düşüş ≈ %42.1
+  3 slot, 1x: aylık ort öğr %-6.3 (en kötü ay %-40.9, düşüş %196.7, artı ay 10/24) | DOĞR %8.4 (en kötü ay %-35.0, düşüş %41.3, artı ay 10/13) · likidasyon 0
+  3 slot, 2x: aylık ort öğr %-12.6 (en kötü ay %-81.7, düşüş %393.4, artı ay 10/24) | DOĞR %17.1 (en kötü ay %-70.0, düşüş %82.5, artı ay 10/13) · likidasyon 2
+  3 slot, 3x: aylık ort öğr %-19.0 (en kötü ay %-122.6, düşüş %590.1, artı ay 10/24) | DOĞR %28.2 (en kötü ay %-105.1, düşüş %123.8, artı ay 10/13) · likidasyon 4
+  3 slot, 5x: aylık ort öğr %-33.1 (en kötü ay %-202.6, düşüş %978.4, artı ay 9/24) | DOĞR %35.8 (en kötü ay %-174.8, düşüş %202.2, artı ay 9/13) · likidasyon 20
+  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  5 slot, 1x: aylık ort öğr %-5.9 (en kötü ay %-25.7, düşüş %165.1, artı ay 8/24) | DOĞR %5.0 (en kötü ay %-36.5, düşüş %44.7, artı ay 9/13) · likidasyon 0
+  5 slot, 2x: aylık ort öğr %-11.8 (en kötü ay %-51.4, düşüş %330.1, artı ay 8/24) | DOĞR %10.2 (en kötü ay %-73.0, düşüş %89.5, artı ay 9/13) · likidasyon 2
+  5 slot, 3x: aylık ort öğr %-17.8 (en kötü ay %-76.0, düşüş %496.5, artı ay 8/24) | DOĞR %16.9 (en kötü ay %-109.6, düşüş %134.2, artı ay 9/13) · likidasyon 6
+  5 slot, 5x: aylık ort öğr %-31.6 (en kötü ay %-113.5, düşüş %874.2, artı ay 7/24) | DOĞR %22.8 (en kötü ay %-176.6, düşüş %217.2, artı ay 9/13) · likidasyon 40
+  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  10 slot, 1x: aylık ort öğr %-2.4 (en kötü ay %-23.0, düşüş %60.5, artı ay 14/24) | DOĞR %1.6 (en kötü ay %-23.7, düşüş %23.7, artı ay 8/13) · likidasyon 0
+  10 slot, 2x: aylık ort öğr %-4.7 (en kötü ay %-46.1, düşüş %121.0, artı ay 14/24) | DOĞR %3.3 (en kötü ay %-47.5, düşüş %47.5, artı ay 8/13) · likidasyon 2
+  10 slot, 3x: aylık ort öğr %-7.2 (en kötü ay %-69.9, düşüş %182.9, artı ay 14/24) | DOĞR %4.3 (en kötü ay %-71.2, düşüş %71.2, artı ay 8/13) · likidasyon 9
+  10 slot, 5x: aylık ort öğr %-18.7 (en kötü ay %-133.7, düşüş %460.3, artı ay 11/24) | DOĞR %6.9 (en kötü ay %-115.8, düşüş %115.8, artı ay 9/13) · likidasyon 66
+  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
   en kötü 5: LIGHTUSDT 2025-12-22 %-106.7 · ESPORTSUSDT 2026-06-14 %-98.9 · AINUSDT 2026-09-16 %-94.4 · PORT3USDT 2025-11-23 %-88.5 · VELVETUSDT 2026-08-24 %-87.9
   en iyi 5: RAVEUSDT 2026-04-19 %89.1 · BASUSDT 2025-10-19 %81.8 · POWERUSDT 2026-03-03 %81.4 · TRADOORUSDT 2026-04-24 %80.4 · TAKEUSDT 2025-12-30 %76.0
-  3 slot 1x aylık: 2023-12 -18.5 · 2024-01 18.8 · 2024-02 -3.0 · 2024-03 -9.5 · 2024-04 32.7 · 2024-05 9.0 · 2024-06 20.5 · 2024-07 16.8 · 2024-08 17.7 · 2024-09 21.6 · 2024-10 35.6 · 2024-11 23.2 · 2024-12 22.3 · 2025-01 29.6 · 2025-02 10.9 · 2025-03 11.8 · 2025-04 -37.1 · 2025-05 10.5 · 2025-06 59.0 · 2025-07 18.6 · 2025-08 -26.7 · 2025-09 121.2 · 2025-10 108.7 · 2025-11 84.0 · 2025-12 41.6 · 2026-01 105.7 · 2026-02 -11.3 · 2026-03 6.3 · 2026-04 -7.1 · 2026-05 -13.7 · 2026-06 -21.3 · 2026-07 2.8 · 2026-08 -24.5 · 2026-09 7.0 · 2026-10 -25.5 · 2026-11 41.5 · 2026-12 15.8
+  3 slot 1x aylık: 2023-12 16.2 · 2024-01 15.9 · 2024-02 4.9 · 2024-03 -8.1 · 2024-04 -24.4 · 2024-05 -5.2 · 2024-06 4.9 · 2024-07 -13.3 · 2024-08 5.9 · 2024-09 0.8 · 2024-10 3.7 · 2024-11 2.5 · 2024-12 -40.9 · 2025-01 -26.8 · 2025-02 -1.9 · 2025-03 -12.7 · 2025-04 -24.3 · 2025-05 -17.1 · 2025-06 12.9 · 2025-07 -13.9 · 2025-08 -8.9 · 2025-09 -30.0 · 2025-10 8.6 · 2025-11 -0.1 · 2025-12 -11.2 · 2026-01 4.6 · 2026-02 -18.9 · 2026-03 19.2 · 2026-04 -35.0 · 2026-05 23.4 · 2026-06 17.0 · 2026-07 0.2 · 2026-08 2.6 · 2026-09 29.9 · 2026-10 28.6 · 2026-11 28.9 · 2026-12 19.8
 
 T09 · 4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön · toplam 49160 sinyal
-  3 slot, 1x: aylık ort öğr %4.6 (en kötü ay %-83.9, düşüş %142.5, artı ay 14/24) | DOĞR %11.9 (en kötü ay %-24.5, düşüş %40.0, artı ay 7/13) · likidasyon 0
-  3 slot, 2x: aylık ort öğr %9.1 (en kötü ay %-167.7, düşüş %285.1, artı ay 14/24) | DOĞR %22.8 (en kötü ay %-49.1, düşüş %80.0, artı ay 8/13) · likidasyon 2
-  3 slot, 3x: aylık ort öğr %13.7 (en kötü ay %-251.6, düşüş %427.6, artı ay 14/24) | DOĞR %36.8 (en kötü ay %-73.6, düşüş %120.0, artı ay 8/13) · likidasyon 4
-  3 slot, 5x: aylık ort öğr %23.2 (en kötü ay %-419.3, düşüş %712.7, artı ay 14/24) | DOĞR %69.2 (en kötü ay %-116.6, düşüş %195.7, artı ay 8/13) · likidasyon 13
-  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 4.4x, o kaldıraçta öğrenmedeki düşüş ≈ %623.6
-  5 slot, 1x: aylık ort öğr %4.8 (en kötü ay %-38.3, düşüş %87.4, artı ay 12/24) | DOĞR %8.3 (en kötü ay %-16.3, düşüş %41.0, artı ay 7/13) · likidasyon 0
-  5 slot, 2x: aylık ort öğr %9.6 (en kötü ay %-76.7, düşüş %174.8, artı ay 12/24) | DOĞR %16.0 (en kötü ay %-32.6, düşüş %69.2, artı ay 7/13) · likidasyon 2
-  5 slot, 3x: aylık ort öğr %13.9 (en kötü ay %-115.0, düşüş %262.1, artı ay 12/24) | DOĞR %25.6 (en kötü ay %-48.9, düşüş %92.5, artı ay 8/13) · likidasyon 5
-  5 slot, 5x: aylık ort öğr %23.9 (en kötü ay %-191.7, düşüş %436.9, artı ay 12/24) | DOĞR %42.8 (en kötü ay %-81.6, düşüş %131.0, artı ay 8/13) · likidasyon 19
-  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 4.2x, o kaldıraçta öğrenmedeki düşüş ≈ %363.0
-  10 slot, 1x: aylık ort öğr %4.7 (en kötü ay %-23.4, düşüş %44.9, artı ay 14/24) | DOĞR %8.1 (en kötü ay %-28.2, düşüş %33.7, artı ay 9/13) · likidasyon 0
-  10 slot, 2x: aylık ort öğr %9.5 (en kötü ay %-46.9, düşüş %89.9, artı ay 14/24) | DOĞR %15.9 (en kötü ay %-56.3, düşüş %67.4, artı ay 9/13) · likidasyon 2
-  10 slot, 3x: aylık ort öğr %13.9 (en kötü ay %-70.3, düşüş %134.8, artı ay 14/24) | DOĞR %24.7 (en kötü ay %-84.5, düşüş %101.1, artı ay 9/13) · likidasyon 5
-  10 slot, 5x: aylık ort öğr %22.8 (en kötü ay %-117.2, düşüş %224.7, artı ay 14/24) | DOĞR %34.6 (en kötü ay %-137.1, düşüş %209.2, artı ay 8/13) · likidasyon 32
-  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 4.2x, o kaldıraçta öğrenmedeki düşüş ≈ %190.2
+  3 slot, 1x: aylık ort öğr %-2.9 (en kötü ay %-34.7, düşüş %96.3, artı ay 9/24) | DOĞR %-0.6 (en kötü ay %-31.3, düşüş %44.1, artı ay 5/13) · likidasyon 0
+  3 slot, 2x: aylık ort öğr %-5.8 (en kötü ay %-69.4, düşüş %192.6, artı ay 9/24) | DOĞR %-1.2 (en kötü ay %-62.5, düşüş %88.1, artı ay 5/13) · likidasyon 0
+  3 slot, 3x: aylık ort öğr %-8.7 (en kötü ay %-104.1, düşüş %288.8, artı ay 9/24) | DOĞR %-2.0 (en kötü ay %-93.8, düşüş %132.2, artı ay 5/13) · likidasyon 1
+  3 slot, 5x: aylık ort öğr %-14.5 (en kötü ay %-173.6, düşüş %481.4, artı ay 9/24) | DOĞR %-0.1 (en kötü ay %-144.1, düşüş %208.1, artı ay 6/13) · likidasyon 7
+  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  5 slot, 1x: aylık ort öğr %-3.3 (en kötü ay %-23.5, düşüş %95.5, artı ay 9/24) | DOĞR %0.7 (en kötü ay %-25.7, düşüş %41.1, artı ay 8/13) · likidasyon 0
+  5 slot, 2x: aylık ort öğr %-6.6 (en kötü ay %-47.0, düşüş %191.0, artı ay 9/24) | DOĞR %2.3 (en kötü ay %-51.3, düşüş %82.2, artı ay 8/13) · likidasyon 1
+  5 slot, 3x: aylık ort öğr %-9.9 (en kötü ay %-70.5, düşüş %286.5, artı ay 9/24) | DOĞR %4.2 (en kötü ay %-77.0, düşüş %124.2, artı ay 8/13) · likidasyon 2
+  5 slot, 5x: aylık ort öğr %-16.4 (en kötü ay %-117.5, düşüş %476.2, artı ay 9/24) | DOĞR %10.2 (en kötü ay %-122.6, düşüş %182.3, artı ay 8/13) · likidasyon 11
+  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  10 slot, 1x: aylık ort öğr %-0.8 (en kötü ay %-20.1, düşüş %52.6, artı ay 11/24) | DOĞR %4.9 (en kötü ay %-16.7, düşüş %20.6, artı ay 9/13) · likidasyon 0
+  10 slot, 2x: aylık ort öğr %-1.7 (en kötü ay %-40.3, düşüş %105.2, artı ay 11/24) | DOĞR %10.4 (en kötü ay %-33.4, düşüş %41.2, artı ay 9/13) · likidasyon 1
+  10 slot, 3x: aylık ort öğr %-2.5 (en kötü ay %-60.4, düşüş %157.9, artı ay 11/24) | DOĞR %14.4 (en kötü ay %-50.1, düşüş %73.1, artı ay 8/13) · likidasyon 4
+  10 slot, 5x: aylık ort öğr %-4.1 (en kötü ay %-100.7, düşüş %261.6, artı ay 11/24) | DOĞR %27.1 (en kötü ay %-80.8, düşüş %113.2, artı ay 8/13) · likidasyon 21
+  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
   en kötü 5: ESPORTSUSDT 2026-06-14 %-98.9 · LIGHTUSDT 2025-12-22 %-92.8 · HUSDT 2026-06-16 %-82.3 · PORT3USDT 2025-11-23 %-66.4 · BULLAUSDT 2026-02-02 %-60.6
   en iyi 5: RAVEUSDT 2026-04-19 %89.1 · AKEUSDT 2026-11-20 %81.5 · FHEUSDT 2026-02-12 %74.7 · USUSDT 2026-10-11 %71.9 · BSBUSDT 2026-06-20 %62.4
-  3 slot 1x aylık: 2023-12 -18.3 · 2024-01 -7.3 · 2024-02 -5.4 · 2024-03 10.2 · 2024-04 11.6 · 2024-05 0.2 · 2024-06 10.5 · 2024-07 31.4 · 2024-08 20.9 · 2024-09 -32.6 · 2024-10 8.1 · 2024-11 -34.1 · 2024-12 -0.1 · 2025-01 -83.9 · 2025-02 50.9 · 2025-03 20.5 · 2025-04 -11.7 · 2025-05 13.5 · 2025-06 7.5 · 2025-07 -27.1 · 2025-08 -30.2 · 2025-09 60.3 · 2025-10 99.2 · 2025-11 15.6 · 2025-12 -14.3 · 2026-01 88.5 · 2026-02 21.6 · 2026-03 32.0 · 2026-04 -10.6 · 2026-05 17.5 · 2026-06 -8.5 · 2026-07 9.1 · 2026-08 -24.5 · 2026-09 -11.8 · 2026-10 -3.6 · 2026-11 26.4 · 2026-12 32.5
+  3 slot 1x aylık: 2023-12 -9.7 · 2024-01 -19.0 · 2024-02 -3.8 · 2024-03 29.4 · 2024-04 -1.0 · 2024-05 -9.9 · 2024-06 -1.7 · 2024-07 1.5 · 2024-08 27.2 · 2024-09 -11.3 · 2024-10 -15.2 · 2024-11 -12.3 · 2024-12 -24.2 · 2025-01 -30.8 · 2025-02 28.0 · 2025-03 9.6 · 2025-04 -6.1 · 2025-05 23.0 · 2025-06 3.7 · 2025-07 -10.2 · 2025-08 -34.7 · 2025-09 -15.9 · 2025-10 0.4 · 2025-11 13.2 · 2025-12 -3.5 · 2026-01 11.3 · 2026-02 1.8 · 2026-03 -1.9 · 2026-04 -31.3 · 2026-05 -10.9 · 2026-06 35.9 · 2026-07 -14.8 · 2026-08 -17.6 · 2026-09 -0.9 · 2026-10 2.9 · 2026-11 24.0 · 2026-12 -2.9
 
 T14 · 4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön · toplam 52214 sinyal
-  3 slot, 1x: aylık ort öğr %1.8 (en kötü ay %-40.5, düşüş %71.9, artı ay 11/24) | DOĞR %8.8 (en kötü ay %-22.9, düşüş %55.3, artı ay 5/13) · likidasyon 0
-  3 slot, 2x: aylık ort öğr %3.6 (en kötü ay %-81.0, düşüş %143.8, artı ay 11/24) | DOĞR %17.9 (en kötü ay %-45.7, düşüş %106.0, artı ay 5/13) · likidasyon 1
-  3 slot, 3x: aylık ort öğr %5.7 (en kötü ay %-121.4, düşüş %215.1, artı ay 11/24) | DOĞR %27.7 (en kötü ay %-72.2, düşüş %145.9, artı ay 5/13) · likidasyon 5
-  3 slot, 5x: aylık ort öğr %6.0 (en kötü ay %-202.4, düşüş %358.6, artı ay 12/24) | DOĞR %53.1 (en kötü ay %-94.2, düşüş %188.4, artı ay 6/13) · likidasyon 17
-  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 11.0x, o kaldıraçta öğrenmedeki düşüş ≈ %791.9
-  5 slot, 1x: aylık ort öğr %5.6 (en kötü ay %-35.1, düşüş %49.2, artı ay 16/24) | DOĞR %10.3 (en kötü ay %-23.4, düşüş %45.7, artı ay 7/13) · likidasyon 0
-  5 slot, 2x: aylık ort öğr %11.1 (en kötü ay %-70.3, düşüş %98.4, artı ay 16/24) | DOĞR %20.7 (en kötü ay %-47.6, düşüş %89.4, artı ay 7/13) · likidasyon 3
-  5 slot, 3x: aylık ort öğr %17.0 (en kötü ay %-105.4, düşüş %147.5, artı ay 16/24) | DOĞR %33.0 (en kötü ay %-63.6, düşüş %116.3, artı ay 7/13) · likidasyon 9
-  5 slot, 5x: aylık ort öğr %27.5 (en kötü ay %-175.7, düşüş %245.9, artı ay 16/24) | DOĞR %61.2 (en kötü ay %-77.0, düşüş %151.5, artı ay 7/13) · likidasyon 23
-  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 3.6x, o kaldıraçta öğrenmedeki düşüş ≈ %177.1
-  10 slot, 1x: aylık ort öğr %6.2 (en kötü ay %-23.8, düşüş %33.6, artı ay 15/24) | DOĞR %9.4 (en kötü ay %-9.5, düşüş %23.6, artı ay 8/13) · likidasyon 0
-  10 slot, 2x: aylık ort öğr %12.5 (en kötü ay %-47.5, düşüş %67.2, artı ay 15/24) | DOĞR %18.9 (en kötü ay %-19.1, düşüş %46.2, artı ay 8/13) · likidasyon 5
-  10 slot, 3x: aylık ort öğr %18.4 (en kötü ay %-74.6, düşüş %100.9, artı ay 15/24) | DOĞR %29.4 (en kötü ay %-28.6, düşüş %58.3, artı ay 8/13) · likidasyon 14
-  10 slot, 5x: aylık ort öğr %30.4 (en kötü ay %-118.2, düşüş %167.5, artı ay 15/24) | DOĞR %50.6 (en kötü ay %-44.2, düşüş %80.5, artı ay 8/13) · likidasyon 41
-  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 3.2x, o kaldıraçta öğrenmedeki düşüş ≈ %108.0
+  3 slot, 1x: aylık ort öğr %4.6 (en kötü ay %-34.2, düşüş %70.0, artı ay 14/24) | DOĞR %1.1 (en kötü ay %-29.5, düşüş %77.2, artı ay 6/13) · likidasyon 0
+  3 slot, 2x: aylık ort öğr %9.1 (en kötü ay %-68.3, düşüş %139.9, artı ay 14/24) | DOĞR %2.2 (en kötü ay %-59.1, düşüş %154.3, artı ay 6/13) · likidasyon 0
+  3 slot, 3x: aylık ort öğr %13.5 (en kötü ay %-106.7, düşüş %209.9, artı ay 14/24) | DOĞR %3.7 (en kötü ay %-88.6, düşüş %225.0, artı ay 6/13) · likidasyon 3
+  3 slot, 5x: aylık ort öğr %18.7 (en kötü ay %-155.1, düşüş %349.8, artı ay 15/24) | DOĞR %10.0 (en kötü ay %-148.1, düşüş %349.9, artı ay 6/13) · likidasyon 13
+  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 4.4x, o kaldıraçta öğrenmedeki düşüş ≈ %307.5
+  5 slot, 1x: aylık ort öğr %3.2 (en kötü ay %-33.6, düşüş %49.6, artı ay 13/24) | DOĞR %1.7 (en kötü ay %-26.0, düşüş %65.1, artı ay 6/13) · likidasyon 0
+  5 slot, 2x: aylık ort öğr %6.5 (en kötü ay %-67.2, düşüş %99.2, artı ay 13/24) | DOĞR %3.5 (en kötü ay %-52.0, düşüş %130.2, artı ay 6/13) · likidasyon 0
+  5 slot, 3x: aylık ort öğr %9.7 (en kötü ay %-99.5, düşüş %148.8, artı ay 13/24) | DOĞR %5.3 (en kötü ay %-80.2, düşüş %193.6, artı ay 6/13) · likidasyon 5
+  5 slot, 5x: aylık ort öğr %14.5 (en kötü ay %-152.4, düşüş %248.0, artı ay 13/24) | DOĞR %12.5 (en kötü ay %-120.3, düşüş %288.3, artı ay 6/13) · likidasyon 20
+  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 6.2x, o kaldıraçta öğrenmedeki düşüş ≈ %305.4
+  10 slot, 1x: aylık ort öğr %3.0 (en kötü ay %-26.7, düşüş %47.1, artı ay 14/24) | DOĞR %2.7 (en kötü ay %-19.2, düşüş %30.8, artı ay 7/13) · likidasyon 0
+  10 slot, 2x: aylık ort öğr %6.0 (en kötü ay %-53.5, düşüş %92.9, artı ay 14/24) | DOĞR %5.4 (en kötü ay %-39.1, düşüş %62.3, artı ay 7/13) · likidasyon 3
+  10 slot, 3x: aylık ort öğr %9.3 (en kötü ay %-79.5, düşüş %132.9, artı ay 14/24) | DOĞR %8.9 (en kötü ay %-54.7, düşüş %89.5, artı ay 7/13) · likidasyon 11
+  10 slot, 5x: aylık ort öğr %15.5 (en kötü ay %-125.9, düşüş %186.7, artı ay 14/24) | DOĞR %16.2 (en kötü ay %-77.9, düşüş %159.0, artı ay 7/13) · likidasyon 35
+  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 6.7x, o kaldıraçta öğrenmedeki düşüş ≈ %316.5
   en kötü 5: HUSDT 2026-06-09 %-102.8 · ESPORTSUSDT 2026-06-14 %-98.8 · AINUSDT 2026-09-17 %-95.7 · ESPORTSUSDT 2026-05-25 %-86.4 · SIRENUSDT 2026-03-31 %-82.9
   en iyi 5: SIRENUSDT 2026-02-09 %147.4 · LABUSDT 2026-07-07 %94.4 · BEATUSDT 2026-08-11 %93.0 · AERGOUSDT 2025-04-17 %88.6 · QUSDT 2026-09-28 %87.9
-  3 slot 1x aylık: 2023-12 -10.5 · 2024-01 -8.7 · 2024-02 -12.0 · 2024-03 -40.5 · 2024-04 50.4 · 2024-05 2.9 · 2024-06 21.6 · 2024-07 10.5 · 2024-08 31.8 · 2024-09 -21.9 · 2024-10 -11.7 · 2024-11 27.4 · 2024-12 -6.0 · 2025-01 -9.2 · 2025-02 54.2 · 2025-03 -25.4 · 2025-04 -8.3 · 2025-05 -35.2 · 2025-06 22.3 · 2025-07 11.7 · 2025-08 -36.3 · 2025-09 4.6 · 2025-10 -5.3 · 2025-11 37.1 · 2025-12 -10.7 · 2026-01 112.1 · 2026-02 -4.0 · 2026-03 -20.1 · 2026-04 -22.9 · 2026-05 -3.3 · 2026-06 8.4 · 2026-07 10.1 · 2026-08 -15.9 · 2026-09 -7.6 · 2026-10 40.9 · 2026-11 -7.9 · 2026-12 35.1
+  3 slot 1x aylık: 2023-12 -19.3 · 2024-01 -0.9 · 2024-02 -28.3 · 2024-03 -21.4 · 2024-04 17.3 · 2024-05 -12.6 · 2024-06 21.1 · 2024-07 1.3 · 2024-08 40.7 · 2024-09 -4.4 · 2024-10 5.4 · 2024-11 1.2 · 2024-12 10.5 · 2025-01 17.2 · 2025-02 52.7 · 2025-03 31.3 · 2025-04 -9.6 · 2025-05 3.2 · 2025-06 7.7 · 2025-07 -0.3 · 2025-08 -20.9 · 2025-09 19.2 · 2025-10 -34.2 · 2025-11 32.4 · 2025-12 8.9 · 2026-01 30.2 · 2026-02 17.4 · 2026-03 19.5 · 2026-04 -17.6 · 2026-05 -13.0 · 2026-06 3.7 · 2026-07 -8.4 · 2026-08 -29.5 · 2026-09 -12.3 · 2026-10 22.8 · 2026-11 -7.5 · 2026-12 -0.2
 
 T16 · 4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön · toplam 41543 sinyal
-  3 slot, 1x: aylık ort öğr %5.8 (en kötü ay %-82.9, düşüş %133.9, artı ay 17/24) | DOĞR %12.5 (en kötü ay %-15.2, düşüş %21.3, artı ay 9/13) · likidasyon 0
-  3 slot, 2x: aylık ort öğr %11.5 (en kötü ay %-165.9, düşüş %267.8, artı ay 17/24) | DOĞR %25.0 (en kötü ay %-30.5, düşüş %42.6, artı ay 9/13) · likidasyon 0
-  3 slot, 3x: aylık ort öğr %17.3 (en kötü ay %-248.8, düşüş %401.7, artı ay 17/24) | DOĞR %37.2 (en kötü ay %-45.7, düşüş %63.9, artı ay 9/13) · likidasyon 1
-  3 slot, 5x: aylık ort öğr %28.7 (en kötü ay %-414.7, düşüş %669.4, artı ay 17/24) | DOĞR %61.4 (en kötü ay %-76.2, düşüş %106.5, artı ay 9/13) · likidasyon 7
-  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 3.5x, o kaldıraçta öğrenmedeki düşüş ≈ %465.4
-  5 slot, 1x: aylık ort öğr %2.7 (en kötü ay %-56.8, düşüş %94.8, artı ay 14/24) | DOĞR %13.6 (en kötü ay %-11.6, düşüş %12.4, artı ay 10/13) · likidasyon 0
-  5 slot, 2x: aylık ort öğr %5.5 (en kötü ay %-113.5, düşüş %189.5, artı ay 14/24) | DOĞR %27.1 (en kötü ay %-23.1, düşüş %24.7, artı ay 10/13) · likidasyon 1
-  5 slot, 3x: aylık ort öğr %8.7 (en kötü ay %-170.3, düşüş %284.3, artı ay 14/24) | DOĞR %40.4 (en kötü ay %-34.7, düşüş %37.1, artı ay 10/13) · likidasyon 4
-  5 slot, 5x: aylık ort öğr %16.3 (en kötü ay %-283.8, düşüş %473.8, artı ay 14/24) | DOĞR %68.9 (en kötü ay %-52.4, düşüş %56.4, artı ay 10/13) · likidasyon 15
-  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 7.4x, o kaldıraçta öğrenmedeki düşüş ≈ %701.8
-  10 slot, 1x: aylık ort öğr %0.8 (en kötü ay %-34.1, düşüş %59.9, artı ay 14/24) | DOĞR %7.2 (en kötü ay %-11.6, düşüş %23.8, artı ay 9/13) · likidasyon 0
-  10 slot, 2x: aylık ort öğr %1.9 (en kötü ay %-68.1, düşüş %119.8, artı ay 14/24) | DOĞR %14.5 (en kötü ay %-23.1, düşüş %47.6, artı ay 10/13) · likidasyon 3
-  10 slot, 3x: aylık ort öğr %2.7 (en kötü ay %-102.2, düşüş %179.6, artı ay 14/24) | DOĞR %22.2 (en kötü ay %-34.7, düşüş %71.4, artı ay 10/13) · likidasyon 15
-  10 slot, 5x: aylık ort öğr %4.8 (en kötü ay %-170.3, düşüş %299.4, artı ay 13/24) | DOĞR %39.0 (en kötü ay %-57.8, düşüş %117.0, artı ay 9/13) · likidasyon 42
-  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 23.6x, o kaldıraçta öğrenmedeki düşüş ≈ %1412.9
+  3 slot, 1x: aylık ort öğr %-1.1 (en kötü ay %-56.7, düşüş %104.2, artı ay 11/24) | DOĞR %2.3 (en kötü ay %-28.6, düşüş %46.9, artı ay 6/13) · likidasyon 0
+  3 slot, 2x: aylık ort öğr %-2.3 (en kötü ay %-113.3, düşüş %208.4, artı ay 11/24) | DOĞR %4.6 (en kötü ay %-57.3, düşüş %93.9, artı ay 6/13) · likidasyon 0
+  3 slot, 3x: aylık ort öğr %-3.3 (en kötü ay %-170.0, düşüş %312.7, artı ay 11/24) | DOĞR %6.0 (en kötü ay %-85.9, düşüş %144.4, artı ay 6/13) · likidasyon 4
+  3 slot, 5x: aylık ort öğr %-4.3 (en kötü ay %-283.3, düşüş %521.1, artı ay 11/24) | DOĞR %15.3 (en kötü ay %-143.6, düşüş %215.6, artı ay 6/13) · likidasyon 11
+  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  5 slot, 1x: aylık ort öğr %-0.2 (en kötü ay %-35.8, düşüş %76.5, artı ay 11/24) | DOĞR %2.7 (en kötü ay %-16.6, düşüş %24.9, artı ay 8/13) · likidasyon 0
+  5 slot, 2x: aylık ort öğr %-0.4 (en kötü ay %-68.9, düşüş %153.1, artı ay 11/24) | DOĞR %5.4 (en kötü ay %-33.2, düşüş %49.8, artı ay 8/13) · likidasyon 1
+  5 slot, 3x: aylık ort öğr %-0.1 (en kötü ay %-101.0, düşüş %229.6, artı ay 11/24) | DOĞR %7.5 (en kötü ay %-49.8, düşüş %76.9, artı ay 8/13) · likidasyon 6
+  5 slot, 5x: aylık ort öğr %1.9 (en kötü ay %-168.4, düşüş %382.7, artı ay 11/24) | DOĞR %15.3 (en kötü ay %-80.9, düşüş %117.4, artı ay 8/13) · likidasyon 16
+  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  10 slot, 1x: aylık ort öğr %-0.9 (en kötü ay %-40.2, düşüş %68.1, artı ay 15/24) | DOĞR %0.5 (en kötü ay %-15.2, düşüş %27.1, artı ay 6/13) · likidasyon 0
+  10 slot, 2x: aylık ort öğr %-1.7 (en kötü ay %-79.1, düşüş %134.8, artı ay 15/24) | DOĞR %1.1 (en kötü ay %-30.3, düşüş %52.7, artı ay 6/13) · likidasyon 2
+  10 slot, 3x: aylık ort öğr %-2.4 (en kötü ay %-113.8, düşüş %196.6, artı ay 15/24) | DOĞR %1.6 (en kötü ay %-45.5, düşüş %75.2, artı ay 6/13) · likidasyon 9
+  10 slot, 5x: aylık ort öğr %-4.9 (en kötü ay %-169.2, düşüş %300.6, artı ay 15/24) | DOĞR %4.7 (en kötü ay %-74.8, düşüş %106.1, artı ay 7/13) · likidasyon 35
+  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
   en kötü 5: HUSDT 2026-06-09 %-102.8 · ESPORTSUSDT 2026-06-14 %-98.8 · AINUSDT 2026-09-17 %-95.7 · ESPORTSUSDT 2026-05-25 %-86.4 · SIRENUSDT 2026-03-31 %-82.9
   en iyi 5: SIRENUSDT 2026-02-09 %147.4 · LABUSDT 2026-07-07 %94.4 · BEATUSDT 2026-08-11 %93.0 · AERGOUSDT 2025-04-17 %88.6 · QUSDT 2026-09-28 %87.9
-  3 slot 1x aylık: 2023-12 -23.2 · 2024-01 -28.4 · 2024-02 0.6 · 2024-03 -82.9 · 2024-04 27.7 · 2024-05 9.9 · 2024-06 35.6 · 2024-07 10.9 · 2024-08 19.6 · 2024-09 -25.0 · 2024-10 -11.1 · 2024-11 37.2 · 2024-12 5.1 · 2025-01 29.6 · 2025-02 52.7 · 2025-03 -6.7 · 2025-04 1.1 · 2025-05 9.2 · 2025-06 18.5 · 2025-07 7.2 · 2025-08 -22.1 · 2025-09 20.1 · 2025-10 26.9 · 2025-11 25.6 · 2025-12 16.3 · 2026-01 100.5 · 2026-02 1.8 · 2026-03 7.3 · 2026-04 1.9 · 2026-05 -15.2 · 2026-06 19.2 · 2026-07 -10.7 · 2026-08 -9.6 · 2026-09 -0.9 · 2026-10 35.2 · 2026-11 6.8 · 2026-12 10.1
+  3 slot 1x aylık: 2023-12 -11.8 · 2024-01 -12.1 · 2024-02 -23.6 · 2024-03 -56.7 · 2024-04 21.8 · 2024-05 -0.5 · 2024-06 19.5 · 2024-07 -12.0 · 2024-08 33.9 · 2024-09 16.3 · 2024-10 2.2 · 2024-11 2.3 · 2024-12 27.7 · 2025-01 19.6 · 2025-02 -4.0 · 2025-03 1.6 · 2025-04 -12.5 · 2025-05 -14.8 · 2025-06 -9.4 · 2025-07 7.3 · 2025-08 -30.1 · 2025-09 -6.3 · 2025-10 -19.4 · 2025-11 33.4 · 2025-12 9.2 · 2026-01 53.5 · 2026-02 -14.6 · 2026-03 -12.9 · 2026-04 -6.7 · 2026-05 3.1 · 2026-06 23.1 · 2026-07 -10.4 · 2026-08 -28.6 · 2026-09 3.6 · 2026-10 24.5 · 2026-11 -4.0 · 2026-12 -10.1
 
 T02 · 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön · toplam 61027 sinyal
-  3 slot, 1x: aylık ort öğr %5.5 (en kötü ay %-68.4, düşüş %103.7, artı ay 12/24) | DOĞR %3.1 (en kötü ay %-24.6, düşüş %41.4, artı ay 8/13) · likidasyon 0
-  3 slot, 2x: aylık ort öğr %11.1 (en kötü ay %-136.8, düşüş %207.4, artı ay 12/24) | DOĞR %6.1 (en kötü ay %-49.2, düşüş %82.9, artı ay 8/13) · likidasyon 0
-  3 slot, 3x: aylık ort öğr %12.0 (en kötü ay %-205.2, düşüş %311.1, artı ay 12/24) | DOĞR %9.0 (en kötü ay %-73.9, düşüş %124.3, artı ay 8/13) · likidasyon 5
-  3 slot, 5x: aylık ort öğr %15.7 (en kötü ay %-342.0, düşüş %659.4, artı ay 12/24) | DOĞR %14.7 (en kötü ay %-134.1, düşüş %283.9, artı ay 8/13) · likidasyon 12
-  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 3.6x, o kaldıraçta öğrenmedeki düşüş ≈ %374.8
-  5 slot, 1x: aylık ort öğr %4.9 (en kötü ay %-58.3, düşüş %77.4, artı ay 15/24) | DOĞR %5.9 (en kötü ay %-16.4, düşüş %29.3, artı ay 8/13) · likidasyon 0
-  5 slot, 2x: aylık ort öğr %9.9 (en kötü ay %-116.6, düşüş %154.7, artı ay 15/24) | DOĞR %11.9 (en kötü ay %-32.8, düşüş %58.5, artı ay 8/13) · likidasyon 1
-  5 slot, 3x: aylık ort öğr %11.5 (en kötü ay %-174.9, düşüş %232.1, artı ay 15/24) | DOĞR %18.5 (en kötü ay %-49.2, düşüş %87.8, artı ay 8/13) · likidasyon 7
-  5 slot, 5x: aylık ort öğr %17.4 (en kötü ay %-291.5, düşüş %386.9, artı ay 14/24) | DOĞR %31.9 (en kötü ay %-82.0, düşüş %192.4, artı ay 8/13) · likidasyon 19
-  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 4.1x, o kaldıraçta öğrenmedeki düşüş ≈ %313.4
-  10 slot, 1x: aylık ort öğr %2.4 (en kötü ay %-56.9, düşüş %56.9, artı ay 15/24) | DOĞR %7.8 (en kötü ay %-17.4, düşüş %25.2, artı ay 7/13) · likidasyon 0
-  10 slot, 2x: aylık ort öğr %4.8 (en kötü ay %-113.7, düşüş %113.7, artı ay 15/24) | DOĞR %14.8 (en kötü ay %-34.8, düşüş %50.4, artı ay 7/13) · likidasyon 2
-  10 slot, 3x: aylık ort öğr %5.5 (en kötü ay %-170.6, düşüş %175.9, artı ay 15/24) | DOĞR %22.9 (en kötü ay %-53.3, düşüş %76.7, artı ay 8/13) · likidasyon 9
-  10 slot, 5x: aylık ort öğr %7.7 (en kötü ay %-284.3, düşüş %285.5, artı ay 14/24) | DOĞR %31.1 (en kötü ay %-82.2, düşüş %121.5, artı ay 7/13) · likidasyon 41
-  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): 8.4x, o kaldıraçta öğrenmedeki düşüş ≈ %474.8
+  3 slot, 1x: aylık ort öğr %-4.0 (en kötü ay %-36.5, düşüş %95.4, artı ay 9/24) | DOĞR %0.7 (en kötü ay %-32.0, düşüş %45.7, artı ay 7/13) · likidasyon 0
+  3 slot, 2x: aylık ort öğr %-7.9 (en kötü ay %-73.0, düşüş %190.7, artı ay 9/24) | DOĞR %1.4 (en kötü ay %-64.1, düşüş %91.4, artı ay 7/13) · likidasyon 0
+  3 slot, 3x: aylık ort öğr %-11.9 (en kötü ay %-109.5, düşüş %286.1, artı ay 9/24) | DOĞR %2.1 (en kötü ay %-96.1, düşüş %137.0, artı ay 7/13) · likidasyon 1
+  3 slot, 5x: aylık ort öğr %-25.0 (en kötü ay %-176.0, düşüş %600.9, artı ay 8/24) | DOĞR %4.9 (en kötü ay %-160.1, düşüş %228.4, artı ay 7/13) · likidasyon 7
+  → 3 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  5 slot, 1x: aylık ort öğr %-4.2 (en kötü ay %-31.3, düşüş %107.0, artı ay 9/24) | DOĞR %-2.6 (en kötü ay %-28.5, düşüş %57.3, artı ay 5/13) · likidasyon 0
+  5 slot, 2x: aylık ort öğr %-8.3 (en kötü ay %-62.6, düşüş %214.0, artı ay 9/24) | DOĞR %-5.2 (en kötü ay %-56.9, düşüş %114.6, artı ay 5/13) · likidasyon 0
+  5 slot, 3x: aylık ort öğr %-12.5 (en kötü ay %-94.0, düşüş %321.0, artı ay 9/24) | DOĞR %-7.9 (en kötü ay %-85.4, düşüş %172.8, artı ay 5/13) · likidasyon 1
+  5 slot, 5x: aylık ort öğr %-27.2 (en kötü ay %-156.6, düşüş %687.6, artı ay 9/24) | DOĞR %-11.6 (en kötü ay %-142.3, düşüş %268.2, artı ay 5/13) · likidasyon 13
+  → 5 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
+  10 slot, 1x: aylık ort öğr %-2.4 (en kötü ay %-26.7, düşüş %63.5, artı ay 9/24) | DOĞR %-0.9 (en kötü ay %-20.0, düşüş %38.3, artı ay 7/13) · likidasyon 0
+  10 slot, 2x: aylık ort öğr %-4.8 (en kötü ay %-53.4, düşüş %127.0, artı ay 9/24) | DOĞR %-1.8 (en kötü ay %-40.1, düşüş %76.6, artı ay 7/13) · likidasyon 0
+  10 slot, 3x: aylık ort öğr %-7.2 (en kötü ay %-80.1, düşüş %190.5, artı ay 9/24) | DOĞR %-2.7 (en kötü ay %-60.1, düşüş %114.1, artı ay 7/13) · likidasyon 3
+  10 slot, 5x: aylık ort öğr %-15.2 (en kötü ay %-150.6, düşüş %375.4, artı ay 8/24) | DOĞR %-2.5 (en kötü ay %-101.0, düşüş %171.8, artı ay 7/13) · likidasyon 28
+  → 10 slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ulaşılamaz (getiri eksi)
   en kötü 5: ESPORTSUSDT 2026-06-14 %-98.9 · AINUSDT 2026-09-16 %-94.4 · LIGHTUSDT 2025-12-22 %-92.8 · ESPORTSUSDT 2026-05-25 %-86.4 · SIRENUSDT 2026-03-31 %-82.9
   en iyi 5: RAVEUSDT 2026-04-19 %89.1 · LABUSDT 2026-07-07 %83.6 · BASUSDT 2025-10-19 %81.8 · AKEUSDT 2026-11-20 %81.5 · POWERUSDT 2026-03-03 %81.4
-  3 slot 1x aylık: 2023-12 -68.4 · 2024-01 19.3 · 2024-02 -22.7 · 2024-03 -7.9 · 2024-04 57.6 · 2024-05 6.1 · 2024-06 11.4 · 2024-07 19.0 · 2024-08 17.6 · 2024-09 -24.9 · 2024-10 19.0 · 2024-11 -5.2 · 2024-12 -6.8 · 2025-01 -61.1 · 2025-02 9.1 · 2025-03 27.1 · 2025-04 -15.7 · 2025-05 18.0 · 2025-06 -0.7 · 2025-07 -32.1 · 2025-08 -30.3 · 2025-09 98.7 · 2025-10 122.5 · 2025-11 -16.7 · 2025-12 20.6 · 2026-01 13.9 · 2026-02 3.1 · 2026-03 -24.6 · 2026-04 -12.6 · 2026-05 13.5 · 2026-06 29.4 · 2026-07 -11.6 · 2026-08 -18.6 · 2026-09 -11.3 · 2026-10 3.2 · 2026-11 5.3 · 2026-12 29.5
+  3 slot 1x aylık: 2023-12 -28.4 · 2024-01 -10.8 · 2024-02 17.7 · 2024-03 -28.3 · 2024-04 -20.8 · 2024-05 -1.1 · 2024-06 18.8 · 2024-07 3.8 · 2024-08 26.9 · 2024-09 -14.2 · 2024-10 -9.4 · 2024-11 20.9 · 2024-12 -4.4 · 2025-01 -7.4 · 2025-02 -5.5 · 2025-03 18.2 · 2025-04 -6.2 · 2025-05 2.6 · 2025-06 6.1 · 2025-07 -16.1 · 2025-08 -10.8 · 2025-09 3.4 · 2025-10 -13.8 · 2025-11 -36.5 · 2025-12 -21.1 · 2026-01 29.6 · 2026-02 -2.7 · 2026-03 -10.9 · 2026-04 -32.0 · 2026-05 8.4 · 2026-06 14.1 · 2026-07 13.7 · 2026-08 -7.0 · 2026-09 2.9 · 2026-10 -19.1 · 2026-11 25.5 · 2026-12 8.1
