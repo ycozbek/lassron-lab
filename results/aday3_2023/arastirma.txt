@@ -1,0 +1,14 @@
+ARAŞTIRMA · aday3_2023 · 0 coin · 2022-12-10 00:00 → 2023-12-10 00:00 UTC · doğrulama başlangıcı 2023-08-10 08:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+T13 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön: n=8315 öğr ort=0.040% (top 197.3) | doğr ort=-0.051% (top -168.9) | bot 20.53 USD (öğr 17.97 / doğr 2.56), düşüş 19.39, artı ay 7/13
+T09 4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=6698 öğr ort=-0.306% (top -1198.9) | doğr ort=-0.088% (top -244.0) | bot 12.23 USD (öğr 13.20 / doğr -0.96), düşüş 15.62, artı ay 8/13
+T14 4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=7212 öğr ort=0.112% (top 471.2) | doğr ort=-0.681% (top -2050.6) | bot 14.25 USD (öğr 21.45 / doğr -7.20), düşüş 27.74, artı ay 8/13
+T16 4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=5804 öğr ort=0.127% (top 423.0) | doğr ort=-0.567% (top -1396.0) | bot 7.68 USD (öğr 10.21 / doğr -2.54), düşüş 21.63, artı ay 7/13
+T02 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=8303 öğr ort=-0.104% (top -516.2) | doğr ort=-0.159% (top -530.6) | bot 11.89 USD (öğr 13.93 / doğr -2.04), düşüş 17.12, artı ay 7/13
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
