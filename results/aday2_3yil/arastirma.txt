@@ -1,0 +1,29 @@
+ARAŞTIRMA · aday2_3yil · 0 coin · 2023-12-10 00:00 → 2026-12-09 00:00 UTC · doğrulama başlangıcı 2025-12-09 00:00
+Maliyet: komisyon %0,05 + %0,05, gerçek funding. Bot taklidi: 3 slot, 10 USD, kaldıraç 1.
+Kurallar YALNIZCA öğrenme döneminde arandı; doğrulama sütunu kuralın hiç görmediği dönemdir.
+
+ÇIKIŞ DENEMELERİ (filtresiz, her sinyal)
+T01 4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=94296 öğr ort=0.515% (top 24809.1) | doğr ort=-0.409% (top -18862.4) | bot 26.65 USD (öğr 43.44 / doğr -16.79), düşüş 38.57, artı ay 17/37
+T02 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=61027 öğr ort=0.597% (top 18906.3) | doğr ort=0.110% (top 3243.4) | bot 51.99 USD (öğr 45.66 / doğr 6.34), düşüş 40.03, artı ay 20/37
+T03 4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=34084 öğr ort=0.737% (top 13074.1) | doğr ort=-0.106% (top -1726.7) | bot 98.92 USD (öğr 95.99 / doğr 2.93), düşüş 46.07, artı ay 24/37
+T04 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön: n=31959 öğr ort=1.638% (top 26722.1) | doğr ort=0.290% (top 4542.9) | bot 38.42 USD (öğr 64.31 / doğr -25.89), düşüş 40.37, artı ay 19/37
+T05 4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=88150 öğr ort=0.434% (top 20107.7) | doğr ort=-0.097% (top -4042.8) | bot 182.89 USD (öğr 154.23 / doğr 28.66), düşüş 70.55, artı ay 26/37
+T06 4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön: n=60463 öğr ort=0.512% (top 16154.2) | doğr ort=-0.200% (top -5774.7) | bot 68.96 USD (öğr 75.85 / doğr -6.88), düşüş 45.31, artı ay 24/37
+T07 4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön: n=56025 öğr ort=0.540% (top 15443.6) | doğr ort=-0.256% (top -7020.2) | bot 75.94 USD (öğr 76.70 / doğr -0.76), düşüş 33.10, artı ay 19/37
+T08 4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön: n=55062 öğr ort=0.561% (top 15128.2) | doğr ort=-0.363% (top -10196.9) | bot 44.87 USD (öğr 25.95 / doğr 18.92), düşüş 31.22, artı ay 19/37
+T09 4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=49160 öğr ort=0.533% (top 13579.6) | doğr ort=0.158% (top 3738.6) | bot 78.57 USD (öğr 27.46 / doğr 51.10), düşüş 50.92, artı ay 21/37
+T10 4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long: n=10377 öğr ort=1.382% (top 7288.9) | doğr ort=-0.146% (top -745.2) | bot -46.37 USD (öğr -26.09 / doğr -20.28), düşüş 66.45, artı ay 18/37
+T11 4h | M03 Bollinger geri dönüşü | F1 EMA200 yönünde | X1 ters sinyal | iki yön: n=29046 öğr ort=1.422% (top 22165.7) | doğr ort=0.922% (top 12411.9) | bot 83.12 USD (öğr 83.81 / doğr -0.68), düşüş 36.64, artı ay 21/37
+T12 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long: n=17511 öğr ort=1.058% (top 9460.2) | doğr ort=-0.091% (top -781.8) | bot -96.42 USD (öğr -92.98 / doğr -3.44), düşüş 109.44, artı ay 14/37
+T13 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön: n=61118 öğr ort=0.394% (top 12550.7) | doğr ort=0.142% (top 4149.6) | bot 210.19 USD (öğr 185.93 / doğr 24.25), düşüş 32.91, artı ay 26/37
+T14 4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=52214 öğr ort=0.552% (top 14569.2) | doğr ort=0.279% (top 7216.2) | bot 47.32 USD (öğr 14.68 / doğr 32.64), düşüş 32.44, artı ay 16/37
+T15 4h | E13 Aroon kesişimi | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön: n=89415 öğr ort=0.371% (top 17079.3) | doğr ort=-0.253% (top -10976.0) | bot 38.89 USD (öğr 55.50 / doğr -16.60), düşüş 40.45, artı ay 20/37
+T16 4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=41543 öğr ort=0.606% (top 12651.8) | doğr ort=0.411% (top 8493.3) | bot 90.17 USD (öğr 44.97 / doğr 45.20), düşüş 47.15, artı ay 26/37
+T17 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long: n=12831 öğr ort=1.942% (top 12816.7) | doğr ort=-1.194% (top -7443.1) | bot 68.54 USD (öğr 86.13 / doğr -17.59), düşüş 37.54, artı ay 16/37
+T18 4h | E17 ROC 24 sıfır | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön: n=93118 öğr ort=0.326% (top 15707.0) | doğr ort=-0.357% (top -16065.4) | bot 117.10 USD (öğr 110.82 / doğr 6.28), düşüş 25.22, artı ay 22/37
+T19 4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön: n=35151 öğr ort=0.697% (top 12707.0) | doğr ort=-0.107% (top -1803.4) | bot -34.17 USD (öğr 7.80 / doğr -41.97), düşüş 65.04, artı ay 20/37
+T20 4h | E06 Supertrend dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön: n=25419 öğr ort=0.643% (top 8415.1) | doğr ort=-0.098% (top -1203.6) | bot 66.51 USD (öğr 30.69 / doğr 35.82), düşüş 28.76, artı ay 20/37
+
+VERİLEN KURALLAR
+
+HER İKİ DÖNEMDE DE ARTI OLANLAR: 0/0
