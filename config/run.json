@@ -1,1 +1,313 @@
-{"days":1095,"shards":20,"mode":"scan","tag":"tarama_2","allListed":true}
+{
+ "mode": "scan2",
+ "shards": 20,
+ "allListed": true,
+ "prices": false,
+ "configs": [
+  {
+   "id": "T01",
+   "name": "4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 16,
+   "f": 0,
+   "x": 1,
+   "dd": 1,
+   "train_t": 12.67,
+   "hold_bars": 14.6
+  },
+  {
+   "id": "T02",
+   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 19,
+   "f": 1,
+   "x": 1,
+   "dd": 1,
+   "train_t": 12.44,
+   "hold_bars": 12.9
+  },
+  {
+   "id": "T03",
+   "name": "4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 5,
+   "f": 1,
+   "x": 1,
+   "dd": 1,
+   "train_t": 11.64,
+   "hold_bars": 12.9
+  },
+  {
+   "id": "T04",
+   "name": "4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön",
+   "t": 1,
+   "e": 24,
+   "f": 6,
+   "x": 0,
+   "dd": 1,
+   "train_t": 10.91,
+   "hold_bars": 42.6
+  },
+  {
+   "id": "T05",
+   "name": "4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 19,
+   "f": 0,
+   "x": 1,
+   "dd": 1,
+   "train_t": 10.87,
+   "hold_bars": 13.3
+  },
+  {
+   "id": "T06",
+   "name": "4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 19,
+   "f": 7,
+   "x": 1,
+   "dd": 1,
+   "train_t": 10.53,
+   "hold_bars": 13.5
+  },
+  {
+   "id": "T07",
+   "name": "4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 12,
+   "f": 7,
+   "x": 1,
+   "dd": 1,
+   "train_t": 10.13,
+   "hold_bars": 13.7
+  },
+  {
+   "id": "T08",
+   "name": "4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 16,
+   "f": 7,
+   "x": 1,
+   "dd": 1,
+   "train_t": 10.12,
+   "hold_bars": 14.5
+  },
+  {
+   "id": "T09",
+   "name": "4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 19,
+   "f": 3,
+   "x": 1,
+   "dd": 1,
+   "train_t": 10.07,
+   "hold_bars": 12.8
+  },
+  {
+   "id": "T10",
+   "name": "4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long",
+   "t": 1,
+   "e": 22,
+   "f": 6,
+   "x": 2,
+   "dd": 0,
+   "train_t": 9.92,
+   "hold_bars": 19
+  },
+  {
+   "id": "T11",
+   "name": "4h | M03 Bollinger geri dönüşü | F1 EMA200 yönünde | X1 ters sinyal | iki yön",
+   "t": 1,
+   "e": 24,
+   "f": 1,
+   "x": 0,
+   "dd": 1,
+   "train_t": 9.86,
+   "hold_bars": 40.4
+  },
+  {
+   "id": "T12",
+   "name": "4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long",
+   "t": 1,
+   "e": 24,
+   "f": 6,
+   "x": 2,
+   "dd": 0,
+   "train_t": 9.71,
+   "hold_bars": 15.5
+  },
+  {
+   "id": "T13",
+   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön",
+   "t": 1,
+   "e": 19,
+   "f": 1,
+   "x": 2,
+   "dd": 1,
+   "train_t": 9.57,
+   "hold_bars": 11.3
+  },
+  {
+   "id": "T14",
+   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 13,
+   "f": 0,
+   "x": 1,
+   "dd": 1,
+   "train_t": 9.53,
+   "hold_bars": 13.2
+  },
+  {
+   "id": "T15",
+   "name": "4h | E13 Aroon kesişimi | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 12,
+   "f": 0,
+   "x": 1,
+   "dd": 1,
+   "train_t": 9.35,
+   "hold_bars": 14.1
+  },
+  {
+   "id": "T16",
+   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 13,
+   "f": 1,
+   "x": 1,
+   "dd": 1,
+   "train_t": 9.24,
+   "hold_bars": 13.2
+  },
+  {
+   "id": "T17",
+   "name": "4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long",
+   "t": 1,
+   "e": 24,
+   "f": 6,
+   "x": 0,
+   "dd": 0,
+   "train_t": 9.17,
+   "hold_bars": 42.9
+  },
+  {
+   "id": "T18",
+   "name": "4h | E17 ROC 24 sıfır | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön",
+   "t": 1,
+   "e": 16,
+   "f": 0,
+   "x": 2,
+   "dd": 1,
+   "train_t": 9.14,
+   "hold_bars": 12.5
+  },
+  {
+   "id": "T19",
+   "name": "4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön",
+   "t": 1,
+   "e": 5,
+   "f": 1,
+   "x": 3,
+   "dd": 1,
+   "train_t": 9.11,
+   "hold_bars": 18.6
+  },
+  {
+   "id": "T20",
+   "name": "4h | E06 Supertrend dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
+   "t": 1,
+   "e": 5,
+   "f": 3,
+   "x": 1,
+   "dd": 1,
+   "train_t": 9.05,
+   "hold_bars": 12.7
+  }
+ ],
+ "variants": [
+  {
+   "id": "T01",
+   "name": "4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T02",
+   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T03",
+   "name": "4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T04",
+   "name": "4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön"
+  },
+  {
+   "id": "T05",
+   "name": "4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T06",
+   "name": "4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T07",
+   "name": "4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T08",
+   "name": "4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T09",
+   "name": "4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T10",
+   "name": "4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long"
+  },
+  {
+   "id": "T11",
+   "name": "4h | M03 Bollinger geri dönüşü | F1 EMA200 yönünde | X1 ters sinyal | iki yön"
+  },
+  {
+   "id": "T12",
+   "name": "4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long"
+  },
+  {
+   "id": "T13",
+   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön"
+  },
+  {
+   "id": "T14",
+   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T15",
+   "name": "4h | E13 Aroon kesişimi | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T16",
+   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  },
+  {
+   "id": "T17",
+   "name": "4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long"
+  },
+  {
+   "id": "T18",
+   "name": "4h | E17 ROC 24 sıfır | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön"
+  },
+  {
+   "id": "T19",
+   "name": "4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön"
+  },
+  {
+   "id": "T20",
+   "name": "4h | E06 Supertrend dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
+  }
+ ],
+ "rules": [],
+ "days": 1095,
+ "tag": "aday2_3yil"
+}
