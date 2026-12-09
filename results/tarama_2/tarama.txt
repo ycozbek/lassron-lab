@@ -1,0 +1,191 @@
+GENİŞ TARAMA · 922 coin (listeden çıkmışlar dahil) · 2023-12-10 → 2026-12-09
+Öğrenme: ilk 2 yıl (24 ay) · Doğrulama: son yıl (13 ay) · 5760 kombinasyon · komisyon %0,05 (hedef limitse %0,02) + funding
+Sıralama SADECE öğrenme dönemine göre: t = ortalama / standart sapma x √işlem (tesadüf olmama gücü). Doğrulama sütunları seçimde kullanılmadı.
+
+ÖĞRENMEDE EN GÜÇLÜ 40 KOMBİNASYON (öğrenmede artı olan 1105 kombinasyondan)
+4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 46723 işlem ort 0.549% t=12.67 PF 1.15 kazanan %37 artı ay 14/24 coinlerin %69'i artı · ort. süre 14.6 mum
+    DOĞRULAMA: 47573 işlem ort -0.415% t=-10.81 PF 0.88 artı ay 2/13
+4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 30802 işlem ort 0.613% t=12.44 PF 1.18 kazanan %38 artı ay 15/24 coinlerin %70'i artı · ort. süre 12.9 mum
+    DOĞRULAMA: 30225 işlem ort 0.109% t=2.28 PF 1.03 artı ay 7/13
+4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 17193 işlem ort 0.776% t=11.64 PF 1.23 kazanan %39 artı ay 13/24 coinlerin %69'i artı · ort. süre 12.9 mum
+    DOĞRULAMA: 16891 işlem ort -0.118% t=-1.78 PF 0.97 artı ay 6/13
+4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön
+    öğrenme: 15811 işlem ort 1.597% t=10.91 PF 1.32 kazanan %67 artı ay 18/24 coinlerin %72'i artı · ort. süre 42.6 mum
+    DOĞRULAMA: 16148 işlem ort 0.373% t=2.73 PF 1.08 artı ay 8/13
+4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 45196 işlem ort 0.459% t=10.87 PF 1.13 kazanan %37 artı ay 15/24 coinlerin %65'i artı · ort. süre 13.3 mum
+    DOĞRULAMA: 42954 işlem ort -0.109% t=-2.70 PF 0.97 artı ay 4/13
+4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 30582 işlem ort 0.555% t=10.53 PF 1.15 kazanan %37 artı ay 15/24 coinlerin %67'i artı · ort. süre 13.5 mum
+    DOĞRULAMA: 29881 işlem ort -0.221% t=-4.47 PF 0.94 artı ay 4/13
+4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 27630 işlem ort 0.575% t=10.13 PF 1.16 kazanan %37 artı ay 15/24 coinlerin %65'i artı · ort. süre 13.7 mum
+    DOĞRULAMA: 28395 işlem ort -0.263% t=-5.16 PF 0.92 artı ay 5/13
+4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 25980 işlem ort 0.604% t=10.12 PF 1.16 kazanan %38 artı ay 16/24 coinlerin %64'i artı · ort. süre 14.5 mum
+    DOĞRULAMA: 29082 işlem ort -0.370% t=-7.20 PF 0.89 artı ay 2/13
+4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 24722 işlem ort 0.543% t=10.07 PF 1.16 kazanan %38 artı ay 14/24 coinlerin %67'i artı · ort. süre 12.8 mum
+    DOĞRULAMA: 24438 işlem ort 0.159% t=3.07 PF 1.05 artı ay 7/13
+4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long
+    öğrenme: 5096 işlem ort 1.487% t=9.92 PF 1.36 kazanan %57 artı ay 18/24 coinlerin %67'i artı · ort. süre 19.0 mum
+    DOĞRULAMA: 5281 işlem ort -0.196% t=-1.48 PF 0.95 artı ay 7/13
+4h | M03 Bollinger geri dönüşü | F1 EMA200 yönünde | X1 ters sinyal | iki yön
+    öğrenme: 15144 işlem ort 1.315% t=9.86 PF 1.30 kazanan %66 artı ay 13/24 coinlerin %73'i artı · ort. süre 40.4 mum
+    DOĞRULAMA: 13902 işlem ort 1.055% t=8.41 PF 1.28 artı ay 9/13
+4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long
+    öğrenme: 8696 işlem ort 1.080% t=9.71 PF 1.27 kazanan %54 artı ay 16/24 coinlerin %68'i artı · ort. süre 15.5 mum
+    DOĞRULAMA: 8815 işlem ort -0.081% t=-0.79 PF 0.98 artı ay 8/13
+4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 30989 işlem ort 0.435% t=9.57 PF 1.13 kazanan %54 artı ay 16/24 coinlerin %67'i artı · ort. süre 11.3 mum
+    DOĞRULAMA: 30129 işlem ort 0.107% t=2.37 PF 1.03 artı ay 8/13
+4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 25656 işlem ort 0.541% t=9.53 PF 1.15 kazanan %38 artı ay 16/24 coinlerin %66'i artı · ort. süre 13.2 mum
+    DOĞRULAMA: 26558 işlem ort 0.298% t=5.65 PF 1.09 artı ay 8/13
+4h | E13 Aroon kesişimi | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 44703 işlem ort 0.409% t=9.35 PF 1.11 kazanan %36 artı ay 13/24 coinlerin %64'i artı · ort. süre 14.1 mum
+    DOĞRULAMA: 44712 işlem ort -0.272% t=-6.95 PF 0.92 artı ay 5/13
+4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 20272 işlem ort 0.584% t=9.24 PF 1.16 kazanan %38 artı ay 16/24 coinlerin %67'i artı · ort. süre 13.2 mum
+    DOĞRULAMA: 21271 işlem ort 0.437% t=7.34 PF 1.14 artı ay 9/13
+4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long
+    öğrenme: 6397 işlem ort 2.009% t=9.17 PF 1.45 kazanan %63 artı ay 18/24 coinlerin %69'i artı · ort. süre 42.9 mum
+    DOĞRULAMA: 6434 işlem ort -1.162% t=-5.36 PF 0.80 artı ay 7/13
+4h | E17 ROC 24 sıfır | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 46765 işlem ort 0.364% t=9.14 PF 1.10 kazanan %53 artı ay 13/24 coinlerin %64'i artı · ort. süre 12.5 mum
+    DOĞRULAMA: 46353 işlem ort -0.375% t=-9.89 PF 0.89 artı ay 4/13
+4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön
+    öğrenme: 17675 işlem ort 0.775% t=9.11 PF 1.22 kazanan %40 artı ay 15/24 coinlerin %64'i artı · ort. süre 18.6 mum
+    DOĞRULAMA: 17476 işlem ort -0.160% t=-2.03 PF 0.95 artı ay 6/13
+4h | E06 Supertrend dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 12600 işlem ort 0.693% t=9.05 PF 1.20 kazanan %39 artı ay 14/24 coinlerin %65'i artı · ort. süre 12.7 mum
+    DOĞRULAMA: 12819 işlem ort -0.118% t=-1.62 PF 0.97 artı ay 6/13
+4h | E01 EMA 9/21 kesişimi | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 39520 işlem ort 0.385% t=8.99 PF 1.11 kazanan %53 artı ay 14/24 coinlerin %64'i artı · ort. süre 12.8 mum
+    DOĞRULAMA: 37773 işlem ort -0.217% t=-5.05 PF 0.94 artı ay 6/13
+4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 28175 işlem ort 0.466% t=8.97 PF 1.13 kazanan %53 artı ay 14/24 coinlerin %64'i artı · ort. süre 12.1 mum
+    DOĞRULAMA: 28615 işlem ort -0.260% t=-5.25 PF 0.92 artı ay 3/13
+4h | M03 Bollinger geri dönüşü | F3 üst zaman dilimi EMA50 yönünde | X1 ters sinyal | iki yön
+    öğrenme: 16270 işlem ort 1.141% t=8.96 PF 1.25 kazanan %65 artı ay 14/24 coinlerin %71'i artı · ort. süre 41.1 mum
+    DOĞRULAMA: 15066 işlem ort 0.980% t=7.93 PF 1.25 artı ay 9/13
+4h | E01 EMA 9/21 kesişimi | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön
+    öğrenme: 26326 işlem ort 0.604% t=8.95 PF 1.17 kazanan %39 artı ay 15/24 coinlerin %66'i artı · ort. süre 19.2 mum
+    DOĞRULAMA: 25788 işlem ort 0.171% t=2.68 PF 1.06 artı ay 8/13
+4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X6 süre stopu + ATR stop 2 | iki yön
+    öğrenme: 36204 işlem ort 0.318% t=8.88 PF 1.15 kazanan %48 artı ay 11/24 coinlerin %63'i artı · ort. süre 5.4 mum
+    DOĞRULAMA: 35144 işlem ort -0.104% t=-2.60 PF 0.95 artı ay 4/13
+4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 30905 işlem ort 0.430% t=8.82 PF 1.12 kazanan %53 artı ay 16/24 coinlerin %64'i artı · ort. süre 12.0 mum
+    DOĞRULAMA: 30025 işlem ort -0.213% t=-4.45 PF 0.94 artı ay 4/13
+4h | M03 Bollinger geri dönüşü | F5 üst zaman dilimi Lassron yönünde | X1 ters sinyal | iki yön
+    öğrenme: 11591 işlem ort 1.345% t=8.67 PF 1.30 kazanan %66 artı ay 14/24 coinlerin %70'i artı · ort. süre 41.5 mum
+    DOĞRULAMA: 9528 işlem ort 1.506% t=9.81 PF 1.40 artı ay 10/13
+4h | E21 Vortex kesişimi | F1 EMA200 yönünde | X6 süre stopu + ATR stop 2 | iki yön
+    öğrenme: 60115 işlem ort 0.214% t=8.55 PF 1.11 kazanan %49 artı ay 11/24 coinlerin %62'i artı · ort. süre 5.4 mum
+    DOĞRULAMA: 59271 işlem ort 0.053% t=2.10 PF 1.03 artı ay 7/13
+4h | M08 RSI(2) aşırı + SMA200 | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön
+    öğrenme: 6771 işlem ort 3.556% t=8.54 PF 1.46 kazanan %43 artı ay 13/24 coinlerin %75'i artı · ort. süre 114.7 mum
+    DOĞRULAMA: 7203 işlem ort 3.413% t=9.34 PF 1.49 artı ay 9/13
+4h | E14 Ichimoku TK kesişimi bulut üstünde | F7 Choppiness < 50 | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 16178 işlem ort 0.588% t=8.47 PF 1.16 kazanan %54 artı ay 16/24 coinlerin %61'i artı · ort. süre 12.7 mum
+    DOĞRULAMA: 17666 işlem ort 0.184% t=2.90 PF 1.06 artı ay 7/13
+4h | E06 Supertrend dönüşü | F4 BTC EMA200 yönünde | X6 süre stopu + ATR stop 2 | iki yön
+    öğrenme: 16965 işlem ort 0.496% t=8.46 PF 1.23 kazanan %49 artı ay 13/24 coinlerin %59'i artı · ort. süre 5.4 mum
+    DOĞRULAMA: 17128 işlem ort -0.395% t=-7.10 PF 0.83 artı ay 4/13
+4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X6 süre stopu + ATR stop 2 | iki yön
+    öğrenme: 17731 işlem ort 0.509% t=8.42 PF 1.24 kazanan %49 artı ay 12/24 coinlerin %59'i artı · ort. süre 5.4 mum
+    DOĞRULAMA: 17431 işlem ort -0.326% t=-5.40 PF 0.86 artı ay 4/13
+4h | E20 Lassron renk dönüşü | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 45748 işlem ort 0.327% t=8.38 PF 1.09 kazanan %53 artı ay 16/24 coinlerin %63'i artı · ort. süre 11.7 mum
+    DOĞRULAMA: 42898 işlem ort -0.109% t=-2.80 PF 0.97 artı ay 5/13
+4h | E01 EMA 9/21 kesişimi | F3 üst zaman dilimi EMA50 yönünde | X4 Chandelier iz süren stop | iki yön
+    öğrenme: 22130 işlem ort 0.606% t=8.38 PF 1.18 kazanan %39 artı ay 14/24 coinlerin %65'i artı · ort. süre 19.6 mum
+    DOĞRULAMA: 22148 işlem ort 0.103% t=1.58 PF 1.03 artı ay 6/13
+4h | E14 Ichimoku TK kesişimi bulut üstünde | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 16105 işlem ort 0.626% t=8.36 PF 1.17 kazanan %38 artı ay 14/24 coinlerin %63'i artı · ort. süre 13.8 mum
+    DOĞRULAMA: 17476 işlem ort 0.286% t=4.21 PF 1.09 artı ay 8/13
+4h | E20 Lassron renk dönüşü | F6 hacim > 1,5x ortalama | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 16117 işlem ort 0.594% t=8.34 PF 1.17 kazanan %38 artı ay 17/24 coinlerin %63'i artı · ort. süre 10.9 mum
+    DOĞRULAMA: 17229 işlem ort -0.171% t=-2.71 PF 0.95 artı ay 4/13
+4h | E17 ROC 24 sıfır | F2 ADX>20 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 31625 işlem ort 0.454% t=8.26 PF 1.12 kazanan %36 artı ay 11/24 coinlerin %62'i artı · ort. süre 15.8 mum
+    DOĞRULAMA: 32360 işlem ort -0.487% t=-9.82 PF 0.87 artı ay 2/13
+4h | E15 Hull MA 55 yön değişimi | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 49260 işlem ort 0.337% t=8.18 PF 1.09 kazanan %36 artı ay 14/24 coinlerin %64'i artı · ort. süre 14.5 mum
+    DOĞRULAMA: 48135 işlem ort -0.305% t=-7.94 PF 0.91 artı ay 3/13
+4h | E18 Squeeze çıkışı | F0 filtre yok | X6 süre stopu + ATR stop 2 | iki yön
+    öğrenme: 38362 işlem ort 0.278% t=8.17 PF 1.13 kazanan %49 artı ay 12/24 coinlerin %61'i artı · ort. süre 5.4 mum
+    DOĞRULAMA: 35560 işlem ort -0.154% t=-4.51 PF 0.92 artı ay 3/13
+4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön
+    öğrenme: 25677 işlem ort 0.430% t=8.13 PF 1.12 kazanan %54 artı ay 16/24 coinlerin %66'i artı · ort. süre 12.0 mum
+    DOĞRULAMA: 26648 işlem ort 0.248% t=5.01 PF 1.08 artı ay 9/13
+
+Bu 40'ın doğrulamada artı kalan sayısı: 16/40
+
+15m İÇİN İLK 10
+15m | M08 RSI(2) aşırı + SMA200 | F3 üst zaman dilimi EMA50 yönünde | X1 ters sinyal | iki yön
+    öğrenme: 109366 işlem ort 0.153% t=4.20 PF 1.06 kazanan %34 artı ay 13/24 coinlerin %55'i artı · ort. süre 170.7 mum
+    DOĞRULAMA: 103812 işlem ort 0.076% t=1.52 PF 1.03 artı ay 6/13
+15m | M08 RSI(2) aşırı + SMA200 | F2 ADX>20 | X1 ters sinyal | iki yön
+    öğrenme: 137500 işlem ort 0.120% t=3.55 PF 1.05 kazanan %33 artı ay 15/24 coinlerin %52'i artı · ort. süre 166.5 mum
+    DOĞRULAMA: 128982 işlem ort 0.074% t=1.76 PF 1.04 artı ay 6/13
+15m | M08 RSI(2) aşırı + SMA200 | F0 filtre yok | X1 ters sinyal | iki yön
+    öğrenme: 148114 işlem ort 0.107% t=3.37 PF 1.04 kazanan %33 artı ay 14/24 coinlerin %52'i artı · ort. süre 162.6 mum
+    DOĞRULAMA: 139034 işlem ort 0.080% t=2.01 PF 1.04 artı ay 6/13
+15m | M08 RSI(2) aşırı + SMA200 | F5 üst zaman dilimi Lassron yönünde | X1 ters sinyal | iki yön
+    öğrenme: 69832 işlem ort 0.155% t=3.17 PF 1.06 kazanan %36 artı ay 11/24 coinlerin %53'i artı · ort. süre 176.3 mum
+    DOĞRULAMA: 63035 işlem ort 0.043% t=0.57 PF 1.02 artı ay 7/13
+15m | E14 Ichimoku TK kesişimi bulut üstünde | F2 ADX>20 | X1 ters sinyal | iki yön
+    öğrenme: 139710 işlem ort 0.080% t=3.11 PF 1.04 kazanan %36 artı ay 12/24 coinlerin %51'i artı · ort. süre 116.1 mum
+    DOĞRULAMA: 138273 işlem ort -0.104% t=-2.76 PF 0.95 artı ay 3/13
+15m | M08 RSI(2) aşırı + SMA200 | F1 EMA200 yönünde | X1 ters sinyal | iki yön
+    öğrenme: 138841 işlem ort 0.101% t=3.02 PF 1.04 kazanan %33 artı ay 14/24 coinlerin %51'i artı · ort. süre 166.5 mum
+    DOĞRULAMA: 130480 işlem ort 0.056% t=1.34 PF 1.03 artı ay 6/13
+15m | E03 EMA 50/200 kesişimi | F0 filtre yok | X1 ters sinyal | iki yön
+    öğrenme: 146068 işlem ort 0.094% t=2.99 PF 1.04 kazanan %28 artı ay 15/24 coinlerin %49'i artı · ort. süre 163.4 mum
+    DOĞRULAMA: 139997 işlem ort -0.130% t=-3.34 PF 0.94 artı ay 5/13
+15m | E03 EMA 50/200 kesişimi | F1 EMA200 yönünde | X1 ters sinyal | iki yön
+    öğrenme: 146064 işlem ort 0.094% t=2.99 PF 1.04 kazanan %28 artı ay 15/24 coinlerin %49'i artı · ort. süre 163.4 mum
+    DOĞRULAMA: 139991 işlem ort -0.130% t=-3.34 PF 0.94 artı ay 5/13
+15m | M08 RSI(2) aşırı + SMA200 | F4 BTC EMA200 yönünde | X1 ters sinyal | iki yön
+    öğrenme: 119825 işlem ort 0.103% t=2.89 PF 1.04 kazanan %33 artı ay 13/24 coinlerin %50'i artı · ort. süre 168.3 mum
+    DOĞRULAMA: 110890 işlem ort 0.065% t=1.37 PF 1.03 artı ay 8/13
+15m | M08 RSI(2) aşırı + SMA200 | F5 üst zaman dilimi Lassron yönünde | X1 ters sinyal | sadece long
+    öğrenme: 31211 işlem ort 0.277% t=2.86 PF 1.10 kazanan %33 artı ay 12/24 coinlerin %46'i artı · ort. süre 171.0 mum
+    DOĞRULAMA: 26774 işlem ort -0.003% t=-0.02 PF 1.00 artı ay 6/13
+
+4h İÇİN İLK 10
+4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 46723 işlem ort 0.549% t=12.67 PF 1.15 kazanan %37 artı ay 14/24 coinlerin %69'i artı · ort. süre 14.6 mum
+    DOĞRULAMA: 47573 işlem ort -0.415% t=-10.81 PF 0.88 artı ay 2/13
+4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 30802 işlem ort 0.613% t=12.44 PF 1.18 kazanan %38 artı ay 15/24 coinlerin %70'i artı · ort. süre 12.9 mum
+    DOĞRULAMA: 30225 işlem ort 0.109% t=2.28 PF 1.03 artı ay 7/13
+4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 17193 işlem ort 0.776% t=11.64 PF 1.23 kazanan %39 artı ay 13/24 coinlerin %69'i artı · ort. süre 12.9 mum
+    DOĞRULAMA: 16891 işlem ort -0.118% t=-1.78 PF 0.97 artı ay 6/13
+4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön
+    öğrenme: 15811 işlem ort 1.597% t=10.91 PF 1.32 kazanan %67 artı ay 18/24 coinlerin %72'i artı · ort. süre 42.6 mum
+    DOĞRULAMA: 16148 işlem ort 0.373% t=2.73 PF 1.08 artı ay 8/13
+4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 45196 işlem ort 0.459% t=10.87 PF 1.13 kazanan %37 artı ay 15/24 coinlerin %65'i artı · ort. süre 13.3 mum
+    DOĞRULAMA: 42954 işlem ort -0.109% t=-2.70 PF 0.97 artı ay 4/13
+4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 30582 işlem ort 0.555% t=10.53 PF 1.15 kazanan %37 artı ay 15/24 coinlerin %67'i artı · ort. süre 13.5 mum
+    DOĞRULAMA: 29881 işlem ort -0.221% t=-4.47 PF 0.94 artı ay 4/13
+4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 27630 işlem ort 0.575% t=10.13 PF 1.16 kazanan %37 artı ay 15/24 coinlerin %65'i artı · ort. süre 13.7 mum
+    DOĞRULAMA: 28395 işlem ort -0.263% t=-5.16 PF 0.92 artı ay 5/13
+4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 25980 işlem ort 0.604% t=10.12 PF 1.16 kazanan %38 artı ay 16/24 coinlerin %64'i artı · ort. süre 14.5 mum
+    DOĞRULAMA: 29082 işlem ort -0.370% t=-7.20 PF 0.89 artı ay 2/13
+4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+    öğrenme: 24722 işlem ort 0.543% t=10.07 PF 1.16 kazanan %38 artı ay 14/24 coinlerin %67'i artı · ort. süre 12.8 mum
+    DOĞRULAMA: 24438 işlem ort 0.159% t=3.07 PF 1.05 artı ay 7/13
+4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long
+    öğrenme: 5096 işlem ort 1.487% t=9.92 PF 1.36 kazanan %57 artı ay 18/24 coinlerin %67'i artı · ort. süre 19.0 mum
+    DOĞRULAMA: 5281 işlem ort -0.196% t=-1.48 PF 0.95 artı ay 7/13
