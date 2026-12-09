@@ -35,7 +35,7 @@ module.exports = function report(files, plan, RES) {
   });
   function portfolio(sel) {
     const o = sel.slice().sort((a, b) => A.et[a] - A.et[b] || A.coin[a] - A.coin[b]); const open = [], taken = [];
-    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] <= A.et[i]) open.splice(j, 1); if (open.length < SLOTS) { open.push(A.xt[i]); taken.push(i); } }
+    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] < A.et[i]) open.splice(j, 1); if (open.length < SLOTS) { open.push(A.xt[i]); taken.push(i); } }
     let usd = 0, a = 0, b = 0, eq = 0, pk = 0, dd = 0; const mon = new Map();
     for (const i of taken.sort((x, y) => A.xt[x] - A.xt[y])) { const p = A.mae[i] >= 0.9 ? -USD : USD * A.ret[i]; usd += p; if (A.et[i] < CUT) a += p; else b += p; eq += p; pk = Math.max(pk, eq); dd = Math.max(dd, pk - eq); const d = new Date(A.xt[i] * 60000), mk = d.getUTCFullYear() * 100 + d.getUTCMonth(); mon.set(mk, (mon.get(mk) || 0) + p); }
     return { n: taken.length, usd, a, b, dd, pos: [...mon.values()].filter(x => x > 0).length, months: mon.size };
@@ -71,7 +71,7 @@ module.exports = function report(files, plan, RES) {
   // aynı anda açık işlem sınırı değişirse ne olur (her işlem 10 USD, kaldıraç 1)
   function portfolioK(sel, K) {
     const o = sel.slice().sort((a, b) => A.et[a] - A.et[b] || A.coin[a] - A.coin[b]); const open = [], taken = []; let peak = 0;
-    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] <= A.et[i]) open.splice(j, 1); if (open.length < K) { open.push(A.xt[i]); taken.push(i); peak = Math.max(peak, open.length); } }
+    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] < A.et[i]) open.splice(j, 1); if (open.length < K) { open.push(A.xt[i]); taken.push(i); peak = Math.max(peak, open.length); } }
     let a = 0, b = 0, eq = 0, pk = 0, dd = 0; const mon = new Map();
     for (const i of taken.sort((x, y) => A.xt[x] - A.xt[y])) { const p = A.mae[i] >= 0.9 ? -USD : USD * A.ret[i]; if (A.et[i] < CUT) a += p; else b += p; eq += p; pk = Math.max(pk, eq); dd = Math.max(dd, pk - eq); const d = new Date(A.xt[i] * 60000), mk = d.getUTCFullYear() * 100 + d.getUTCMonth(); mon.set(mk, (mon.get(mk) || 0) + p); }
     return { n: taken.length, usd: a + b, a, b, dd, peak, pos: [...mon.values()].filter(x => x > 0).length, months: mon.size };

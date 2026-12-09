@@ -107,7 +107,7 @@ function portfolio(idx) {
   const o = Uint32Array.from(idx).sort((a, b) => A.et[a] - A.et[b] || A.coin[a] - A.coin[b]);
   const open = [], taken = [];
   for (const i of o) {
-    for (let j = open.length - 1; j >= 0; j--) if (open[j] <= A.et[i]) open.splice(j, 1);
+    for (let j = open.length - 1; j >= 0; j--) if (open[j] < A.et[i]) open.splice(j, 1);
     if (open.length < SLOTS) { open.push(A.xt[i]); taken.push(i); }
   }
   // kaldıraçlı likidasyon kontrolü: ters hareket >= 1/kaldıraç (bakım marjı payıyla %90'ı) ise tüm teminat gider

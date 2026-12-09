@@ -60,7 +60,7 @@ module.exports = function research(files, plan, RES) {
   function portfolio(idx) {
     const o = Uint32Array.from(idx).sort((a, b) => A.et[a] - A.et[b] || A.coin[a] - A.coin[b]);
     const open = [], taken = [];
-    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] <= A.et[i]) open.splice(j, 1); if (open.length < SLOTS) { open.push(A.xt[i]); taken.push(i); } }
+    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] < A.et[i]) open.splice(j, 1); if (open.length < SLOTS) { open.push(A.xt[i]); taken.push(i); } }
     const liqAt = 0.9 / LEV, pnl = i => A.mae[i] >= liqAt ? -USD : USD * LEV * A.ret[i];
     const s = Uint32Array.from(taken).sort((a, b) => A.xt[a] - A.xt[b]);
     let eq = 0, pk = 0, dd = 0, w = 0, a = 0, b = 0, liq = 0; const months = new Map();
