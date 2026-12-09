@@ -53,6 +53,44 @@ module.exports = function lev(files, plan, RES) {
     const r3 = run(idx, 3, 1); L.push('  3 slot 1x aylık: ' + r3.monthly.map(([k, v]) => `${String(k).slice(0, 4)}-${String(k).slice(4)} ${v.toFixed(1)}`).join(' · '));
     L.push('');
   });
+  // Gerçek bot: aynı 4 saatlik mum kapanışında gelen sinyallerin sırası rastgeledir (webhook varış sırası).
+  // Sabit coin sırası yerine 100 rastgele sırayla tekrar et; ortanca ve %10/%90 aralığını yaz.
+  const mul = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  function pick(idx, K, seed) {
+    const R = mul(seed), key = new Float64Array(idx.length); for (let j = 0; j < idx.length; j++) key[j] = R();
+    const ord = Array.from(idx.keys()).sort((a, b) => A.et[idx[a]] - A.et[idx[b]] || key[a] - key[b]); const open = [], tk = [];
+    for (const j of ord) { const i = idx[j]; for (let q = open.length - 1; q >= 0; q--) if (open[q] <= A.et[i]) open.splice(q, 1); if (open.length < K) { open.push(A.xt[i]); tk.push(i); } }
+    return tk;
+  }
+  function evalT(tk, K, Lv) {
+    const mon = new Map(); let liq = 0;
+    for (const i of tk) { const r = A.mae[i] * Lv >= 0.9 ? (liq++, -1) : A.ret[i] * Lv; const k = monthKey(A.xt[i]); mon.set(k, (mon.get(k) || 0) + r / K * 100); }
+    const keys = [...mon.keys()].sort((a, b) => a - b), cutK = monthKey(CUT);
+    const seg = ks => { const v = ks.map(k => mon.get(k)); let eq = 0, pk = 0, dd = 0; for (const x of v) { eq += x; pk = Math.max(pk, eq); dd = Math.max(dd, pk - eq); } return { avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : 0, worst: v.length ? Math.min(...v) : 0, pos: v.filter(x => x > 0).length, n: v.length, dd }; };
+    return { liq, a: seg(keys.filter(k => k < cutK)), b: seg(keys.filter(k => k >= cutK)) };
+  }
+  const q = (arr, p) => { const s = arr.slice().sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.floor(p * (s.length - 1) + 0.5))]; };
+  const SEEDS = 100, MC = [`RASTGELE SIRA TESTİ · aynı mumda gelen sinyaller ${SEEDS} kez rastgele sıralandı · değerler: ortanca [kötü %10 … iyi %90]`, `Öğrenme: ilk 2/3 · Doğrulama: son 1/3 · aylık getiri sermayenin yüzdesi (bileşiksiz)`, ''];
+  const mcsv = ['kombinasyon,slot,kaldirac,ogr_ort_med,ogr_ort_p10,ogr_ort_p90,ogr_dusus_med,dogr_ort_med,dogr_ort_p10,dogr_ort_p90,dogr_dusus_med,dogr_dusus_p90,dogr_en_kotu_ay_med,dogr_arti_ay_med,dogr_ay,dogr_arti_olasilik,likidasyon_med'];
+  variants.forEach((vid, vi) => {
+    const V = (cfg.configs || []).find(x => x.id === vid) || { name: vid };
+    const idx = []; for (let i = 0; i < N; i++) if (A.v[i] === vi) idx.push(i);
+    MC.push(`${vid} · ${V.name || ''}`);
+    for (const K of [3, 5, 10, 20]) {
+      const res = { 1: [], 2: [], 3: [], 5: [] };
+      for (let s = 1; s <= SEEDS; s++) { const tk = pick(idx, K, s * 7919 + K); for (const Lv of [1, 2, 3, 5]) res[Lv].push(evalT(tk, K, Lv)); }
+      for (const Lv of [1, 2, 3, 5]) {
+        const R = res[Lv], g = f => R.map(f);
+        const am = g(r => r.a.avg), bm = g(r => r.b.avg), bdd = g(r => r.b.dd), add = g(r => r.a.dd), bw = g(r => r.b.worst), bp = g(r => r.b.pos), lq = g(r => r.liq);
+        const pPos = bm.filter(x => x > 0).length / R.length;
+        MC.push(`  ${String(K).padStart(2)} slot ${Lv}x: öğr %${f1(q(am, .5))} [${f1(q(am, .1))} … ${f1(q(am, .9))}] düşüş %${f1(q(add, .5))} | DOĞR %${f1(q(bm, .5))} [${f1(q(bm, .1))} … ${f1(q(bm, .9))}] düşüş %${f1(q(bdd, .5))} (kötü %10: %${f1(q(bdd, .9))}), en kötü ay %${f1(q(bw, .5))}, artı ay ${q(bp, .5)}/${R[0].b.n}, doğrulama artı olasılığı %${Math.round(pPos * 100)} · likidasyon ${q(lq, .5)}`);
+        mcsv.push([vid, K, Lv, f1(q(am, .5)), f1(q(am, .1)), f1(q(am, .9)), f1(q(add, .5)), f1(q(bm, .5)), f1(q(bm, .1)), f1(q(bm, .9)), f1(q(bdd, .5)), f1(q(bdd, .9)), f1(q(bw, .5)), q(bp, .5), R[0].b.n, Math.round(pPos * 100), q(lq, .5)].join(','));
+      }
+    }
+    MC.push('');
+  });
+  fs.writeFileSync(path.join(OUT, 'kaldirac_rastgele.txt'), MC.join('\n'));
+  fs.writeFileSync(path.join(OUT, 'kaldirac_rastgele.csv'), mcsv.join('\n'));
   fs.writeFileSync(path.join(OUT, 'kaldirac.txt'), L.join('\n'));
   fs.writeFileSync(path.join(OUT, 'kaldirac.csv'), csv.join('\n'));
   console.log('kaldıraç raporu yazıldı');
