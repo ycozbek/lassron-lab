@@ -72,7 +72,7 @@ async function pool(items, k, fn) {
 }
 
 // Bir coinin [from, to) aralığındaki mumları: tam aylar aylık zip'ten, yarım ay ve eksik aylar günlük zip'ten.
-async function klines(sym, interval, from, to, conc = 6) {
+async function klines(sym, interval, from, to, conc = 6, market = 'futures/um') { // market: 'futures/um' ya da 'spot'
   const barMs = (() => { const m = /^(\d+)([mhd])$/.exec(interval); return m ? +m[1] * { m: MIN, h: 3600000, d: DAY }[m[2]] : H4; })();
   const cur = Date.UTC(new Date(to).getUTCFullYear(), new Date(to).getUTCMonth(), 1);
   const jobs = [];
@@ -82,14 +82,14 @@ async function klines(sym, interval, from, to, conc = 6) {
   }
   const res = await pool(jobs, conc, async j => {
     if (j.kind === 'm') {
-      const z = await get(`${ARCH}/data/futures/um/monthly/klines/${sym}/${interval}/${sym}-${interval}-${ym(j.mm)}.zip`);
+      const z = await get(`${ARCH}/data/${market}/monthly/klines/${sym}/${interval}/${sym}-${interval}-${ym(j.mm)}.zip`);
       if (z) return [unzipFirst(z)];
       // aylık dosya yoksa (yeni listelenmiş ya da henüz yayınlanmamış) günlüklere bak
       const days = []; for (let d = j.mm.s; d < j.mm.e; d += DAY) if (d + DAY > from && d < to) days.push(d);
-      const dz = await pool(days, 4, d => get(`${ARCH}/data/futures/um/daily/klines/${sym}/${interval}/${sym}-${interval}-${ymd(d)}.zip`));
+      const dz = await pool(days, 4, d => get(`${ARCH}/data/${market}/daily/klines/${sym}/${interval}/${sym}-${interval}-${ymd(d)}.zip`));
       return dz.filter(Boolean).map(unzipFirst);
     }
-    const z = await get(`${ARCH}/data/futures/um/daily/klines/${sym}/${interval}/${sym}-${interval}-${ymd(j.d)}.zip`);
+    const z = await get(`${ARCH}/data/${market}/daily/klines/${sym}/${interval}/${sym}-${interval}-${ymd(j.d)}.zip`);
     return z ? [unzipFirst(z)] : [];
   });
   const b = builder(Math.ceil((to - from) / barMs) + 16);

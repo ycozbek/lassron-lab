@@ -1,0 +1,6 @@
+{
+ "not": "Funding arbitrajı ön kaydı. Sonuçlar görülmeden önce yazıldı (2026-12-10).",
+ "varsayilan": {"N": 5, "entryAPR": 20, "exitAPR": 5, "volMin": 20000000, "Lf": 1},
+ "secim_kurali": "Izgaradan seçim yalnızca 3 yıllık çalışmanın öğrenme dönemine (ilk 2 yıl) göre yapılır: öğrenme aylık ortalaması en yüksek ayar. 2021-12 → 2023-12 sınaması bu seçimi değiştiremez.",
+ "maliyet": "spot %0,10 + vadeli %0,05 (Binance normal kullanıcı, BNB indirimi yok), her bacakta %0,05 kayma"
+}
