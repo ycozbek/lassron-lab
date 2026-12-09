@@ -8,7 +8,7 @@ const TA = require('./ta');
 const LAB = require('../engine.js');
 
 const DAY = 86400000;
-const TFS = [{ id: '15m', ms: 900000, htf: '4h', htfMs: 4 * 3600000, timeBars: 16 }, { id: '4h', ms: 4 * 3600000, htf: '1d', htfMs: DAY, timeBars: 6 }];
+const TFS = [{ id: '15m', ms: 900000, htf: '4h', htfMs: 4 * 3600000, timeBars: 16, maxBars: 960 }, { id: '4h', ms: 4 * 3600000, htf: '1d', htfMs: DAY, timeBars: 6, maxBars: 180 }];
 const ENTRIES = ['E01 EMA 9/21 kesişimi', 'E02 EMA 20/50 kesişimi', 'E03 EMA 50/200 kesişimi', 'E04 MACD sinyal kesişimi', 'E05 MACD histogram sıfır', 'E06 Supertrend dönüşü', 'E07 Parabolic SAR dönüşü',
   'E08 Donchian 20 kırılımı', 'E09 Donchian 55 kırılımı', 'E10 Bollinger kırılımı', 'E11 Keltner kırılımı', 'E12 DMI kesişimi (ADX>25)', 'E13 Aroon kesişimi', 'E14 Ichimoku TK kesişimi bulut üstünde',
   'E15 Hull MA 55 yön değişimi', 'E16 TRIX sıfır', 'E17 ROC 24 sıfır', 'E18 Squeeze çıkışı', 'E19 Heikin Ashi dönüşü', 'E20 Lassron renk dönüşü', 'E21 Vortex kesişimi', 'E22 KAMA kesişimi',
@@ -84,7 +84,7 @@ function simulate(d, tf, ent, ER, FL, x, both, acc, cfg, monthOf, startT, cut, c
   const N = d.c.length, FEE = 0.0005, MAKER = 0.0002;
   let pos = 0, ep = 0, et = 0, ei = 0, tp = 0, sl = NaN, ext = 0, pend = 0, pendExit = false, sigATR = 0, mae = 0, why = 0;
   const book = (i, px, fee2) => {
-    let r = pos * (px - ep) / ep - FEE - fee2;
+    let r = Math.max(-1, pos * (px - ep) / ep) - FEE - fee2;
     if (F && F.t.length) { let lo = 0, hi = F.t.length; while (lo < hi) { const m = (lo + hi) >> 1; if (F.t[m] < et) lo = m + 1; else hi = m; } let s = 0; for (let j = lo; j < F.t.length && F.t[j] < d.t[i]; j++) s += F.r[j]; r += pos === 1 ? -s : s; }
     if (et >= startT && sink) sink.push({ side: pos, et, xt: d.t[i], ret: r, mae, rsn: fee2 === MAKER ? 0 : 1 });
     if (et >= startT && acc) {
@@ -94,9 +94,12 @@ function simulate(d, tf, ent, ER, FL, x, both, acc, cfg, monthOf, startT, cut, c
     }
     pos = 0;
   };
-  const L = ER.L, S = ER.S, fL = FL.L, fS = FL.S, atr = ent.atr14;
+  const L = ER.L, S = ER.S, fL = FL.L, fS = FL.S, atr = ent.atr14, maxBars = tf.maxBars;
   for (let i = 0; i < N; i++) {
     const O = d.o[i], Hh = d.h[i], Ll = d.l[i];
+    // veri kopukluğu (listeden çıkma, işlemin durması, fiyat ölçeği değişimi): açık işlem son temiz kapanıştan kapatılır, bekleyen emir iptal
+    if (i > 0 && (d.t[i] - d.t[i - 1] > 3 * tf.ms || Math.abs(Math.log(O / d.c[i - 1])) > 0.4)) { if (pos) { const t0_ = d.t[i]; d.t[i] = d.t[i - 1]; book(i, d.c[i - 1], FEE); d.t[i] = t0_; } pend = 0; pendExit = false; }
+    if (pos && i - ei >= maxBars) book(i, O, FEE);
     if (pendExit && pos) { book(i, O, FEE); pendExit = false; }
     if (pend && !pos) {
       pos = pend; ep = O; et = d.t[i]; ei = i; ext = pos === 1 ? Hh : Ll; pend = 0; mae = 0;

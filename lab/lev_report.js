@@ -46,6 +46,10 @@ module.exports = function lev(files, plan, RES) {
       const need = base.a.avg > 0 ? 20 / base.a.avg : Infinity;
       L.push(`  → ${K} slotta aylık %20 için gereken kaldıraç (öğrenmeye göre): ${isFinite(need) ? need.toFixed(1) + 'x' : 'ulaşılamaz (getiri eksi)'}${isFinite(need) ? `, o kaldıraçta öğrenmedeki düşüş ≈ %${f1(base.a.dd * need)}` : ''}`);
     }
+    const worst = idx.slice().sort((a, b) => A.ret[a] - A.ret[b]).slice(0, 5), best = idx.slice().sort((a, b) => A.ret[b] - A.ret[a]).slice(0, 5);
+    const coinsAll = parts.flatMap(p => p.m.coins);
+    const fmtT = i => `${coinsAll[A.coin[i]]} ${new Date(A.et[i] * 60000).toISOString().slice(0, 10)} %${(A.ret[i] * 100).toFixed(1)}`;
+    L.push('  en kötü 5: ' + worst.map(fmtT).join(' · ')); L.push('  en iyi 5: ' + best.map(fmtT).join(' · '));
     const r3 = run(idx, 3, 1); L.push('  3 slot 1x aylık: ' + r3.monthly.map(([k, v]) => `${String(k).slice(0, 4)}-${String(k).slice(4)} ${v.toFixed(1)}`).join(' · '));
     L.push('');
   });
