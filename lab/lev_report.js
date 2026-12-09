@@ -23,7 +23,7 @@ module.exports = function lev(files, plan, RES) {
   const monthKey = t => { const d = new Date(t * 60000); return d.getUTCFullYear() * 100 + d.getUTCMonth() + 1; };
   function run(idx, K, L) {
     const o = idx.slice().sort((a, b) => A.et[a] - A.et[b] || A.coin[a] - A.coin[b]); const open = [], taken = [];
-    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] <= A.et[i]) open.splice(j, 1); if (open.length < K) { open.push(A.xt[i]); taken.push(i); } }
+    for (const i of o) { for (let j = open.length - 1; j >= 0; j--) if (open[j] < A.et[i]) open.splice(j, 1); if (open.length < K) { open.push(A.xt[i]); taken.push(i); } }
     const mon = new Map(); let liq = 0;
     for (const i of taken) { const r = A.mae[i] * L >= 0.9 ? (liq++, -1) : A.ret[i] * L; const k = monthKey(A.xt[i]); mon.set(k, (mon.get(k) || 0) + r / K * 100); }
     const keys = [...mon.keys()].sort((a, b) => a - b), cutK = monthKey(CUT);
@@ -60,7 +60,7 @@ module.exports = function lev(files, plan, RES) {
   function pick(idx, K, seed) {
     const R = mul(seed), key = new Float64Array(idx.length); for (let j = 0; j < idx.length; j++) key[j] = R();
     const ord = Array.from(idx.keys()).sort((a, b) => A.et[idx[a]] - A.et[idx[b]] || key[a] - key[b]); const open = [], tk = [];
-    for (const j of ord) { const i = idx[j]; for (let q = open.length - 1; q >= 0; q--) if (open[q] <= A.et[i]) open.splice(q, 1); if (open.length < K) { open.push(A.xt[i]); tk.push(i); } }
+    for (const j of ord) { const i = idx[j]; for (let q = open.length - 1; q >= 0; q--) if (open[q] < A.et[i]) open.splice(q, 1); if (open.length < K) { open.push(A.xt[i]); tk.push(i); } }
     return tk;
   }
   function evalT(tk, K, Lv, RET) {
@@ -101,6 +101,16 @@ module.exports = function lev(files, plan, RES) {
     }
     MC.push('');
   });
+  // Aynı mumda kaç coin aynı sinyali verdi? (kalabalık sinyal = piyasa geneli hareket) · işlem başı ortalama getiri
+  const BK = [[1, 1], [2, 3], [4, 10], [11, 30], [31, 1e9]], BU = ['BURST · aynı 4s mumunda aynı kombinasyondan kaç sinyal geldiğine göre işlem başı ortalama (% , komisyon dahil)', ''];
+  variants.forEach((vid, vi) => {
+    const cnt = new Map(); for (let i = 0; i < N; i++) if (A.v[i] === vi) { cnt.set(A.et[i], (cnt.get(A.et[i]) || 0) + 1); }
+    const acc = BK.map(() => [[0, 0, 0], [0, 0, 0]]);
+    for (let i = 0; i < N; i++) if (A.v[i] === vi) { const c = cnt.get(A.et[i]), b = BK.findIndex(([lo, hi]) => c >= lo && c <= hi), p = A.et[i] < CUT ? 0 : 1, r = A.ret[i] * 100; const o = acc[b][p]; o[0]++; o[1] += r; o[2] += r * r; }
+    const fm = o => { if (!o[0]) return '—'; const m = o[1] / o[0], sd = Math.sqrt(Math.max(0, o[2] / o[0] - m * m)); return `n=${o[0]} ort %${m.toFixed(3)} t=${(m / (sd || 1) * Math.sqrt(o[0])).toFixed(1)}`; };
+    BU.push(vid); BK.forEach(([lo, hi], b) => BU.push(`  ${hi >= 1e9 ? lo + '+' : lo === hi ? lo : lo + '-' + hi} sinyal: öğr ${fm(acc[b][0])} | doğr ${fm(acc[b][1])}`)); BU.push('');
+  });
+  fs.writeFileSync(path.join(OUT, 'kalabalik.txt'), BU.join('\n'));
   fs.writeFileSync(path.join(OUT, 'kaldirac_rastgele.txt'), MC.join('\n'));
   fs.writeFileSync(path.join(OUT, 'kaldirac_rastgele.csv'), mcsv.join('\n'));
   fs.writeFileSync(path.join(OUT, 'kaldirac.txt'), L.join('\n'));
