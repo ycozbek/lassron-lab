@@ -83,10 +83,15 @@ function filters(d, base, htf, hIdx, btc, bIdx) {
 function simulate(d, tf, ent, ER, FL, x, both, acc, cfg, monthOf, startT, cut, coinAcc, F, sink) {
   const N = d.c.length, FEE = 0.0005, MAKER = 0.0002;
   let pos = 0, ep = 0, et = 0, ei = 0, tp = 0, sl = NaN, ext = 0, pend = 0, pendExit = false, sigATR = 0, mae = 0, why = 0;
-  const book = (i, px, fee2) => {
+  const retOf = (i, px, fee2) => {
     let r = Math.max(-1, pos * (px - ep) / ep) - FEE - fee2;
     if (F && F.t.length) { let lo = 0, hi = F.t.length; while (lo < hi) { const m = (lo + hi) >> 1; if (F.t[m] < et) lo = m + 1; else hi = m; } let s = 0; for (let j = lo; j < F.t.length && F.t[j] < d.t[i]; j++) s += F.r[j]; r += pos === 1 ? -s : s; }
-    if (et >= startT && sink) sink.push({ side: pos, et, xt: d.t[i], ret: r, mae, rsn: fee2 === MAKER ? 0 : 1 });
+    return r;
+  };
+  // amb: hedef ve stop aynı mumda değdi (sıra bilinmiyor). alt: diğer sonuç olsaydı getiri.
+  const book = (i, px, fee2, amb, alt) => {
+    const r = retOf(i, px, fee2);
+    if (et >= startT && sink) sink.push({ side: pos, et, ei, xt: d.t[i], ret: r, mae, rsn: amb ? (fee2 === MAKER ? 2 : 3) : (fee2 === MAKER ? 0 : 1), alt: amb ? alt : r });
     if (et >= startT && acc) {
       const m = monthOf(d.t[i]), o = (cfg * acc.M + m) * 7, rr = r * 100;
       acc.a[o] += 1; acc.a[o + 1] += rr; acc.a[o + 2] += rr * rr; if (rr > 0) { acc.a[o + 3] += 1; acc.a[o + 4] += rr; } else acc.a[o + 5] -= rr; acc.a[o + 6] += i - ei;
@@ -107,12 +112,14 @@ function simulate(d, tf, ent, ER, FL, x, both, acc, cfg, monthOf, startT, cut, c
       else if (x === 3) { sl = ep - pos * 3 * ent.atr22[i - 1 >= 0 ? i - 1 : 0]; tp = NaN; } else if (x === 5) { sl = ep - pos * 2 * sigATR; tp = NaN; } else { tp = NaN; sl = NaN; }
     }
     if (pos) {
+      // çıkış mumundaki ters hareket de kaldıraç/likidasyon için sayılır (stop varsa stop mesafesiyle sınırlı, boşluklu açılış hariç)
+      { let adv = pos === 1 ? (ep - Ll) / ep : (Hh - ep) / ep; if (sl === sl) { const sd = pos * (ep - sl) / ep, od = pos * (ep - O) / ep; adv = Math.min(adv, Math.max(sd, od)); } if (adv > mae) mae = adv; }
       if (x === 5 && i - ei >= tf.timeBars) book(i, O, FEE);
       else if (tp === tp || sl === sl) {
         const hitT = tp === tp && (pos === 1 ? Hh >= tp : Ll <= tp), hitS = sl === sl && (pos === 1 ? Ll <= sl : Hh >= sl);
         const gapT = tp === tp && (pos === 1 ? O >= tp : O <= tp), gapS = sl === sl && (pos === 1 ? O <= sl : O >= sl);
         if (gapT) book(i, O, MAKER); else if (gapS) book(i, O, FEE);
-        else if (hitT && hitS) { const hf = Math.abs(Hh - O) < Math.abs(O - Ll), tf_ = pos === 1 ? hf : !hf; if (tf_) book(i, tp, MAKER); else book(i, sl, FEE); }
+        else if (hitT && hitS) { const hf = Math.abs(Hh - O) < Math.abs(O - Ll), tf_ = pos === 1 ? hf : !hf, rT = retOf(i, tp, MAKER), rS = retOf(i, sl, FEE); if (tf_) book(i, tp, MAKER, 1, rS); else book(i, sl, FEE, 1, rT); }
         else if (hitT) book(i, tp, MAKER); else if (hitS) book(i, sl, FEE);
       }
       if (pos) { const adv = pos === 1 ? (ep - Ll) / ep : (Hh - ep) / ep; if (adv > mae) mae = adv; }
@@ -176,7 +183,7 @@ module.exports.trades = async function scan2(K, plan) {
   const SEL = plan.cfg.configs; // [{id, t, e, f, x, dd}]
   const syms = plan.syms.filter((_, i) => i % plan.shards === K);
   const btc = {}; for (const tf of TFS) if (SEL.some(s => s.t === TFS.indexOf(tf))) btc[tf.id] = await C.klines('BTCUSDT', tf.id, startT - warm, endT);
-  const T = { coin: [], v: [], side: [], rsn: [], et: [], xt: [], ret: [], fund: [], mae: [], feat: [] }; const coins = [], skipped = [];
+  const T = { coin: [], v: [], side: [], rsn: [], et: [], xt: [], ret: [], fund: [], mae: [], feat: [], alt: [], vol: [], age: [] }; const coins = [], skipped = [];
   await C.pool(syms, 2, async sym => {
     try {
       const F = await C.funding(sym, startT - 7 * DAY, endT).catch(() => null);
@@ -186,19 +193,22 @@ module.exports.trades = async function scan2(K, plan) {
         const tf = TFS[t], d = await C.klines(sym, tf.id, startT - warm, endT);
         if (d.c.length < 400 || d.t[d.t.length - 1] < startT + 30 * DAY) continue;
         if (ci < 0) { ci = coins.length; coins.push(sym); }
+        // likidite: sinyalden önceki 30 günün günlük ortalama USDT hacmi; yaş: verideki ilk mumdan bu yana gün
+        const W = Math.round(30 * DAY / tf.ms), pq = new Float64Array(d.c.length + 1); for (let j = 0; j < d.c.length; j++) pq[j + 1] = pq[j] + (d.q[j] || 0);
+        const volAt = j => { const a = Math.max(0, j - W); return j > a ? (pq[j] - pq[a]) / ((j - a) * tf.ms / DAY) : 0; };
         const htf = aggregate(d, tf.htfMs), ent = entries(d), FL = filters(d, ent, htf, alignHTF(d, tf.ms, htf, tf.htfMs), btc[tf.id], alignBy(d, btc[tf.id]));
         for (const { s, vi } of mine) {
           const sink = []; simulate(d, tf, ent, ent.R[s.e], FL[s.f], s.x, s.dd === 1, null, 0, null, startT, cut, new Float32Array(NC * 4), F, sink);
-          for (const tr of sink) { T.coin.push(ci); T.v.push(vi); T.side.push(tr.side); T.rsn.push(tr.rsn); T.et.push(Math.round(tr.et / 60000)); T.xt.push(Math.round(tr.xt / 60000)); T.ret.push(tr.ret); T.fund.push(0); T.mae.push(tr.mae); T.feat.push(-1); }
+          for (const tr of sink) { T.coin.push(ci); T.v.push(vi); T.side.push(tr.side); T.rsn.push(tr.rsn); T.et.push(Math.round(tr.et / 60000)); T.xt.push(Math.round(tr.xt / 60000)); T.ret.push(tr.ret); T.fund.push(0); T.mae.push(tr.mae); T.feat.push(-1); T.alt.push(tr.alt); T.vol.push(volAt(tr.ei)); T.age.push((tr.et - d.t[0]) / DAY); }
         }
       }
     } catch (e) { skipped.push(sym + ': ' + (e && e.message || e)); }
   });
-  const cols = { coin: Uint16Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), rsn: Uint8Array.from(T.rsn), et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), feat: Int32Array.from(T.feat), feats: new Float32Array(0) };
+  const cols = { coin: Uint16Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), rsn: Uint8Array.from(T.rsn), et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), feat: Int32Array.from(T.feat), feats: new Float32Array(0), alt: Float32Array.from(T.alt), vol: Float32Array.from(T.vol), age: Float32Array.from(T.age) };
   const meta = [], bufs = []; let off = 0;
   for (const [name, arr] of Object.entries(cols)) { const b = Buffer.from(arr.buffer, arr.byteOffset, arr.byteLength); meta.push({ name, type: arr.constructor.name, off, len: arr.length }); bufs.push(b); off += b.length; }
   fs.writeFileSync(`${OUT}/shard_${K}.bin.gz`, zlib.gzipSync(Buffer.concat(bufs), { level: 6 }));
-  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info: [], skipped, featKeys: ['yok'], variants: SEL.map(s => s.id), reasons: ['TP', 'Diğer'], sec: Math.round((Date.now() - t0) / 1000) }));
+  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info: [], skipped, featKeys: ['yok'], variants: SEL.map(s => s.id), reasons: ['TP', 'Diğer', 'Aynı mumda ikisi: TP sayıldı', 'Aynı mumda ikisi: stop sayıldı'], sec: Math.round((Date.now() - t0) / 1000) }));
   console.log(`[${K}] bitti: ${coins.length} coin, ${T.coin.length} işlem`);
 };
 module.exports.META = { TFS: TFS.map(t => t.id), ENTRIES, FILTERS, EXITS, DIRS, NE, NF, NX, ND, NC };

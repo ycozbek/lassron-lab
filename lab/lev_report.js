@@ -15,9 +15,10 @@ module.exports = function lev(files, plan, RES) {
     const col = {}; for (const c of m.meta) { const Tp = globalThis[c.type]; col[c.name] = new Tp(raw.buffer.slice(raw.byteOffset + c.off, raw.byteOffset + c.off + c.len * Tp.BYTES_PER_ELEMENT)); }
     parts.push({ m, col }); N += m.n; variants = m.variants;
   }
-  const A = { coin: new Uint32Array(N), v: new Uint8Array(N), et: new Uint32Array(N), xt: new Uint32Array(N), ret: new Float32Array(N), mae: new Float32Array(N) };
+  const A = { coin: new Uint32Array(N), v: new Uint8Array(N), rsn: new Uint8Array(N), et: new Uint32Array(N), xt: new Uint32Array(N), ret: new Float32Array(N), mae: new Float32Array(N), alt: new Float32Array(N), vol: new Float32Array(N), age: new Float32Array(N) };
+  const EXTRA = parts.length && parts.every(p => p.col.alt && p.col.vol && p.col.age);
   let off = 0, cOff = 0;
-  for (const { m, col } of parts) { for (const k of Object.keys(A)) A[k].set(col[k], off); for (let i = 0; i < m.n; i++) A.coin[off + i] += cOff; cOff += m.coins.length; off += m.n; }
+  for (const { m, col } of parts) { for (const k of Object.keys(A)) if (col[k]) A[k].set(col[k], off); for (let i = 0; i < m.n; i++) A.coin[off + i] += cOff; cOff += m.coins.length; off += m.n; }
   const CUT = Math.round(plan.cut / 60000);
   const monthKey = t => { const d = new Date(t * 60000); return d.getUTCFullYear() * 100 + d.getUTCMonth() + 1; };
   function run(idx, K, L) {
@@ -62,30 +63,41 @@ module.exports = function lev(files, plan, RES) {
     for (const j of ord) { const i = idx[j]; for (let q = open.length - 1; q >= 0; q--) if (open[q] <= A.et[i]) open.splice(q, 1); if (open.length < K) { open.push(A.xt[i]); tk.push(i); } }
     return tk;
   }
-  function evalT(tk, K, Lv) {
-    const mon = new Map(); let liq = 0;
-    for (const i of tk) { const r = A.mae[i] * Lv >= 0.9 ? (liq++, -1) : A.ret[i] * Lv; const k = monthKey(A.xt[i]); mon.set(k, (mon.get(k) || 0) + r / K * 100); }
+  function evalT(tk, K, Lv, RET) {
+    RET = RET || A.ret; const mon = new Map(); let liq = 0;
+    for (const i of tk) { const r = A.mae[i] * Lv >= 0.9 ? (liq++, -1) : RET[i] * Lv; const k = monthKey(A.xt[i]); mon.set(k, (mon.get(k) || 0) + r / K * 100); }
     const keys = [...mon.keys()].sort((a, b) => a - b), cutK = monthKey(CUT);
     const seg = ks => { const v = ks.map(k => mon.get(k)); let eq = 0, pk = 0, dd = 0; for (const x of v) { eq += x; pk = Math.max(pk, eq); dd = Math.max(dd, pk - eq); } return { avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : 0, worst: v.length ? Math.min(...v) : 0, pos: v.filter(x => x > 0).length, n: v.length, dd }; };
     return { liq, a: seg(keys.filter(k => k < cutK)), b: seg(keys.filter(k => k >= cutK)) };
   }
   const q = (arr, p) => { const s = arr.slice().sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.floor(p * (s.length - 1) + 0.5))]; };
-  const SEEDS = 100, MC = [`RASTGELE SIRA TESTİ · aynı mumda gelen sinyaller ${SEEDS} kez rastgele sıralandı · değerler: ortanca [kötü %10 … iyi %90]`, `Öğrenme: ilk 2/3 · Doğrulama: son 1/3 · aylık getiri sermayenin yüzdesi (bileşiksiz)`, ''];
-  const mcsv = ['kombinasyon,slot,kaldirac,ogr_ort_med,ogr_ort_p10,ogr_ort_p90,ogr_dusus_med,dogr_ort_med,dogr_ort_p10,dogr_ort_p90,dogr_dusus_med,dogr_dusus_p90,dogr_en_kotu_ay_med,dogr_arti_ay_med,dogr_ay,dogr_arti_olasilik,likidasyon_med'];
+  const SEEDS = 100, MC = [`RASTGELE SIRA TESTİ · aynı mumda gelen sinyaller ${SEEDS} kez rastgele sıralandı · değerler: ortanca [kötü %10 … iyi %90]`, `Öğrenme: ilk 2/3 · Doğrulama: son 1/3 · aylık getiri sermayenin yüzdesi (bileşiksiz)`];
+  // Senaryolar: Tümü = TradingView kuralı (hedef ve stop aynı mumda değerse mumun şekline göre karar).
+  // Kötümser = aynı mumda ikisi değdiyse hep stop. Likit = sinyalden önceki 30 gün günlük ort. hacim >= 10 milyon USDT ve coin en az 60 günlük.
+  const RETP = new Float32Array(N); for (let i = 0; i < N; i++) RETP[i] = A.rsn[i] === 2 ? A.alt[i] : A.ret[i];
+  const LIQ = i => A.vol[i] >= 1e7 && A.age[i] >= 60;
+  const SCN = EXTRA ? [['Tümü', null, null], ['Tümü kötümser', null, RETP], ['Likit', LIQ, null], ['Likit kötümser', LIQ, RETP]] : [['Tümü', null, null]];
+  if (EXTRA) { let amb = 0, ambT = 0; for (let i = 0; i < N; i++) { if (A.rsn[i] >= 2) amb++; if (A.rsn[i] === 2) ambT++; } MC.push(`Aynı mumda hedef+stop: ${amb} işlem (%${(amb / N * 100).toFixed(1)}), bunların ${ambT} tanesi TradingView kuralıyla hedef sayıldı.`); }
+  MC.push('');
+  const mcsv = ['kombinasyon,senaryo,slot,kaldirac,ogr_ort_med,ogr_ort_p10,ogr_ort_p90,ogr_dusus_med,dogr_ort_med,dogr_ort_p10,dogr_ort_p90,dogr_dusus_med,dogr_dusus_p90,dogr_en_kotu_ay_med,dogr_arti_ay_med,dogr_ay,dogr_arti_olasilik,likidasyon_med'];
   variants.forEach((vid, vi) => {
     const V = (cfg.configs || []).find(x => x.id === vid) || { name: vid };
-    const idx = []; for (let i = 0; i < N; i++) if (A.v[i] === vi) idx.push(i);
+    const all = []; for (let i = 0; i < N; i++) if (A.v[i] === vi) all.push(i);
     MC.push(`${vid} · ${V.name || ''}`);
+    for (const [sn, flt, RET] of SCN) {
+    const idx = flt ? all.filter(flt) : all;
+    MC.push(` [${sn}] ${idx.length} sinyal`);
     for (const K of [3, 5, 10, 20]) {
       const res = { 1: [], 2: [], 3: [], 5: [] };
-      for (let s = 1; s <= SEEDS; s++) { const tk = pick(idx, K, s * 7919 + K); for (const Lv of [1, 2, 3, 5]) res[Lv].push(evalT(tk, K, Lv)); }
+      for (let s = 1; s <= SEEDS; s++) { const tk = pick(idx, K, s * 7919 + K); for (const Lv of [1, 2, 3, 5]) res[Lv].push(evalT(tk, K, Lv, RET)); }
       for (const Lv of [1, 2, 3, 5]) {
         const R = res[Lv], g = f => R.map(f);
         const am = g(r => r.a.avg), bm = g(r => r.b.avg), bdd = g(r => r.b.dd), add = g(r => r.a.dd), bw = g(r => r.b.worst), bp = g(r => r.b.pos), lq = g(r => r.liq);
         const pPos = bm.filter(x => x > 0).length / R.length;
         MC.push(`  ${String(K).padStart(2)} slot ${Lv}x: öğr %${f1(q(am, .5))} [${f1(q(am, .1))} … ${f1(q(am, .9))}] düşüş %${f1(q(add, .5))} | DOĞR %${f1(q(bm, .5))} [${f1(q(bm, .1))} … ${f1(q(bm, .9))}] düşüş %${f1(q(bdd, .5))} (kötü %10: %${f1(q(bdd, .9))}), en kötü ay %${f1(q(bw, .5))}, artı ay ${q(bp, .5)}/${R[0].b.n}, doğrulama artı olasılığı %${Math.round(pPos * 100)} · likidasyon ${q(lq, .5)}`);
-        mcsv.push([vid, K, Lv, f1(q(am, .5)), f1(q(am, .1)), f1(q(am, .9)), f1(q(add, .5)), f1(q(bm, .5)), f1(q(bm, .1)), f1(q(bm, .9)), f1(q(bdd, .5)), f1(q(bdd, .9)), f1(q(bw, .5)), q(bp, .5), R[0].b.n, Math.round(pPos * 100), q(lq, .5)].join(','));
+        mcsv.push([vid, sn, K, Lv, f1(q(am, .5)), f1(q(am, .1)), f1(q(am, .9)), f1(q(add, .5)), f1(q(bm, .5)), f1(q(bm, .1)), f1(q(bm, .9)), f1(q(bdd, .5)), f1(q(bdd, .9)), f1(q(bw, .5)), q(bp, .5), R[0].b.n, Math.round(pPos * 100), q(lq, .5)].join(','));
       }
+    }
     }
     MC.push('');
   });
