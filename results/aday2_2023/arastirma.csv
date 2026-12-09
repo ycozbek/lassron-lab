@@ -1,0 +1,21 @@
+deneme,ad,kural,ogr_n,ogr_top,ogr_ort,dogr_n,dogr_top,dogr_ort,bot_alinan,bot_usd,bot_ogr_usd,bot_dogr_usd,bot_dusus_usd,bot_arti_ay,ay,likidasyon
+T01,4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,7925,-160.5,-0.020,4722,-3102.7,-0.657,581,32.70,38.25,-5.55,18.32,10,13,0
+T02,4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,4958,-516.2,-0.104,3345,-530.6,-0.159,548,11.89,13.93,-2.04,17.12,7,13,0
+T03,4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,2720,-106.2,-0.039,1672,-174.4,-0.104,559,5.33,6.55,-1.21,18.72,8,13,0
+T04,4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön,filtresiz,2440,111.1,0.046,1609,-4180.9,-2.598,150,-21.23,-11.76,-9.47,29.69,6,13,3
+T05,4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,7266,-477.4,-0.066,4581,-2197.0,-0.480,560,-0.52,5.67,-6.19,24.49,8,13,0
+T06,4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,5088,1166.8,0.229,3090,-1448.5,-0.469,505,3.54,-6.13,9.66,18.94,8,13,0
+T07,4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,4742,825.5,0.174,2997,-2390.8,-0.798,589,47.69,71.05,-23.36,32.90,8,13,0
+T08,4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,4624,161.8,0.035,2772,-1457.0,-0.526,547,-5.20,11.34,-16.54,27.06,8,13,0
+T09,4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,3918,-1198.9,-0.306,2780,-244.0,-0.088,523,12.23,13.20,-0.96,15.62,8,13,0
+T10,4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long,filtresiz,585,-182.2,-0.311,290,144.3,0.497,243,-8.95,-4.38,-4.57,20.77,6,13,0
+T11,4h | M03 Bollinger geri dönüşü | F1 EMA200 yönünde | X1 ters sinyal | iki yön,filtresiz,2463,-3225.1,-1.309,1542,978.1,0.634,152,-14.92,-11.12,-3.79,29.29,6,13,3
+T12,4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long,filtresiz,904,979.5,1.083,607,301.8,0.497,336,-0.98,-5.34,4.37,29.68,8,13,0
+T13,4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön,filtresiz,4995,197.3,0.040,3320,-168.9,-0.051,664,20.53,17.97,2.56,19.39,7,13,0
+T14,4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,4203,471.2,0.112,3009,-2050.6,-0.681,566,14.25,21.45,-7.20,27.74,8,13,0
+T15,4h | E13 Aroon kesişimi | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,7717,224.3,0.029,4750,-4050.8,-0.853,649,71.64,73.13,-1.48,17.98,9,13,0
+T16,4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,3340,423.0,0.127,2464,-1396.0,-0.567,505,7.68,10.21,-2.54,21.63,7,13,0
+T17,4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long,filtresiz,744,840.1,1.129,481,732.7,1.523,131,21.05,2.36,18.69,13.80,8,13,0
+T18,4h | E17 ROC 24 sıfır | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön,filtresiz,7947,1356.6,0.171,4771,-2683.1,-0.562,675,20.24,15.97,4.27,25.56,8,13,0
+T19,4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön,filtresiz,2790,-930.9,-0.334,1711,-836.2,-0.489,398,-35.64,-15.29,-20.35,46.48,6,13,0
+T20,4h | E06 Supertrend dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön,filtresiz,1968,-146.4,-0.074,1291,-180.5,-0.140,504,12.38,19.33,-6.95,19.55,6,13,0
