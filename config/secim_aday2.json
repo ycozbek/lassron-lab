@@ -1,0 +1,7 @@
+{
+ "not": "2023 sonuçları okunmadan önce kaydedildi. Seçim yalnızca 2023-12 → 2026-12 verisine dayanır.",
+ "olcut": "10 slot 1x bot taklidinde hem öğrenme hem doğrulama aylık ortalaması artı, ve tüm sinyallerin doğrulama ortalaması artı",
+ "birincil": "T13",
+ "ikincil": ["T09", "T14", "T16", "T02"],
+ "elenen_dogrulamada": ["T01","T03","T04","T05","T06","T07","T08","T10","T11","T12","T15","T17","T18","T19","T20"]
+}
