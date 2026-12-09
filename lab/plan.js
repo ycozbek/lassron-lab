@@ -13,8 +13,8 @@ const C = require('./common');
   const log = [];
   let syms = null, method = '';
 
-  // 1) Binance'in resmi listesi (sunucu ABD'deyse erişim engelli olabilir)
-  try {
+  // 1) Binance'in resmi listesi (sunucu ABD'deyse erişim engelli olabilir). allListed: listeden çıkmışlar dahil arşivdeki tüm USDT coinleri
+  if (!cfg.allListed) try {
     const res = await fetch(`${C.API}/fapi/v1/exchangeInfo`, { signal: AbortSignal.timeout(20000) });
     if (res.ok) {
       const j = await res.json();
@@ -37,9 +37,12 @@ const C = require('./common');
     }
     const usdt = cands.filter(s => /^[A-Z0-9]+USDT$/.test(s));
     const day = C.ymd(end - 2 * C.DAY);
-    const ok = await C.pool(usdt, 16, async s => !!(await C.get(`${C.ARCH}/data/futures/um/daily/klines/${s}/1m/${s}-1m-${day}.zip`)));
-    syms = usdt.filter((_, i) => ok[i]);
-    method = `arşiv listesi (${usdt.length} USDT sembolünden ${day} günü verisi olanlar)`;
+    if (cfg.allListed) { syms = usdt; method = `arşiv listesi (listeden çıkmışlar dahil ${usdt.length} USDT sembolü)`; }
+    else {
+      const ok = await C.pool(usdt, 16, async s => !!(await C.get(`${C.ARCH}/data/futures/um/daily/klines/${s}/1m/${s}-1m-${day}.zip`)));
+      syms = usdt.filter((_, i) => ok[i]);
+      method = `arşiv listesi (${usdt.length} USDT sembolünden ${day} günü verisi olanlar)`;
+    }
   }
   if (!syms.includes('BTCUSDT')) syms.unshift('BTCUSDT');
 
