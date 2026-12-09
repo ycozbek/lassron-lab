@@ -1,0 +1,362 @@
+RASTGELE SIRA TESTİ · aynı mumda gelen sinyaller 100 kez rastgele sıralandı · değerler: ortanca [kötü %10 … iyi %90]
+Öğrenme: ilk 2/3 · Doğrulama: son 1/3 · aylık getiri sermayenin yüzdesi (bileşiksiz)
+
+T01 · 4h | E17 ROC 24 sıfır | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %6.6 [2.2 … 10.8] düşüş %74.2 | DOĞR %3.4 [-3.4 … 9.1] düşüş %69.4 (kötü %10: %119.7), en kötü ay %-33.0, artı ay 7/13, doğrulama artı olasılığı %74 · likidasyon 0
+   3 slot 2x: öğr %13.3 [4.4 … 21.6] düşüş %148.4 | DOĞR %7.2 [-6.5 … 18.3] düşüş %138.2 (kötü %10: %236.3), en kötü ay %-65.5, artı ay 7/13, doğrulama artı olasılığı %73 · likidasyon 0
+   3 slot 3x: öğr %18.7 [6.0 … 31.6] düşüş %227.3 | DOĞR %10.4 [-9.6 … 27.4] düşüş %213.3 (kötü %10: %346.2), en kötü ay %-97.7, artı ay 7/13, doğrulama artı olasılığı %72 · likidasyon 2
+   3 slot 5x: öğr %33.4 [11.6 … 52.0] düşüş %377.1 | DOĞR %12.8 [-19.8 … 46.4] düşüş %346.7 (kötü %10: %577.1), en kötü ay %-160.8, artı ay 7/13, doğrulama artı olasılığı %72 · likidasyon 8
+   5 slot 1x: öğr %5.2 [1.8 … 8.6] düşüş %45.1 | DOĞR %2.9 [-3.1 … 8.0] düşüş %57.4 (kötü %10: %105.8), en kötü ay %-25.7, artı ay 7/13, doğrulama artı olasılığı %78 · likidasyon 0
+   5 slot 2x: öğr %10.4 [3.5 … 17.2] düşüş %90.2 | DOĞR %5.3 [-6.1 … 16.0] düşüş %115.1 (kötü %10: %196.3), en kötü ay %-51.0, artı ay 7/13, doğrulama artı olasılığı %78 · likidasyon 1
+   5 slot 3x: öğr %15.0 [5.0 … 25.5] düşüş %137.5 | DOĞR %7.3 [-9.2 … 22.5] düşüş %175.8 (kötü %10: %308.1), en kötü ay %-77.3, artı ay 7/13, doğrulama artı olasılığı %76 · likidasyon 3
+   5 slot 5x: öğr %25.3 [8.3 … 41.5] düşüş %220.7 | DOĞR %9.8 [-20.1 … 34.1] düşüş %293.1 (kötü %10: %510.7), en kötü ay %-121.3, artı ay 7/13, doğrulama artı olasılığı %66 · likidasyon 13
+  10 slot 1x: öğr %4.5 [2.6 … 6.8] düşüş %32.8 | DOĞR %2.6 [-0.9 … 5.7] düşüş %44.2 (kötü %10: %77.0), en kötü ay %-19.2, artı ay 7/13, doğrulama artı olasılığı %82 · likidasyon 0
+  10 slot 2x: öğr %9.2 [5.3 … 13.6] düşüş %64.1 | DOĞR %5.3 [-1.6 … 11.9] düşüş %87.8 (kötü %10: %145.2), en kötü ay %-38.3, artı ay 7/13, doğrulama artı olasılığı %81 · likidasyon 1
+  10 slot 3x: öğr %13.3 [7.8 … 20.1] düşüş %97.5 | DOĞR %7.2 [-4.2 … 17.0] düşüş %138.1 (kötü %10: %227.9), en kötü ay %-56.0, artı ay 7/13, doğrulama artı olasılığı %78 · likidasyon 5
+  10 slot 5x: öğr %21.5 [11.7 … 32.7] düşüş %156.5 | DOĞR %9.2 [-9.5 … 24.4] düşüş %228.5 (kötü %10: %368.1), en kötü ay %-92.9, artı ay 7/13, doğrulama artı olasılığı %74 · likidasyon 25
+  20 slot 1x: öğr %4.7 [3.4 … 6.1] düşüş %27.8 | DOĞR %1.6 [-0.7 … 4.3] düşüş %38.9 (kötü %10: %62.3), en kötü ay %-15.4, artı ay 6/13, doğrulama artı olasılığı %79 · likidasyon 0
+  20 slot 2x: öğr %9.4 [6.8 … 12.3] düşüş %53.9 | DOĞR %3.3 [-1.1 … 8.5] düşüş %77.1 (kötü %10: %123.3), en kötü ay %-31.2, artı ay 6/13, doğrulama artı olasılığı %80 · likidasyon 3
+  20 slot 3x: öğr %13.9 [9.5 … 18.1] düşüş %80.9 | DOĞR %4.7 [-2.1 … 11.9] düşüş %112.7 (kötü %10: %179.4), en kötü ay %-45.6, artı ay 6/13, doğrulama artı olasılığı %82 · likidasyon 9
+  20 slot 5x: öğr %22.5 [15.2 … 30.0] düşüş %124.2 | DOĞR %6.1 [-5.6 … 17.4] düşüş %187.6 (kötü %10: %291.6), en kötü ay %-74.4, artı ay 6/13, doğrulama artı olasılığı %73 · likidasyon 50
+
+T02 · 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %12.0 [6.8 … 15.9] düşüş %71.6 | DOĞR %5.4 [-3.4 … 12.2] düşüş %76.7 (kötü %10: %126.6), en kötü ay %-35.9, artı ay 7/13, doğrulama artı olasılığı %79 · likidasyon 0
+   3 slot 2x: öğr %23.9 [13.6 … 31.7] düşüş %143.1 | DOĞR %10.8 [-7.4 … 22.9] düşüş %149.7 (kötü %10: %245.3), en kötü ay %-71.7, artı ay 7/13, doğrulama artı olasılığı %78 · likidasyon 1
+   3 slot 3x: öğr %34.1 [20.3 … 45.1] düşüş %218.5 | DOĞR %13.2 [-11.2 … 33.2] düşüş %230.1 (kötü %10: %395.8), en kötü ay %-107.6, artı ay 7/13, doğrulama artı olasılığı %79 · likidasyon 2
+   3 slot 5x: öğr %52.2 [28.2 … 74.0] düşüş %385.6 | DOĞR %22.9 [-18.6 … 52.9] düşüş %362.3 (kötü %10: %646.5), en kötü ay %-179.3, artı ay 7/13, doğrulama artı olasılığı %79 · likidasyon 6
+   5 slot 1x: öğr %7.3 [2.9 … 11.7] düşüş %62.7 | DOĞR %4.7 [0.4 … 9.0] düşüş %56.4 (kötü %10: %97.7), en kötü ay %-28.4, artı ay 8/13, doğrulama artı olasılığı %91 · likidasyon 0
+   5 slot 2x: öğr %14.6 [5.9 … 23.3] düşüş %125.3 | DOĞR %8.2 [-0.3 … 18.8] düşüş %109.3 (kötü %10: %187.4), en kötü ay %-56.8, artı ay 8/13, doğrulama artı olasılığı %87 · likidasyon 1
+   5 slot 3x: öğr %21.7 [7.1 … 34.8] düşüş %188.0 | DOĞR %13.3 [-2.1 … 26.8] düşüş %163.9 (kötü %10: %297.7), en kötü ay %-84.6, artı ay 7/13, doğrulama artı olasılığı %84 · likidasyon 3
+   5 slot 5x: öğr %33.5 [8.4 … 52.8] düşüş %313.4 | DOĞR %19.1 [-2.9 … 43.0] düşüş %264.9 (kötü %10: %466.6), en kötü ay %-141.4, artı ay 8/13, doğrulama artı olasılığı %86 · likidasyon 9
+  10 slot 1x: öğr %5.4 [3.1 … 7.7] düşüş %40.9 | DOĞR %4.7 [0.9 … 8.6] düşüş %42.5 (kötü %10: %79.3), en kötü ay %-19.5, artı ay 7/13, doğrulama artı olasılığı %95 · likidasyon 0
+  10 slot 2x: öğr %10.8 [6.2 … 15.4] düşüş %81.9 | DOĞR %9.1 [1.4 … 16.5] düşüş %86.4 (kötü %10: %153.5), en kötü ay %-39.0, artı ay 7/13, doğrulama artı olasılığı %91 · likidasyon 2
+  10 slot 3x: öğr %15.2 [9.1 … 21.9] düşüş %124.8 | DOĞR %13.9 [2.5 … 23.9] düşüş %133.8 (kötü %10: %226.8), en kötü ay %-57.9, artı ay 7/13, doğrulama artı olasılığı %92 · likidasyon 6
+  10 slot 5x: öğr %23.3 [12.7 … 33.0] düşüş %215.2 | DOĞR %22.1 [4.7 … 38.2] düşüş %209.8 (kötü %10: %350.3), en kötü ay %-96.8, artı ay 7/13, doğrulama artı olasılığı %93 · likidasyon 20
+  20 slot 1x: öğr %3.9 [2.7 … 5.2] düşüş %30.9 | DOĞR %4.6 [2.7 … 6.8] düşüş %24.0 (kötü %10: %39.1), en kötü ay %-15.1, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 0
+  20 slot 2x: öğr %7.7 [5.5 … 10.5] düşüş %61.8 | DOĞR %8.7 [4.7 … 13.0] düşüş %46.1 (kötü %10: %74.0), en kötü ay %-30.0, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 4
+  20 slot 3x: öğr %11.1 [7.6 … 15.0] düşüş %93.5 | DOĞR %13.1 [7.4 … 19.2] düşüş %68.7 (kötü %10: %108.7), en kötü ay %-45.0, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 10
+  20 slot 5x: öğr %16.8 [10.5 … 23.0] düşüş %160.5 | DOĞR %21.3 [10.8 … 31.0] düşüş %114.0 (kötü %10: %176.0), en kötü ay %-75.5, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 40
+
+T03 · 4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %13.2 [9.4 … 18.1] düşüş %38.7 | DOĞR %5.4 [-1.5 … 11.8] düşüş %72.1 (kötü %10: %137.0), en kötü ay %-41.0, artı ay 7/13, doğrulama artı olasılığı %81 · likidasyon 0
+   3 slot 2x: öğr %26.4 [18.8 … 36.1] düşüş %77.4 | DOĞR %10.9 [-4.7 … 23.6] düşüş %143.4 (kötü %10: %256.5), en kötü ay %-79.9, artı ay 7/13, doğrulama artı olasılığı %80 · likidasyon 0
+   3 slot 3x: öğr %39.7 [28.2 … 54.2] düşüş %116.0 | DOĞR %14.3 [-7.3 … 34.4] düşüş %213.1 (kötü %10: %381.6), en kötü ay %-116.3, artı ay 7/13, doğrulama artı olasılığı %80 · likidasyon 1
+   3 slot 5x: öğr %66.5 [47.3 … 91.4] düşüş %189.0 | DOĞR %21.6 [-9.5 … 53.1] düşüş %356.8 (kötü %10: %654.9), en kötü ay %-193.8, artı ay 7/13, doğrulama artı olasılığı %76 · likidasyon 6
+   5 slot 1x: öğr %9.5 [7.3 … 12.5] düşüş %30.0 | DOĞR %4.3 [-0.5 … 8.7] düşüş %57.9 (kötü %10: %94.6), en kötü ay %-32.7, artı ay 7/13, doğrulama artı olasılığı %86 · likidasyon 0
+   5 slot 2x: öğr %19.1 [14.5 … 25.0] düşüş %60.0 | DOĞR %7.8 [-1.6 … 17.2] düşüş %115.7 (kötü %10: %189.0), en kötü ay %-64.3, artı ay 7/13, doğrulama artı olasılığı %86 · likidasyon 0
+   5 slot 3x: öğr %28.6 [21.7 … 37.4] düşüş %90.0 | DOĞR %11.0 [-4.1 … 25.3] düşüş %165.4 (kötü %10: %276.5), en kötü ay %-94.2, artı ay 7/13, doğrulama artı olasılığı %81 · likidasyon 2
+   5 slot 5x: öğr %48.7 [37.5 … 63.1] düşüş %150.1 | DOĞR %18.6 [-7.0 … 42.8] düşüş %292.0 (kötü %10: %468.9), en kötü ay %-158.9, artı ay 7/13, doğrulama artı olasılığı %81 · likidasyon 11
+  10 slot 1x: öğr %8.5 [6.7 … 10.1] düşüş %22.0 | DOĞR %4.1 [1.0 … 6.6] düşüş %37.4 (kötü %10: %69.1), en kötü ay %-23.2, artı ay 8/13, doğrulama artı olasılığı %96 · likidasyon 0
+  10 slot 2x: öğr %16.9 [13.4 … 20.1] düşüş %44.1 | DOĞR %7.8 [0.9 … 12.3] düşüş %71.9 (kötü %10: %136.6), en kötü ay %-46.5, artı ay 7/13, doğrulama artı olasılığı %94 · likidasyon 2
+  10 slot 3x: öğr %25.1 [19.8 … 30.1] düşüş %66.1 | DOĞR %10.5 [1.1 … 17.7] düşüş %105.2 (kötü %10: %199.6), en kötü ay %-69.7, artı ay 7/13, doğrulama artı olasılığı %94 · likidasyon 6
+  10 slot 5x: öğr %43.1 [34.7 … 51.0] düşüş %109.4 | DOĞR %16.1 [1.8 … 27.3] düşüş %178.1 (kötü %10: %333.5), en kötü ay %-116.1, artı ay 7/13, doğrulama artı olasılığı %93 · likidasyon 23
+  20 slot 1x: öğr %5.5 [4.8 … 6.2] düşüş %25.8 | DOĞR %2.4 [0.6 … 3.9] düşüş %28.0 (kötü %10: %46.6), en kötü ay %-16.1, artı ay 7/13, doğrulama artı olasılığı %97 · likidasyon 0
+  20 slot 2x: öğr %11.1 [9.5 … 12.4] düşüş %51.7 | DOĞR %4.2 [0.7 … 7.2] düşüş %53.8 (kötü %10: %89.0), en kötü ay %-32.3, artı ay 7/13, doğrulama artı olasılığı %94 · likidasyon 3
+  20 slot 3x: öğr %16.6 [14.1 … 18.5] düşüş %77.5 | DOĞR %6.2 [0.8 … 10.5] düşüş %75.8 (kötü %10: %130.2), en kötü ay %-49.2, artı ay 8/13, doğrulama artı olasılığı %93 · likidasyon 10
+  20 slot 5x: öğr %28.2 [23.9 … 31.3] düşüş %131.0 | DOĞR %9.5 [-0.2 … 16.1] düşüş %138.9 (kötü %10: %228.3), en kötü ay %-82.0, artı ay 7/13, doğrulama artı olasılığı %87 · likidasyon 40
+
+T04 · 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | iki yön
+   3 slot 1x: öğr %0.5 [-5.1 … 6.5] düşüş %107.5 | DOĞR %-2.5 [-10.6 … 4.4] düşüş %74.9 (kötü %10: %157.1), en kötü ay %-41.9, artı ay 7/13, doğrulama artı olasılığı %35 · likidasyon 9
+   3 slot 2x: öğr %-2.7 [-15.4 … 5.9] düşüş %260.4 | DOĞR %-6.2 [-18.9 … 7.3] düşüş %151.1 (kötü %10: %288.0), en kötü ay %-70.4, artı ay 6/13, doğrulama artı olasılığı %28 · likidasyon 36
+   3 slot 3x: öğr %-8.0 [-22.9 … 6.1] düşüş %404.8 | DOĞR %-11.7 [-28.4 … 6.4] düşüş %232.8 (kötü %10: %400.2), en kötü ay %-98.6, artı ay 6/13, doğrulama artı olasılığı %23 · likidasyon 71
+   3 slot 5x: öğr %-8.8 [-30.6 … 10.7] düşüş %554.6 | DOĞR %-21.4 [-43.5 … 5.8] düşüş %350.2 (kötü %10: %620.3), en kötü ay %-132.2, artı ay 5/13, doğrulama artı olasılığı %15 · likidasyon 127
+   5 slot 1x: öğr %1.2 [-2.3 … 5.1] düşüş %85.7 | DOĞR %-2.7 [-10.1 … 3.0] düşüş %73.5 (kötü %10: %142.9), en kötü ay %-31.7, artı ay 6/13, doğrulama artı olasılığı %26 · likidasyon 14
+   5 slot 2x: öğr %-3.2 [-9.8 … 1.9] düşüş %236.9 | DOĞR %-7.0 [-19.5 … 3.6] düşüş %153.3 (kötü %10: %266.4), en kötü ay %-57.5, artı ay 5/13, doğrulama artı olasılığı %18 · likidasyon 60
+   5 slot 3x: öğr %-7.1 [-17.5 … -0.4] düşüş %364.7 | DOĞR %-12.8 [-28.4 … -0.5] düşüş %223.1 (kötü %10: %399.7), en kötü ay %-76.9, artı ay 5/13, doğrulama artı olasılığı %10 · likidasyon 117
+   5 slot 5x: öğr %-8.4 [-22.3 … 2.2] düşüş %512.2 | DOĞR %-17.4 [-38.0 … 1.5] düşüş %330.3 (kötü %10: %525.6), en kötü ay %-106.2, artı ay 4/13, doğrulama artı olasılığı %12 · likidasyon 207
+  10 slot 1x: öğr %0.5 [-2.4 … 3.7] düşüş %73.9 | DOĞR %-2.4 [-6.6 … 1.4] düşüş %56.2 (kötü %10: %99.5), en kötü ay %-24.4, artı ay 6/13, doğrulama artı olasılığı %22 · likidasyon 28
+  10 slot 2x: öğr %-4.6 [-9.8 … 0.9] düşüş %202.0 | DOĞR %-6.2 [-12.3 … 0.7] düşüş %108.0 (kötü %10: %176.3), en kötü ay %-43.2, artı ay 5/13, doğrulama artı olasılığı %12 · likidasyon 119
+  10 slot 3x: öğr %-8.0 [-13.8 … -1.4] düşüş %313.6 | DOĞR %-10.7 [-20.3 … -3.0] düşüş %172.7 (kötü %10: %275.2), en kötü ay %-58.6, artı ay 5/13, doğrulama artı olasılığı %6 · likidasyon 229
+  10 slot 5x: öğr %-10.8 [-19.8 … -2.2] düşüş %458.7 | DOĞR %-18.8 [-31.4 … -4.1] düşüş %267.7 (kötü %10: %410.4), en kötü ay %-87.6, artı ay 4/13, doğrulama artı olasılığı %4 · likidasyon 416
+  20 slot 1x: öğr %0.5 [-1.1 … 1.8] düşüş %63.4 | DOĞR %-2.8 [-5.8 … 0.2] düşüş %49.9 (kötü %10: %82.4), en kötü ay %-19.5, artı ay 5/13, doğrulama artı olasılığı %13 · likidasyon 59
+  20 slot 2x: öğr %-3.7 [-6.6 … -1.0] düşüş %170.1 | DOĞR %-6.4 [-12.2 … -0.7] düşüş %95.1 (kötü %10: %167.7), en kötü ay %-33.5, artı ay 4/13, doğrulama artı olasılığı %8 · likidasyon 229
+  20 slot 3x: öğr %-7.1 [-11.2 … -3.5] düşüş %268.1 | DOĞR %-11.6 [-18.6 … -5.2] düşüş %164.7 (kötü %10: %247.0), en kötü ay %-48.2, artı ay 3/13, doğrulama artı olasılığı %1 · likidasyon 453
+  20 slot 5x: öğr %-9.9 [-16.4 … -4.9] düşüş %393.6 | DOĞR %-18.7 [-26.7 … -10.1] düşüş %260.6 (kötü %10: %365.7), en kötü ay %-70.9, artı ay 3/13, doğrulama artı olasılığı %1 · likidasyon 821
+
+T05 · 4h | E20 Lassron renk dönüşü | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %23.3 [16.7 … 29.3] düşüş %69.2 | DOĞR %5.0 [-1.5 … 10.5] düşüş %68.9 (kötü %10: %120.5), en kötü ay %-34.9, artı ay 7/13, doğrulama artı olasılığı %83 · likidasyon 0
+   3 slot 2x: öğr %46.6 [33.4 … 58.7] düşüş %138.5 | DOĞR %9.9 [-3.7 … 20.6] düşüş %137.8 (kötü %10: %240.9), en kötü ay %-70.1, artı ay 7/13, doğrulama artı olasılığı %82 · likidasyon 0
+   3 slot 3x: öğr %68.1 [49.7 … 87.1] düşüş %215.0 | DOĞR %14.0 [-4.6 … 31.0] düşüş %209.1 (kötü %10: %361.4), en kötü ay %-104.6, artı ay 7/13, doğrulama artı olasılığı %83 · likidasyon 1
+   3 slot 5x: öğr %109.5 [78.3 … 134.3] düşüş %360.3 | DOĞR %18.1 [-11.6 … 53.3] düşüş %344.1 (kötü %10: %593.7), en kötü ay %-169.7, artı ay 7/13, doğrulama artı olasılığı %79 · likidasyon 6
+   5 slot 1x: öğr %17.2 [13.0 … 20.7] düşüş %47.7 | DOĞR %4.7 [-0.6 … 10.8] düşüş %50.3 (kötü %10: %87.5), en kötü ay %-27.5, artı ay 7/13, doğrulama artı olasılığı %86 · likidasyon 0
+   5 slot 2x: öğr %34.3 [26.0 … 41.4] düşüş %95.3 | DOĞR %8.9 [-1.3 … 21.5] düşüş %100.5 (kötü %10: %171.2), en kötü ay %-55.0, artı ay 7/13, doğrulama artı olasılığı %84 · likidasyon 1
+   5 slot 3x: öğr %50.6 [38.0 … 59.9] düşüş %143.0 | DOĞR %12.9 [-3.2 … 32.3] düşüş %151.1 (kötü %10: %256.8), en kötü ay %-80.8, artı ay 7/13, doğrulama artı olasılığı %82 · likidasyon 3
+   5 slot 5x: öğr %79.2 [58.6 … 97.2] düşüş %250.1 | DOĞR %20.1 [-6.6 … 50.5] düşüş %254.8 (kötü %10: %444.1), en kötü ay %-132.8, artı ay 7/13, doğrulama artı olasılığı %82 · likidasyon 10
+  10 slot 1x: öğr %11.2 [9.1 … 14.0] düşüş %33.9 | DOĞR %4.1 [0.8 … 7.7] düşüş %47.6 (kötü %10: %75.7), en kötü ay %-21.8, artı ay 7/13, doğrulama artı olasılığı %96 · likidasyon 0
+  10 slot 2x: öğr %22.5 [18.2 … 28.0] düşüş %67.9 | DOĞR %8.2 [1.2 … 14.1] düşüş %93.4 (kötü %10: %148.2), en kötü ay %-43.5, artı ay 7/13, doğrulama artı olasılığı %92 · likidasyon 1
+  10 slot 3x: öğr %33.3 [26.8 … 41.9] düşüş %102.3 | DOĞR %11.6 [1.4 … 21.2] düşüş %134.6 (kötü %10: %219.9), en kötü ay %-63.4, artı ay 7/13, doğrulama artı olasılığı %95 · likidasyon 6
+  10 slot 5x: öğr %52.2 [41.3 … 66.2] düşüş %167.2 | DOĞR %18.2 [2.9 … 33.6] düşüş %228.3 (kötü %10: %363.3), en kötü ay %-104.9, artı ay 7/13, doğrulama artı olasılığı %93 · likidasyon 21
+  20 slot 1x: öğr %8.1 [6.5 … 9.3] düşüş %22.0 | DOĞR %4.1 [1.6 … 6.0] düşüş %31.2 (kötü %10: %50.0), en kötü ay %-17.5, artı ay 8/13, doğrulama artı olasılığı %99 · likidasyon 0
+  20 slot 2x: öğr %16.3 [12.9 … 18.7] düşüş %43.9 | DOĞR %7.8 [2.6 … 11.7] düşüş %62.0 (kötü %10: %96.3), en kötü ay %-35.0, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 2
+  20 slot 3x: öğr %24.0 [18.6 … 27.5] düşüş %65.9 | DOĞR %11.4 [4.6 … 17.8] düşüş %92.4 (kötü %10: %143.0), en kötü ay %-51.9, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 10
+  20 slot 5x: öğr %37.9 [29.0 … 44.0] düşüş %116.3 | DOĞR %17.3 [5.9 … 26.3] düşüş %151.2 (kötü %10: %235.4), en kötü ay %-83.4, artı ay 8/13, doğrulama artı olasılığı %99 · likidasyon 44
+
+T06 · 4h | E20 Lassron renk dönüşü | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %11.7 [7.3 … 16.0] düşüş %72.3 | DOĞR %-0.0 [-7.3 … 7.2] düşüş %87.8 (kötü %10: %157.8), en kötü ay %-36.7, artı ay 6/13, doğrulama artı olasılığı %49 · likidasyon 0
+   3 slot 2x: öğr %23.3 [14.6 … 31.9] düşüş %144.6 | DOĞR %-0.8 [-14.9 … 13.6] düşüş %175.5 (kötü %10: %315.7), en kötü ay %-73.1, artı ay 6/13, doğrulama artı olasılığı %47 · likidasyon 0
+   3 slot 3x: öğr %34.3 [22.2 … 46.8] düşüş %216.8 | DOĞR %-3.9 [-22.9 … 19.2] düşüş %275.5 (kötü %10: %475.6), en kötü ay %-109.7, artı ay 6/13, doğrulama artı olasılığı %45 · likidasyon 2
+   3 slot 5x: öğr %51.9 [31.8 … 73.1] düşüş %372.2 | DOĞR %-8.3 [-37.3 … 31.3] düşüş %478.4 (kötü %10: %841.9), en kötü ay %-184.3, artı ay 6/13, doğrulama artı olasılığı %39 · likidasyon 8
+   5 slot 1x: öğr %8.3 [4.7 … 11.5] düşüş %45.2 | DOĞR %1.2 [-3.1 … 6.9] düşüş %74.5 (kötü %10: %126.7), en kötü ay %-30.4, artı ay 6/13, doğrulama artı olasılığı %61 · likidasyon 0
+   5 slot 2x: öğr %16.7 [9.5 … 23.0] düşüş %90.4 | DOĞR %1.5 [-8.8 … 12.5] düşüş %150.0 (kötü %10: %250.3), en kötü ay %-60.5, artı ay 6/13, doğrulama artı olasılığı %54 · likidasyon 1
+   5 slot 3x: öğr %25.0 [14.5 … 34.6] düşüş %135.6 | DOĞR %0.8 [-13.0 … 17.6] düşüş %230.3 (kötü %10: %361.0), en kötü ay %-90.8, artı ay 6/13, doğrulama artı olasılığı %52 · likidasyon 3
+   5 slot 5x: öğr %37.6 [19.7 … 52.4] düşüş %243.0 | DOĞR %0.2 [-25.1 … 29.3] düşüş %410.9 (kötü %10: %632.1), en kötü ay %-154.9, artı ay 6/13, doğrulama artı olasılığı %50 · likidasyon 12
+  10 slot 1x: öğr %6.5 [4.2 … 8.6] düşüş %27.7 | DOĞR %1.8 [-1.8 … 5.5] düşüş %52.7 (kötü %10: %87.9), en kötü ay %-22.0, artı ay 7/13, doğrulama artı olasılığı %72 · likidasyon 0
+  10 slot 2x: öğr %13.0 [8.3 … 17.5] düşüş %55.5 | DOĞR %3.0 [-4.3 … 10.0] düşüş %105.3 (kötü %10: %175.0), en kötü ay %-44.0, artı ay 7/13, doğrulama artı olasılığı %70 · likidasyon 1
+  10 slot 3x: öğr %19.4 [12.7 … 25.8] düşüş %85.3 | DOĞR %3.5 [-6.5 … 15.0] düşüş %158.4 (kötü %10: %262.6), en kötü ay %-65.7, artı ay 6/13, doğrulama artı olasılığı %69 · likidasyon 6
+  10 slot 5x: öğr %29.8 [18.4 … 41.1] düşüş %146.2 | DOĞR %5.0 [-12.6 … 19.7] düşüş %303.5 (kötü %10: %458.2), en kötü ay %-113.2, artı ay 6/13, doğrulama artı olasılığı %60 · likidasyon 26
+  20 slot 1x: öğr %6.1 [4.8 … 7.2] düşüş %18.1 | DOĞR %0.5 [-1.6 … 2.6] düşüş %43.8 (kötü %10: %62.1), en kötü ay %-19.0, artı ay 6/13, doğrulama artı olasılığı %61 · likidasyon 0
+  20 slot 2x: öğr %12.2 [9.5 … 14.5] düşüş %36.2 | DOĞR %0.5 [-3.2 … 4.7] düşüş %84.4 (kötü %10: %120.8), en kötü ay %-37.9, artı ay 6/13, doğrulama artı olasılığı %60 · likidasyon 3
+  20 slot 3x: öğr %18.0 [14.2 … 21.3] düşüş %55.8 | DOĞR %0.5 [-5.2 … 6.9] düşüş %132.9 (kötü %10: %188.4), en kötü ay %-57.4, artı ay 6/13, doğrulama artı olasılığı %55 · likidasyon 12
+  20 slot 5x: öğr %27.3 [21.3 … 33.4] düşüş %101.6 | DOĞR %-1.0 [-11.0 … 9.5] düşüş %250.7 (kötü %10: %336.4), en kötü ay %-98.5, artı ay 5/13, doğrulama artı olasılığı %44 · likidasyon 47
+
+T07 · 4h | E13 Aroon kesişimi | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %7.2 [2.8 … 11.4] düşüş %85.3 | DOĞR %-3.7 [-10.5 … 3.4] düşüş %112.7 (kötü %10: %192.3), en kötü ay %-42.7, artı ay 6/13, doğrulama artı olasılığı %26 · likidasyon 0
+   3 slot 2x: öğr %14.4 [5.7 … 22.8] düşüş %170.6 | DOĞR %-7.3 [-20.9 … 6.7] düşüş %224.9 (kötü %10: %384.6), en kötü ay %-85.4, artı ay 6/13, doğrulama artı olasılığı %25 · likidasyon 0
+   3 slot 3x: öğr %21.6 [8.5 … 34.3] düşüş %255.9 | DOĞR %-11.7 [-32.1 … 9.8] düşüş %355.9 (kötü %10: %594.0), en kötü ay %-128.2, artı ay 6/13, doğrulama artı olasılığı %21 · likidasyon 2
+   3 slot 5x: öğr %34.9 [12.6 … 53.9] düşüş %430.3 | DOĞR %-24.6 [-59.4 … 11.7] düşüş %580.8 (kötü %10: %947.1), en kötü ay %-200.5, artı ay 6/13, doğrulama artı olasılığı %18 · likidasyon 8
+   5 slot 1x: öğr %5.6 [1.8 … 9.2] düşüş %67.1 | DOĞR %-3.6 [-8.7 … 1.3] düşüş %109.3 (kötü %10: %161.7), en kötü ay %-36.9, artı ay 5/13, doğrulama artı olasılığı %18 · likidasyon 0
+   5 slot 2x: öğr %11.2 [3.6 … 18.5] düşüş %134.2 | DOĞR %-7.2 [-17.1 … 2.7] düşüş %218.5 (kötü %10: %320.2), en kötü ay %-73.8, artı ay 5/13, doğrulama artı olasılığı %19 · likidasyon 0
+   5 slot 3x: öğr %16.3 [5.6 … 27.1] düşüş %201.3 | DOĞR %-12.6 [-27.5 … 3.1] düşüş %344.1 (kötü %10: %505.1), en kötü ay %-111.3, artı ay 5/13, doğrulama artı olasılığı %16 · likidasyon 3
+   5 slot 5x: öğr %26.0 [8.7 … 45.8] düşüş %335.5 | DOĞR %-21.3 [-45.7 … 2.6] düşüş %549.2 (kötü %10: %805.0), en kötü ay %-169.9, artı ay 5/13, doğrulama artı olasılığı %12 · likidasyon 14
+  10 slot 1x: öğr %4.4 [2.5 … 6.5] düşüş %44.4 | DOĞR %-2.8 [-5.9 … 0.5] düşüş %86.0 (kötü %10: %127.3), en kötü ay %-28.0, artı ay 5/13, doğrulama artı olasılığı %15 · likidasyon 0
+  10 slot 2x: öğr %8.9 [5.1 … 12.9] düşüş %88.7 | DOĞR %-5.9 [-12.3 … 1.0] düşüş %170.8 (kötü %10: %246.9), en kötü ay %-55.0, artı ay 5/13, doğrulama artı olasılığı %14 · likidasyon 1
+  10 slot 3x: öğr %13.5 [7.7 … 19.2] düşüş %133.1 | DOĞR %-10.5 [-20.3 … -0.1] düşüş %289.4 (kötü %10: %387.0), en kötü ay %-84.8, artı ay 5/13, doğrulama artı olasılığı %10 · likidasyon 6
+  10 slot 5x: öğr %21.6 [12.9 … 31.5] düşüş %221.8 | DOĞR %-19.8 [-34.6 … -1.7] düşüş %460.0 (kötü %10: %617.7), en kötü ay %-132.5, artı ay 5/13, doğrulama artı olasılığı %8 · likidasyon 27
+  20 slot 1x: öğr %5.2 [3.9 … 6.2] düşüş %31.5 | DOĞR %-2.5 [-4.5 … -0.4] düşüş %73.7 (kötü %10: %99.5), en kötü ay %-22.7, artı ay 5/13, doğrulama artı olasılığı %7 · likidasyon 0
+  20 slot 2x: öğr %10.4 [7.9 … 12.5] düşüş %63.0 | DOĞR %-5.0 [-8.9 … -0.5] düşüş %147.4 (kötü %10: %197.8), en kötü ay %-45.0, artı ay 5/13, doğrulama artı olasılığı %6 · likidasyon 1
+  20 slot 3x: öğr %15.4 [11.5 … 18.7] düşüş %94.5 | DOĞR %-9.0 [-14.7 … -2.2] düşüş %236.0 (kötü %10: %307.5), en kötü ay %-67.5, artı ay 5/13, doğrulama artı olasılığı %5 · likidasyon 12
+  20 slot 5x: öğr %25.5 [18.7 … 30.6] düşüş %155.6 | DOĞR %-17.4 [-27.7 … -7.0] düşüş %377.9 (kötü %10: %497.3), en kötü ay %-108.0, artı ay 5/13, doğrulama artı olasılığı %3 · likidasyon 53
+
+T08 · 4h | E17 ROC 24 sıfır | F7 Choppiness < 50 | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %7.6 [3.4 … 11.4] düşüş %49.6 | DOĞR %2.2 [-4.7 … 8.8] düşüş %71.4 (kötü %10: %142.3), en kötü ay %-34.9, artı ay 7/13, doğrulama artı olasılığı %65 · likidasyon 0
+   3 slot 2x: öğr %15.5 [6.7 … 22.8] düşüş %97.1 | DOĞR %4.7 [-10.0 … 17.8] düşüş %139.0 (kötü %10: %274.8), en kötü ay %-68.9, artı ay 7/13, doğrulama artı olasılığı %65 · likidasyon 1
+   3 slot 3x: öğr %22.8 [10.3 … 33.1] düşüş %143.3 | DOĞR %4.1 [-14.9 … 23.3] düşüş %219.5 (kötü %10: %412.0), en kötü ay %-101.1, artı ay 7/13, doğrulama artı olasılığı %64 · likidasyon 2
+   3 slot 5x: öğr %37.8 [16.3 … 53.3] düşüş %249.9 | DOĞR %9.0 [-25.2 … 34.3] düşüş %343.6 (kötü %10: %681.8), en kötü ay %-166.6, artı ay 7/13, doğrulama artı olasılığı %62 · likidasyon 9
+   5 slot 1x: öğr %6.2 [2.8 … 9.6] düşüş %40.3 | DOĞR %1.7 [-3.3 … 6.8] düşüş %66.3 (kötü %10: %117.5), en kötü ay %-28.9, artı ay 6/13, doğrulama artı olasılığı %62 · likidasyon 0
+   5 slot 2x: öğr %12.5 [5.6 … 19.3] düşüş %78.1 | DOĞR %3.3 [-6.4 … 14.5] düşüş %129.5 (kötü %10: %220.6), en kötü ay %-56.5, artı ay 7/13, doğrulama artı olasılığı %64 · likidasyon 1
+   5 slot 3x: öğr %18.2 [6.6 … 28.7] düşüş %117.4 | DOĞR %2.1 [-9.9 … 20.4] düşüş %202.6 (kötü %10: %329.5), en kötü ay %-81.6, artı ay 6/13, doğrulama artı olasılığı %59 · likidasyon 4
+   5 slot 5x: öğr %30.5 [13.0 … 46.8] düşüş %204.6 | DOĞR %2.9 [-15.6 … 35.1] düşüş %316.7 (kötü %10: %523.3), en kötü ay %-135.2, artı ay 6/13, doğrulama artı olasılığı %58 · likidasyon 14
+  10 slot 1x: öğr %7.2 [4.7 … 8.5] düşüş %23.0 | DOĞR %0.3 [-3.6 … 3.9] düşüş %58.7 (kötü %10: %97.8), en kötü ay %-23.1, artı ay 6/13, doğrulama artı olasılığı %55 · likidasyon 1
+  10 slot 2x: öğr %14.3 [9.8 … 17.0] düşüş %43.4 | DOĞR %1.3 [-7.4 … 8.1] düşüş %111.2 (kötü %10: %185.6), en kötü ay %-43.3, artı ay 6/13, doğrulama artı olasılığı %55 · likidasyon 2
+  10 slot 3x: öğr %20.7 [14.2 … 25.4] düşüş %66.7 | DOĞR %0.1 [-11.8 … 11.1] düşüş %162.5 (kötü %10: %273.3), en kötü ay %-65.3, artı ay 6/13, doğrulama artı olasılığı %51 · likidasyon 7
+  10 slot 5x: öğr %33.3 [22.0 … 39.7] düşüş %115.9 | DOĞR %0.3 [-20.1 … 16.8] düşüş %262.7 (kötü %10: %448.2), en kötü ay %-103.7, artı ay 6/13, doğrulama artı olasılığı %50 · likidasyon 29
+  20 slot 1x: öğr %5.7 [4.8 … 6.7] düşüş %19.9 | DOĞR %-0.6 [-2.9 … 1.5] düşüş %45.8 (kötü %10: %69.6), en kötü ay %-16.5, artı ay 6/13, doğrulama artı olasılığı %38 · likidasyon 1
+  20 slot 2x: öğr %11.5 [9.6 … 13.7] düşüş %41.0 | DOĞR %-0.8 [-5.4 … 3.6] düşüş %87.4 (kötü %10: %133.6), en kötü ay %-31.5, artı ay 6/13, doğrulama artı olasılığı %41 · likidasyon 4
+  20 slot 3x: öğr %16.7 [13.5 … 19.9] düşüş %62.2 | DOĞR %-2.6 [-9.3 … 3.5] düşüş %132.9 (kötü %10: %203.0), en kötü ay %-45.9, artı ay 6/13, doğrulama artı olasılığı %34 · likidasyon 14
+  20 slot 5x: öğr %26.9 [21.5 … 32.4] düşüş %107.8 | DOĞR %-4.6 [-14.5 … 6.7] düşüş %212.8 (kötü %10: %312.2), en kötü ay %-72.6, artı ay 6/13, doğrulama artı olasılığı %32 · likidasyon 57
+
+T09 · 4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %9.0 [5.7 … 12.8] düşüş %73.9 | DOĞR %7.7 [0.5 … 13.8] düşüş %61.7 (kötü %10: %111.8), en kötü ay %-33.9, artı ay 8/13, doğrulama artı olasılığı %91 · likidasyon 0
+   3 slot 2x: öğr %18.0 [11.4 … 25.5] düşüş %147.8 | DOĞR %14.3 [0.5 … 26.6] düşüş %120.1 (kötü %10: %223.5), en kötü ay %-67.7, artı ay 8/13, doğrulama artı olasılığı %92 · likidasyon 1
+   3 slot 3x: öğr %27.0 [17.0 … 38.3] düşüş %221.8 | DOĞR %20.7 [1.4 … 41.4] düşüş %172.4 (kötü %10: %342.6), en kötü ay %-101.6, artı ay 8/13, doğrulama artı olasılığı %90 · likidasyon 1
+   3 slot 5x: öğr %45.3 [28.0 … 64.1] düşüş %369.6 | DOĞR %33.2 [-3.4 … 64.6] düşüş %297.3 (kötü %10: %535.4), en kötü ay %-166.7, artı ay 8/13, doğrulama artı olasılığı %89 · likidasyon 5
+   5 slot 1x: öğr %5.6 [3.2 … 8.7] düşüş %58.4 | DOĞR %7.9 [3.8 … 13.6] düşüş %51.8 (kötü %10: %89.4), en kötü ay %-27.9, artı ay 8/13, doğrulama artı olasılığı %95 · likidasyon 0
+   5 slot 2x: öğr %11.3 [6.4 … 17.4] düşüş %116.8 | DOĞR %15.0 [5.9 … 25.9] düşüş %103.6 (kötü %10: %169.3), en kötü ay %-55.4, artı ay 8/13, doğrulama artı olasılığı %95 · likidasyon 1
+   5 slot 3x: öğr %16.3 [9.6 … 26.2] düşüş %175.2 | DOĞR %23.0 [9.2 … 38.8] düşüş %152.1 (kötü %10: %253.9), en kötü ay %-83.1, artı ay 8/13, doğrulama artı olasılığı %95 · likidasyon 3
+   5 slot 5x: öğr %27.2 [16.3 … 42.6] düşüş %291.9 | DOĞR %35.8 [15.3 … 61.6] düşüş %251.4 (kötü %10: %397.8), en kötü ay %-138.6, artı ay 8/13, doğrulama artı olasılığı %94 · likidasyon 8
+  10 slot 1x: öğr %3.2 [1.4 … 5.0] düşüş %45.2 | DOĞR %8.6 [4.9 … 11.9] düşüş %33.1 (kötü %10: %55.5), en kötü ay %-22.6, artı ay 9/13, doğrulama artı olasılığı %99 · likidasyon 0
+  10 slot 2x: öğr %6.5 [2.7 … 10.0] düşüş %90.4 | DOĞR %16.6 [9.3 … 22.9] düşüş %63.2 (kötü %10: %109.5), en kötü ay %-45.2, artı ay 9/13, doğrulama artı olasılığı %99 · likidasyon 2
+  10 slot 3x: öğr %9.9 [3.6 … 15.0] düşüş %137.8 | DOĞR %24.0 [13.5 … 33.7] düşüş %94.6 (kötü %10: %159.7), en kötü ay %-67.7, artı ay 8/13, doğrulama artı olasılığı %99 · likidasyon 5
+  10 slot 5x: öğr %16.2 [6.3 … 23.9] düşüş %228.7 | DOĞR %39.4 [21.2 … 53.5] düşüş %151.7 (kötü %10: %255.0), en kötü ay %-110.2, artı ay 9/13, doğrulama artı olasılığı %99 · likidasyon 18
+  20 slot 1x: öğr %2.2 [1.4 … 3.1] düşüş %35.9 | DOĞR %7.2 [5.1 … 8.9] düşüş %22.5 (kötü %10: %32.0), en kötü ay %-18.5, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 0
+  20 slot 2x: öğr %4.5 [2.8 … 6.3] düşüş %71.8 | DOĞR %13.7 [10.1 … 17.0] düşüş %44.8 (kötü %10: %63.9), en kötü ay %-37.1, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 3
+  20 slot 3x: öğr %6.7 [4.1 … 9.4] düşüş %108.4 | DOĞR %20.7 [14.5 … 25.5] düşüş %67.0 (kötü %10: %93.0), en kötü ay %-55.6, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 9
+  20 slot 5x: öğr %10.7 [6.2 … 14.6] düşüş %183.3 | DOĞR %32.9 [23.9 … 41.5] düşüş %103.9 (kötü %10: %148.3), en kötü ay %-91.3, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 34
+
+T10 · 4h | M01 RSI 30/70 dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long
+   3 slot 1x: öğr %-7.4 [-9.6 … -4.7] düşüş %206.9 | DOĞR %-8.4 [-14.4 … -2.3] düşüş %177.2 (kötü %10: %239.5), en kötü ay %-105.9, artı ay 6/13, doğrulama artı olasılığı %4 · likidasyon 0
+   3 slot 2x: öğr %-14.7 [-18.9 … -9.3] düşüş %407.3 | DOĞR %-17.8 [-30.3 … -8.1] düşüş %351.8 (kötü %10: %492.7), en kötü ay %-211.8, artı ay 6/13, doğrulama artı olasılığı %1 · likidasyon 2
+   3 slot 3x: öğr %-21.9 [-27.7 … -14.1] düşüş %603.2 | DOĞR %-25.1 [-43.0 … -9.4] düşüş %509.8 (kötü %10: %727.7), en kötü ay %-318.7, artı ay 6/13, doğrulama artı olasılığı %3 · likidasyon 7
+   3 slot 5x: öğr %-43.2 [-51.9 … -29.7] düşüş %1169.5 | DOĞR %-42.8 [-76.2 … -20.2] düşüş %902.9 (kötü %10: %1266.6), en kötü ay %-500.2, artı ay 6/13, doğrulama artı olasılığı %3 · likidasyon 42
+   5 slot 1x: öğr %-4.5 [-5.7 … -3.0] düşüş %142.3 | DOĞR %-6.8 [-10.1 … -2.7] düşüş %133.4 (kötü %10: %173.9), en kötü ay %-89.5, artı ay 6/13, doğrulama artı olasılığı %1 · likidasyon 0
+   5 slot 2x: öğr %-8.7 [-11.2 … -5.8] düşüş %280.8 | DOĞR %-14.5 [-21.2 … -6.1] düşüş %270.0 (kötü %10: %360.2), en kötü ay %-179.0, artı ay 6/13, doğrulama artı olasılığı %1 · likidasyon 3
+   5 slot 3x: öğr %-13.6 [-17.5 … -9.8] düşüş %428.2 | DOĞR %-20.8 [-29.8 … -8.6] düşüş %383.4 (kötü %10: %522.1), en kötü ay %-270.2, artı ay 6/13, doğrulama artı olasılığı %0 · likidasyon 12
+   5 slot 5x: öğr %-26.3 [-32.2 … -19.3] düşüş %793.9 | DOĞR %-34.4 [-49.7 … -17.2] düşüş %691.0 (kötü %10: %861.0), en kötü ay %-413.1, artı ay 6/13, doğrulama artı olasılığı %0 · likidasyon 57
+  10 slot 1x: öğr %-2.0 [-3.0 … -1.2] düşüş %91.8 | DOĞR %-3.1 [-4.8 … -0.9] düşüş %98.4 (kötü %10: %107.6), en kötü ay %-71.3, artı ay 8/13, doğrulama artı olasılığı %7 · likidasyon 0
+  10 slot 2x: öğr %-4.0 [-5.9 … -2.4] düşüş %183.2 | DOĞR %-6.6 [-10.2 … -2.2] düşüş %196.8 (kötü %10: %215.2), en kötü ay %-142.7, artı ay 7/13, doğrulama artı olasılığı %5 · likidasyon 3
+  10 slot 3x: öğr %-6.6 [-9.4 … -4.1] düşüş %279.4 | DOĞR %-10.2 [-15.5 … -3.6] düşüş %292.8 (kötü %10: %320.4), en kötü ay %-214.9, artı ay 7/13, doğrulama artı olasılığı %5 · likidasyon 17
+  10 slot 5x: öğr %-12.9 [-17.7 … -8.5] düşüş %514.7 | DOĞR %-18.6 [-26.6 … -7.2] düşüş %507.8 (kötü %10: %564.8), en kötü ay %-361.1, artı ay 7/13, doğrulama artı olasılığı %3 · likidasyon 87
+  20 slot 1x: öğr %-0.5 [-1.0 … -0.1] düşüş %41.8 | DOĞR %-1.6 [-2.5 … -0.9] düşüş %62.3 (kötü %10: %65.7), en kötü ay %-43.7, artı ay 8/13, doğrulama artı olasılığı %0 · likidasyon 0
+  20 slot 2x: öğr %-1.0 [-1.9 … -0.0] düşüş %82.6 | DOĞR %-3.3 [-5.1 … -1.7] düşüş %124.5 (kötü %10: %131.4), en kötü ay %-87.5, artı ay 8/13, doğrulama artı olasılığı %0 · likidasyon 6
+  20 slot 3x: öğr %-1.7 [-3.2 … -0.3] düşüş %129.3 | DOĞR %-4.4 [-6.9 … -2.0] düşüş %185.6 (kötü %10: %195.9), en kötü ay %-131.7, artı ay 8/13, doğrulama artı olasılığı %0 · likidasyon 24
+  20 slot 5x: öğr %-4.6 [-6.8 … -2.4] düşüş %252.4 | DOĞR %-8.6 [-12.5 … -4.8] düşüş %315.4 (kötü %10: %332.8), en kötü ay %-218.5, artı ay 8/13, doğrulama artı olasılığı %0 · likidasyon 119
+
+T11 · 4h | M03 Bollinger geri dönüşü | F1 EMA200 yönünde | X1 ters sinyal | iki yön
+   3 slot 1x: öğr %3.4 [-2.2 … 10.1] düşüş %80.1 | DOĞR %-5.0 [-13.0 … 2.2] düşüş %104.9 (kötü %10: %181.0), en kötü ay %-43.9, artı ay 6/13, doğrulama artı olasılığı %21 · likidasyon 7
+   3 slot 2x: öğr %2.6 [-7.3 … 17.7] düşüş %194.7 | DOĞR %-10.9 [-21.1 … 3.5] düşüş %186.4 (kötü %10: %302.2), en kötü ay %-65.0, artı ay 5/13, doğrulama artı olasılığı %19 · likidasyon 28
+   3 slot 3x: öğr %-2.9 [-17.3 … 20.7] düşüş %356.0 | DOĞR %-17.0 [-30.6 … 1.1] düşüş %267.5 (kötü %10: %425.9), en kötü ay %-89.3, artı ay 5/13, doğrulama artı olasılığı %11 · likidasyon 60
+   3 slot 5x: öğr %-4.9 [-24.8 … 42.8] düşüş %476.6 | DOĞR %-24.1 [-49.3 … 0.2] düşüş %384.2 (kötü %10: %660.0), en kötü ay %-132.3, artı ay 4/13, doğrulama artı olasılığı %11 · likidasyon 117
+   5 slot 1x: öğr %2.9 [-1.0 … 8.5] düşüş %68.9 | DOĞR %-5.9 [-10.9 … 0.7] düşüş %100.5 (kötü %10: %143.0), en kötü ay %-36.6, artı ay 5/13, doğrulama artı olasılığı %12 · likidasyon 12
+   5 slot 2x: öğr %2.4 [-6.7 … 12.6] düşüş %167.8 | DOĞR %-10.4 [-19.4 … -0.9] düşüş %173.4 (kötü %10: %270.3), en kötü ay %-58.6, artı ay 4/13, doğrulama artı olasılığı %9 · likidasyon 48
+   5 slot 3x: öğr %-1.4 [-13.6 … 14.0] düşüş %281.9 | DOĞR %-17.2 [-29.9 … -3.9] düşüş %253.1 (kötü %10: %397.0), en kötü ay %-78.0, artı ay 4/13, doğrulama artı olasılığı %6 · likidasyon 100
+   5 slot 5x: öğr %-2.3 [-20.4 … 22.3] düşüş %404.8 | DOĞR %-27.7 [-43.9 … -8.2] düşüş %399.3 (kötü %10: %586.5), en kötü ay %-108.8, artı ay 4/13, doğrulama artı olasılığı %3 · likidasyon 197
+  10 slot 1x: öğr %1.4 [-1.2 … 4.5] düşüş %68.9 | DOĞR %-5.9 [-9.1 … -1.4] düşüş %85.4 (kötü %10: %125.7), en kötü ay %-27.2, artı ay 4/13, doğrulama artı olasılığı %3 · likidasyon 25
+  10 slot 2x: öğr %-1.4 [-5.7 … 5.0] düşüş %193.8 | DOĞR %-9.7 [-16.1 … -4.7] düşüş %141.2 (kötü %10: %215.5), en kötü ay %-44.1, artı ay 4/13, doğrulama artı olasılığı %3 · likidasyon 99
+  10 slot 3x: öğr %-4.1 [-10.7 … 4.0] düşüş %282.6 | DOĞR %-16.6 [-25.6 … -10.8] düşüş %230.3 (kötü %10: %335.4), en kötü ay %-59.4, artı ay 3/13, doğrulama artı olasılığı %1 · likidasyon 199
+  10 slot 5x: öğr %-7.7 [-20.1 … 6.2] düşüş %381.1 | DOĞR %-27.0 [-39.0 … -15.5] düşüş %370.7 (kötü %10: %507.7), en kötü ay %-89.9, artı ay 3/13, doğrulama artı olasılığı %1 · likidasyon 391
+  20 slot 1x: öğr %2.3 [0.9 … 3.6] düşüş %59.2 | DOĞR %-5.5 [-8.1 … -3.0] düşüş %81.1 (kötü %10: %106.5), en kötü ay %-21.1, artı ay 3/13, doğrulama artı olasılığı %0 · likidasyon 52
+  20 slot 2x: öğr %1.2 [-1.9 … 3.8] düşüş %134.8 | DOĞR %-9.5 [-12.7 … -6.0] düşüş %131.4 (kötü %10: %171.6), en kötü ay %-38.0, artı ay 4/13, doğrulama artı olasılığı %0 · likidasyon 188
+  20 slot 3x: öğr %-2.3 [-6.9 … 1.4] düşüş %225.6 | DOĞR %-16.0 [-22.6 … -10.9] düşüş %212.3 (kötü %10: %293.2), en kötü ay %-51.1, artı ay 3/13, doğrulama artı olasılığı %0 · likidasyon 396
+  20 slot 5x: öğr %-6.2 [-12.0 … 1.0] düşüş %300.3 | DOĞR %-24.0 [-32.8 … -16.7] düşüş %315.9 (kötü %10: %426.5), en kötü ay %-71.2, artı ay 3/13, doğrulama artı olasılığı %0 · likidasyon 772
+
+T12 · 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X3 ATR hedef 2 / stop 2 | sadece long
+   3 slot 1x: öğr %-13.0 [-15.4 … -9.4] düşüş %322.8 | DOĞR %-1.5 [-9.2 … 4.1] düşüş %93.3 (kötü %10: %138.6), en kötü ay %-46.2, artı ay 5/13, doğrulama artı olasılığı %33 · likidasyon 0
+   3 slot 2x: öğr %-25.3 [-30.5 … -19.2] düşüş %641.9 | DOĞR %-14.1 [-25.0 … -2.4] düşüş %211.5 (kötü %10: %324.7), en kötü ay %-91.0, artı ay 5/13, doğrulama artı olasılığı %8 · likidasyon 6
+   3 slot 3x: öğr %-35.0 [-42.7 … -25.9] düşüş %889.8 | DOĞR %-31.0 [-48.3 … -14.6] düşüş %410.2 (kötü %10: %628.4), en kötü ay %-144.6, artı ay 5/13, doğrulama artı olasılığı %1 · likidasyon 13
+   3 slot 5x: öğr %-53.0 [-66.0 … -41.0] düşüş %1354.3 | DOĞR %-50.2 [-70.0 … -20.4] düşüş %662.6 (kötü %10: %915.7), en kötü ay %-231.5, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 38
+   5 slot 1x: öğr %-9.1 [-10.8 … -7.6] düşüş %236.2 | DOĞR %-2.5 [-6.7 … 1.3] düşüş %76.4 (kötü %10: %102.2), en kötü ay %-44.4, artı ay 5/13, doğrulama artı olasılığı %19 · likidasyon 0
+   5 slot 2x: öğr %-17.9 [-21.3 … -14.8] düşüş %466.1 | DOĞR %-12.7 [-19.6 … -4.9] düşüş %178.9 (kötü %10: %259.0), en kötü ay %-88.7, artı ay 5/13, doğrulama artı olasılığı %2 · likidasyon 9
+   5 slot 3x: öğr %-24.2 [-29.6 … -20.1] düşüş %634.6 | DOĞR %-25.6 [-36.6 … -15.6] düşüş %335.1 (kötü %10: %482.3), en kötü ay %-136.7, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 18
+   5 slot 5x: öğr %-37.4 [-46.9 … -30.3] düşüş %991.5 | DOĞR %-40.9 [-58.9 … -26.6] düşüş %540.1 (kötü %10: %766.1), en kötü ay %-218.0, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 56
+  10 slot 1x: öğr %-5.6 [-6.5 … -4.4] düşüş %159.0 | DOĞR %-0.7 [-3.2 … 1.8] düşüş %54.5 (kötü %10: %67.8), en kötü ay %-28.9, artı ay 6/13, doğrulama artı olasılığı %34 · likidasyon 1
+  10 slot 2x: öğr %-10.7 [-12.5 … -8.4] düşüş %307.9 | DOĞR %-6.4 [-11.4 … -1.0] düşüş %119.2 (kötü %10: %152.9), en kötü ay %-58.1, artı ay 5/13, doğrulama artı olasılığı %5 · likidasyon 13
+  10 slot 3x: öğr %-15.1 [-17.8 … -11.4] düşüş %432.7 | DOĞR %-16.0 [-21.9 … -10.1] düşüş %226.3 (kötü %10: %287.3), en kötü ay %-89.1, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 31
+  10 slot 5x: öğr %-25.1 [-29.5 … -20.0] düşüş %723.6 | DOĞR %-24.8 [-33.5 … -14.8] düşüş %346.1 (kötü %10: %445.8), en kötü ay %-149.0, artı ay 6/13, doğrulama artı olasılığı %0 · likidasyon 93
+  20 slot 1x: öğr %-2.3 [-2.8 … -1.8] düşüş %93.5 | DOĞR %-0.5 [-1.5 … 0.6] düşüş %43.0 (kötü %10: %52.1), en kötü ay %-18.7, artı ay 6/13, doğrulama artı olasılığı %31 · likidasyon 2
+  20 slot 2x: öğr %-4.4 [-5.4 … -3.3] düşüş %183.8 | DOĞR %-4.0 [-6.3 … -2.1] düşüş %90.6 (kötü %10: %107.7), en kötü ay %-37.3, artı ay 5/13, doğrulama artı olasılığı %1 · likidasyon 20
+  20 slot 3x: öğr %-5.8 [-7.2 … -4.2] düşüş %262.2 | DOĞR %-11.0 [-14.1 … -8.4] düşüş %180.1 (kötü %10: %214.8), en kötü ay %-58.3, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 45
+  20 slot 5x: öğr %-11.1 [-13.5 … -8.6] düşüş %454.7 | DOĞR %-16.6 [-22.4 … -13.2] düşüş %262.7 (kötü %10: %314.9), en kötü ay %-97.3, artı ay 6/13, doğrulama artı olasılığı %0 · likidasyon 140
+
+T13 · 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön
+   3 slot 1x: öğr %21.8 [18.5 … 26.1] düşüş %40.3 | DOĞR %16.8 [8.6 … 24.5] düşüş %40.6 (kötü %10: %69.9), en kötü ay %-27.5, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 0
+   3 slot 2x: öğr %43.3 [36.8 … 52.3] düşüş %80.5 | DOĞR %32.1 [18.9 … 47.8] düşüş %76.7 (kötü %10: %138.6), en kötü ay %-51.1, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 1
+   3 slot 3x: öğr %63.9 [53.3 … 78.3] düşüş %120.8 | DOĞR %47.3 [29.7 … 71.0] düşüş %117.6 (kötü %10: %207.7), en kötü ay %-76.6, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 2
+   3 slot 5x: öğr %103.2 [84.6 … 128.6] düşüş %201.3 | DOĞR %77.6 [40.3 … 113.3] düşüş %196.0 (kötü %10: %358.6), en kötü ay %-121.2, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 13
+   5 slot 1x: öğr %18.4 [15.3 … 21.2] düşüş %30.3 | DOĞR %16.1 [11.4 … 21.0] düşüş %23.9 (kötü %10: %53.5), en kötü ay %-18.3, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 0
+   5 slot 2x: öğr %36.7 [30.6 … 42.1] düşüş %60.5 | DOĞR %31.5 [22.2 … 41.1] düşüş %46.6 (kötü %10: %92.2), en kötü ay %-33.2, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 1
+   5 slot 3x: öğr %54.2 [43.7 … 62.7] düşüş %90.8 | DOĞR %48.2 [31.0 … 62.1] düşüş %71.9 (kötü %10: %149.6), en kötü ay %-49.3, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 4
+   5 slot 5x: öğr %87.3 [69.4 … 99.9] düşüş %147.9 | DOĞR %76.6 [48.7 … 103.1] düşüş %114.8 (kötü %10: %248.6), en kötü ay %-79.1, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 22
+  10 slot 1x: öğr %12.8 [11.0 … 14.9] düşüş %19.8 | DOĞR %12.0 [8.4 … 15.0] düşüş %20.1 (kötü %10: %37.1), en kötü ay %-14.7, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 1
+  10 slot 2x: öğr %25.6 [22.3 … 30.0] düşüş %39.7 | DOĞR %23.7 [16.7 … 30.0] düşüş %38.0 (kötü %10: %65.2), en kötü ay %-28.1, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 3
+  10 slot 3x: öğr %37.6 [32.7 … 44.0] düşüş %60.0 | DOĞR %35.2 [24.9 … 45.4] düşüş %56.8 (kötü %10: %100.8), en kötü ay %-42.0, artı ay 10/13, doğrulama artı olasılığı %100 · likidasyon 8
+  10 slot 5x: öğr %59.1 [49.5 … 70.6] düşüş %99.4 | DOĞR %55.9 [42.2 … 72.2] düşüş %90.9 (kötü %10: %169.3), en kötü ay %-66.5, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 43
+  20 slot 1x: öğr %9.0 [8.2 … 10.0] düşüş %14.7 | DOĞR %9.4 [7.1 … 11.4] düşüş %15.3 (kötü %10: %22.3), en kötü ay %-10.6, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 2
+  20 slot 2x: öğr %17.9 [16.1 … 20.1] düşüş %29.3 | DOĞR %18.9 [14.6 … 22.6] düşüş %26.3 (kötü %10: %42.8), en kötü ay %-20.4, artı ay 10/13, doğrulama artı olasılığı %100 · likidasyon 6
+  20 slot 3x: öğr %26.2 [23.5 … 29.1] düşüş %45.4 | DOĞR %28.1 [21.9 … 33.2] düşüş %38.5 (kötü %10: %63.0), en kötü ay %-29.9, artı ay 10/13, doğrulama artı olasılığı %100 · likidasyon 16
+  20 slot 5x: öğr %39.6 [35.7 … 44.6] düşüş %77.1 | DOĞR %44.5 [33.7 … 53.9] düşüş %65.4 (kötü %10: %98.1), en kötü ay %-49.4, artı ay 10/13, doğrulama artı olasılığı %100 · likidasyon 81
+
+T14 · 4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %7.8 [3.8 … 11.5] düşüş %61.5 | DOĞR %10.6 [4.6 … 17.6] düşüş %62.5 (kötü %10: %101.9), en kötü ay %-29.2, artı ay 7/13, doğrulama artı olasılığı %97 · likidasyon 0
+   3 slot 2x: öğr %15.5 [7.6 … 22.9] düşüş %122.3 | DOĞR %21.6 [9.3 … 35.1] düşüş %125.1 (kötü %10: %197.3), en kötü ay %-58.3, artı ay 7/13, doğrulama artı olasılığı %97 · likidasyon 1
+   3 slot 3x: öğr %22.2 [10.3 … 32.0] düşüş %189.5 | DOĞR %33.6 [13.9 … 53.4] düşüş %186.6 (kötü %10: %291.5), en kötü ay %-86.5, artı ay 7/13, doğrulama artı olasılığı %97 · likidasyon 1
+   3 slot 5x: öğr %36.4 [16.6 … 52.2] düşüş %315.9 | DOĞR %54.8 [24.4 … 92.0] düşüş %301.5 (kötü %10: %469.2), en kötü ay %-145.6, artı ay 7/13, doğrulama artı olasılığı %96 · likidasyon 8
+   5 slot 1x: öğr %6.4 [3.1 … 9.0] düşüş %54.7 | DOĞR %10.5 [5.3 … 15.8] düşüş %47.5 (kötü %10: %89.6), en kötü ay %-25.1, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 0
+   5 slot 2x: öğr %12.9 [6.3 … 18.2] düşüş %108.6 | DOĞR %20.4 [10.5 … 32.3] düşüş %92.3 (kötü %10: %179.2), en kötü ay %-49.3, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 1
+   5 slot 3x: öğr %18.5 [9.2 … 27.7] düşüş %160.9 | DOĞR %31.5 [16.4 … 47.5] düşüş %131.9 (kötü %10: %260.1), en kötü ay %-73.5, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 3
+   5 slot 5x: öğr %30.2 [12.8 … 43.8] düşüş %263.5 | DOĞR %52.1 [26.0 … 79.7] düşüş %219.3 (kötü %10: %415.7), en kötü ay %-119.6, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 12
+  10 slot 1x: öğr %4.9 [3.3 … 6.5] düşüş %40.3 | DOĞR %8.9 [6.1 … 11.2] düşüş %27.2 (kötü %10: %52.2), en kötü ay %-15.9, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 0
+  10 slot 2x: öğr %9.9 [6.7 … 13.0] düşüş %80.6 | DOĞR %17.7 [11.9 … 22.3] düşüş %54.1 (kötü %10: %97.5), en kötü ay %-32.9, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 2
+  10 slot 3x: öğr %14.6 [9.4 … 18.8] düşüş %124.5 | DOĞR %26.9 [18.9 … 33.8] düşüş %81.2 (kötü %10: %142.0), en kötü ay %-47.0, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 5
+  10 slot 5x: öğr %23.4 [15.4 … 30.4] düşüş %206.7 | DOĞR %45.1 [32.2 … 55.8] düşüş %133.6 (kötü %10: %240.5), en kötü ay %-75.0, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 22
+  20 slot 1x: öğr %3.6 [2.8 … 4.4] düşüş %40.4 | DOĞR %5.2 [3.6 … 7.5] düşüş %26.0 (kötü %10: %40.9), en kötü ay %-13.0, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 0
+  20 slot 2x: öğr %7.3 [5.5 … 8.7] düşüş %80.3 | DOĞR %10.4 [7.2 … 15.1] düşüş %49.0 (kötü %10: %77.7), en kötü ay %-26.2, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 4
+  20 slot 3x: öğr %10.4 [8.0 … 12.8] düşüş %122.9 | DOĞR %15.8 [10.5 … 23.4] düşüş %71.7 (kötü %10: %116.1), en kötü ay %-40.0, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 9
+  20 slot 5x: öğr %17.2 [13.0 … 20.5] düşüş %201.1 | DOĞR %26.5 [17.8 … 38.4] düşüş %117.0 (kötü %10: %188.3), en kötü ay %-62.5, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 40
+
+T15 · 4h | E13 Aroon kesişimi | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %10.6 [5.7 … 16.2] düşüş %63.6 | DOĞR %-2.2 [-8.6 … 4.7] düşüş %90.4 (kötü %10: %159.6), en kötü ay %-37.1, artı ay 6/13, doğrulama artı olasılığı %36 · likidasyon 0
+   3 slot 2x: öğr %21.1 [11.3 … 32.3] düşüş %127.2 | DOĞR %-4.3 [-17.1 … 9.3] düşüş %180.8 (kötü %10: %314.2), en kötü ay %-74.9, artı ay 6/13, doğrulama artı olasılığı %36 · likidasyon 0
+   3 slot 3x: öğr %32.1 [16.8 … 48.5] düşüş %190.7 | DOĞR %-6.7 [-25.5 … 14.0] düşüş %280.9 (kötü %10: %471.2), en kötü ay %-105.4, artı ay 6/13, doğrulama artı olasılığı %32 · likidasyon 1
+   3 slot 5x: öğr %51.0 [27.3 … 80.2] düşüş %328.0 | DOĞR %-13.3 [-44.7 … 21.6] düşüş %443.8 (kötü %10: %759.8), en kötü ay %-174.1, artı ay 6/13, doğrulama artı olasılığı %33 · likidasyon 8
+   5 slot 1x: öğr %8.7 [5.2 … 12.6] düşüş %48.4 | DOĞR %-1.3 [-6.3 … 3.6] düşüş %75.0 (kötü %10: %113.9), en kötü ay %-30.2, artı ay 6/13, doğrulama artı olasılığı %38 · likidasyon 0
+   5 slot 2x: öğr %17.4 [10.4 … 25.2] düşüş %96.9 | DOĞR %-2.3 [-12.8 … 7.3] düşüş %142.0 (kötü %10: %229.7), en kötü ay %-60.5, artı ay 6/13, doğrulama artı olasılığı %37 · likidasyon 0
+   5 slot 3x: öğr %25.8 [14.9 … 37.0] düşüş %145.3 | DOĞR %-3.8 [-19.2 … 10.9] düşüş %225.0 (kötü %10: %349.3), en kötü ay %-93.9, artı ay 6/13, doğrulama artı olasılığı %37 · likidasyon 2
+   5 slot 5x: öğr %42.2 [23.0 … 63.1] düşüş %253.2 | DOĞR %-9.6 [-34.2 … 16.7] düşüş %370.5 (kötü %10: %571.2), en kötü ay %-143.1, artı ay 6/13, doğrulama artı olasılığı %28 · likidasyon 13
+  10 slot 1x: öğr %7.1 [4.5 … 9.1] düşüş %32.6 | DOĞR %-1.3 [-4.4 … 1.8] düşüş %63.2 (kötü %10: %97.9), en kötü ay %-23.8, artı ay 6/13, doğrulama artı olasılığı %35 · likidasyon 0
+  10 slot 2x: öğr %14.1 [9.0 … 18.1] düşüş %65.2 | DOĞR %-2.5 [-8.8 … 3.8] düşüş %126.4 (kötü %10: %195.7), en kötü ay %-47.6, artı ay 6/13, doğrulama artı olasılığı %33 · likidasyon 1
+  10 slot 3x: öğr %21.0 [13.3 … 27.3] düşüş %97.9 | DOĞR %-4.6 [-13.6 … 5.3] düşüş %191.2 (kötü %10: %297.3), en kötü ay %-70.0, artı ay 6/13, doğrulama artı olasılığı %30 · likidasyon 4
+  10 slot 5x: öğr %32.7 [19.8 … 43.6] düşüş %182.4 | DOĞR %-11.3 [-24.4 … 4.6] düşüş %311.2 (kötü %10: %465.9), en kötü ay %-115.9, artı ay 6/13, doğrulama artı olasılığı %22 · likidasyon 27
+  20 slot 1x: öğr %6.9 [5.5 … 8.2] düşüş %34.8 | DOĞR %-0.9 [-2.9 … 1.0] düşüş %55.1 (kötü %10: %80.2), en kötü ay %-17.8, artı ay 5/13, doğrulama artı olasılığı %27 · likidasyon 0
+  20 slot 2x: öğr %13.7 [11.0 … 16.3] düşüş %69.6 | DOĞR %-1.9 [-5.8 … 1.9] düşüş %108.7 (kötü %10: %159.5), en kötü ay %-35.6, artı ay 5/13, doğrulama artı olasılığı %27 · likidasyon 1
+  20 slot 3x: öğr %20.5 [16.6 … 24.4] düşüş %104.4 | DOĞR %-3.2 [-8.3 … 3.1] düşüş %167.9 (kötü %10: %244.1), en kötü ay %-53.5, artı ay 5/13, doğrulama artı olasılığı %26 · likidasyon 8
+  20 slot 5x: öğr %32.6 [25.9 … 38.4] düşüş %189.0 | DOĞR %-8.4 [-16.4 … 1.8] düşüş %271.7 (kötü %10: %384.9), en kötü ay %-89.4, artı ay 5/13, doğrulama artı olasılığı %15 · likidasyon 50
+
+T16 · 4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %3.7 [-0.2 … 6.7] düşüş %106.0 | DOĞR %12.3 [5.6 … 18.3] düşüş %48.8 (kötü %10: %100.6), en kötü ay %-26.6, artı ay 8/13, doğrulama artı olasılığı %97 · likidasyon 0
+   3 slot 2x: öğr %7.3 [-0.1 … 13.5] düşüş %212.0 | DOĞR %24.8 [8.7 … 37.4] düşüş %97.5 (kötü %10: %185.7), en kötü ay %-52.7, artı ay 8/13, doğrulama artı olasılığı %97 · likidasyon 1
+   3 slot 3x: öğr %11.4 [0.0 … 20.4] düşüş %320.7 | DOĞR %37.2 [13.5 … 54.5] düşüş %145.1 (kötü %10: %301.9), en kötü ay %-79.0, artı ay 8/13, doğrulama artı olasılığı %97 · likidasyon 1
+   3 slot 5x: öğr %20.4 [1.5 … 34.9] düşüş %528.9 | DOĞR %61.5 [21.9 … 91.6] düşüş %229.4 (kötü %10: %496.9), en kötü ay %-130.7, artı ay 8/13, doğrulama artı olasılığı %96 · likidasyon 6
+   5 slot 1x: öğr %3.8 [1.0 … 5.7] düşüş %80.8 | DOĞR %9.7 [6.1 … 14.0] düşüş %42.0 (kötü %10: %83.7), en kötü ay %-22.4, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 0
+   5 slot 2x: öğr %7.7 [2.0 … 11.5] düşüş %161.5 | DOĞR %19.7 [13.0 … 28.0] düşüş %82.2 (kötü %10: %151.0), en kötü ay %-43.6, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 1
+   5 slot 3x: öğr %11.6 [2.9 … 17.2] düşüş %242.3 | DOĞR %30.1 [19.5 … 42.1] düşüş %120.9 (kötü %10: %216.5), en kötü ay %-63.8, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 2
+   5 slot 5x: öğr %20.9 [6.1 … 29.6] düşüş %403.8 | DOĞR %50.3 [34.1 … 71.0] düşüş %183.6 (kötü %10: %339.0), en kötü ay %-103.1, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 10
+  10 slot 1x: öğr %3.3 [1.5 … 4.9] düşüş %59.8 | DOĞR %7.9 [4.6 … 11.4] düşüş %29.1 (kötü %10: %59.8), en kötü ay %-14.6, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 0
+  10 slot 2x: öğr %6.6 [3.2 … 9.8] düşüş %119.6 | DOĞR %16.3 [10.1 … 21.6] düşüş %52.8 (kötü %10: %105.4), en kötü ay %-27.4, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 2
+  10 slot 3x: öğr %9.5 [4.6 … 14.6] düşüş %179.4 | DOĞR %25.1 [15.1 … 33.0] düşüş %76.8 (kötü %10: %161.5), en kötü ay %-39.8, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 4
+  10 slot 5x: öğr %15.5 [7.4 … 23.9] düşüş %298.3 | DOĞR %43.0 [26.4 … 56.4] düşüş %114.2 (kötü %10: %251.5), en kötü ay %-67.5, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 20
+  20 slot 1x: öğr %3.0 [2.2 … 3.8] düşüş %47.4 | DOĞR %5.4 [3.5 … 7.0] düşüş %20.0 (kötü %10: %32.0), en kötü ay %-10.7, artı ay 8/13, doğrulama artı olasılığı %100 · likidasyon 1
+  20 slot 2x: öğr %6.0 [4.5 … 7.6] düşüş %94.2 | DOĞR %10.9 [7.6 … 14.3] düşüş %34.1 (kötü %10: %61.4), en kötü ay %-20.7, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 3
+  20 slot 3x: öğr %8.1 [5.7 … 10.6] düşüş %142.4 | DOĞR %16.7 [11.8 … 21.9] düşüş %48.7 (kötü %10: %87.4), en kötü ay %-30.8, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 8
+  20 slot 5x: öğr %13.2 [9.1 … 17.6] düşüş %235.2 | DOĞR %27.4 [19.0 … 36.2] düşüş %75.7 (kötü %10: %137.9), en kötü ay %-49.7, artı ay 9/13, doğrulama artı olasılığı %100 · likidasyon 37
+
+T17 · 4h | M03 Bollinger geri dönüşü | F6 hacim > 1,5x ortalama | X1 ters sinyal | sadece long
+   3 slot 1x: öğr %-0.6 [-3.4 … 3.9] düşüş %113.8 | DOĞR %0.1 [-6.4 … 8.0] düşüş %59.7 (kötü %10: %103.1), en kötü ay %-28.7, artı ay 6/13, doğrulama artı olasılığı %50 · likidasyon 0
+   3 slot 2x: öğr %-1.6 [-7.7 … 6.9] düşüş %237.3 | DOĞR %-4.7 [-16.5 … 10.4] düşüş %138.3 (kötü %10: %239.4), en kötü ay %-56.6, artı ay 6/13, doğrulama artı olasılığı %37 · likidasyon 16
+   3 slot 3x: öğr %-16.2 [-25.3 … -2.8] düşüş %705.3 | DOĞR %-9.1 [-26.6 … 14.8] düşüş %209.8 (kötü %10: %360.9), en kötü ay %-85.7, artı ay 5/13, doğrulama artı olasılığı %21 · likidasyon 57
+   3 slot 5x: öğr %-16.8 [-33.5 … 7.2] düşüş %854.4 | DOĞR %-9.2 [-40.7 … 24.0] düşüş %296.5 (kötü %10: %528.9), en kötü ay %-134.9, artı ay 5/13, doğrulama artı olasılığı %34 · likidasyon 110
+   5 slot 1x: öğr %-1.5 [-3.7 … 1.2] düşüş %107.5 | DOĞR %0.6 [-4.1 … 4.7] düşüş %43.2 (kötü %10: %70.3), en kötü ay %-22.6, artı ay 6/13, doğrulama artı olasılığı %58 · likidasyon 0
+   5 slot 2x: öğr %-5.7 [-9.9 … -0.1] düşüş %268.1 | DOĞR %-4.8 [-14.1 … 3.9] düşüş %114.9 (kötü %10: %193.8), en kötü ay %-47.1, artı ay 5/13, doğrulama artı olasılığı %24 · likidasyon 33
+   5 slot 3x: öğr %-15.8 [-21.7 … -8.8] düşüş %597.0 | DOĞR %-10.1 [-21.8 … 3.4] düşüş %182.2 (kötü %10: %302.1), en kötü ay %-71.1, artı ay 5/13, doğrulama artı olasılığı %18 · likidasyon 96
+   5 slot 5x: öğr %-20.1 [-27.4 … -11.5] düşüş %759.9 | DOĞR %-11.3 [-26.9 … 13.9] düşüş %242.7 (kötü %10: %393.5), en kötü ay %-105.7, artı ay 5/13, doğrulama artı olasılığı %27 · likidasyon 183
+  10 slot 1x: öğr %-1.2 [-2.7 … 1.0] düşüş %93.7 | DOĞR %-1.0 [-3.2 … 2.4] düşüş %36.3 (kötü %10: %55.7), en kötü ay %-23.5, artı ay 6/13, doğrulama artı olasılığı %36 · likidasyon 0
+  10 slot 2x: öğr %-6.0 [-8.8 … -1.6] düşüş %243.3 | DOĞR %-9.1 [-13.6 … -3.3] düşüş %121.3 (kötü %10: %179.3), en kötü ay %-48.2, artı ay 5/13, doğrulama artı olasılığı %2 · likidasyon 71
+  10 slot 3x: öğr %-12.4 [-16.9 … -5.7] düşüş %447.4 | DOĞR %-13.7 [-19.6 … -5.6] düşüş %180.2 (kötü %10: %257.3), en kötü ay %-70.1, artı ay 4/13, doğrulama artı olasılığı %2 · likidasyon 180
+  10 slot 5x: öğr %-18.1 [-23.5 … -8.1] düşüş %648.7 | DOĞR %-16.4 [-26.1 … -5.8] düşüş %228.6 (kötü %10: %340.2), en kötü ay %-116.6, artı ay 5/13, doğrulama artı olasılığı %4 · likidasyon 345
+  20 slot 1x: öğr %-0.4 [-0.8 … 0.2] düşüş %90.2 | DOĞR %-1.7 [-3.3 … -0.1] düşüş %33.4 (kötü %10: %44.7), en kötü ay %-25.0, artı ay 6/13, doğrulama artı olasılığı %9 · likidasyon 0
+  20 slot 2x: öğr %-4.2 [-5.0 … -3.2] düşüş %224.1 | DOĞR %-8.7 [-11.2 … -6.0] düşüş %113.2 (kötü %10: %145.5), en kötü ay %-49.6, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 123
+  20 slot 3x: öğr %-9.9 [-11.2 … -8.4] düşüş %429.8 | DOĞR %-12.1 [-15.5 … -7.6] düşüş %163.4 (kötü %10: %201.8), en kötü ay %-73.9, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 326
+  20 slot 5x: öğr %-20.6 [-22.7 … -18.8] düşüş %661.1 | DOĞR %-20.8 [-25.7 … -13.6] düşüş %274.1 (kötü %10: %333.7), en kötü ay %-116.0, artı ay 5/13, doğrulama artı olasılığı %0 · likidasyon 647
+
+T18 · 4h | E17 ROC 24 sıfır | F0 filtre yok | X3 ATR hedef 2 / stop 2 | iki yön
+   3 slot 1x: öğr %17.5 [11.6 … 21.3] düşüş %40.4 | DOĞR %6.4 [-1.4 … 12.3] düşüş %53.5 (kötü %10: %115.2), en kötü ay %-33.9, artı ay 7/13, doğrulama artı olasılığı %84 · likidasyon 0
+   3 slot 2x: öğr %35.0 [23.4 … 43.0] düşüş %77.3 | DOĞR %12.8 [-2.3 … 25.2] düşüş %105.9 (kötü %10: %206.9), en kötü ay %-64.8, artı ay 7/13, doğrulama artı olasılığı %84 · likidasyon 1
+   3 slot 3x: öğr %51.4 [33.9 … 64.5] düşüş %115.5 | DOĞR %20.0 [-2.8 … 39.2] düşüş %155.6 (kötü %10: %294.9), en kötü ay %-96.9, artı ay 8/13, doğrulama artı olasılığı %85 · likidasyon 4
+   3 slot 5x: öğr %83.3 [55.9 … 104.4] düşüş %194.2 | DOĞR %31.1 [-5.5 … 59.3] düşüş %262.2 (kötü %10: %489.9), en kötü ay %-155.6, artı ay 7/13, doğrulama artı olasılığı %87 · likidasyon 19
+   5 slot 1x: öğr %14.9 [10.9 … 17.9] düşüş %36.0 | DOĞR %6.4 [0.4 … 10.8] düşüş %44.5 (kötü %10: %79.6), en kötü ay %-24.6, artı ay 7/13, doğrulama artı olasılığı %90 · likidasyon 0
+   5 slot 2x: öğr %29.6 [22.1 … 35.8] düşüş %70.6 | DOĞR %12.8 [1.7 … 21.2] düşüş %83.2 (kötü %10: %145.9), en kötü ay %-47.7, artı ay 7/13, doğrulama artı olasılığı %92 · likidasyon 1
+   5 slot 3x: öğr %44.4 [32.3 … 52.8] düşüş %106.9 | DOĞR %17.3 [0.7 … 31.3] düşüş %123.8 (kötü %10: %237.1), en kötü ay %-71.0, artı ay 7/13, doğrulama artı olasılığı %90 · likidasyon 6
+   5 slot 5x: öğr %69.1 [52.9 … 81.9] düşüş %176.4 | DOĞR %29.1 [2.8 … 49.3] düşüş %197.8 (kötü %10: %371.8), en kötü ay %-112.1, artı ay 8/13, doğrulama artı olasılığı %92 · likidasyon 33
+  10 slot 1x: öğr %11.5 [9.7 … 13.6] düşüş %29.3 | DOĞR %4.1 [1.0 … 7.1] düşüş %32.7 (kötü %10: %62.6), en kötü ay %-18.2, artı ay 7/13, doğrulama artı olasılığı %96 · likidasyon 1
+  10 slot 2x: öğr %23.1 [19.3 … 26.7] düşüş %60.0 | DOĞR %8.7 [1.8 … 13.5] düşüş %61.4 (kötü %10: %115.7), en kötü ay %-36.3, artı ay 7/13, doğrulama artı olasılığı %96 · likidasyon 3
+  10 slot 3x: öğr %33.9 [28.9 … 40.0] düşüş %87.1 | DOĞR %12.5 [2.8 … 20.6] düşüş %92.1 (kötü %10: %179.9), en kötü ay %-53.0, artı ay 8/13, doğrulama artı olasılığı %96 · likidasyon 12
+  10 slot 5x: öğr %53.7 [44.1 … 63.9] düşüş %139.5 | DOĞR %20.3 [5.7 … 33.1] düşüş %149.6 (kötü %10: %277.5), en kötü ay %-83.1, artı ay 7/13, doğrulama artı olasılığı %95 · likidasyon 65
+  20 slot 1x: öğr %8.9 [7.6 … 10.0] düşüş %26.4 | DOĞR %3.0 [0.8 … 5.2] düşüş %23.6 (kötü %10: %40.7), en kötü ay %-14.0, artı ay 7/13, doğrulama artı olasılığı %94 · likidasyon 1
+  20 slot 2x: öğr %17.7 [15.2 … 20.1] düşüş %51.5 | DOĞR %5.9 [1.2 … 10.7] düşüş %46.0 (kötü %10: %73.1), en kötü ay %-27.9, artı ay 7/13, doğrulama artı olasılığı %94 · likidasyon 6
+  20 slot 3x: öğr %26.4 [22.6 … 30.0] düşüş %75.3 | DOĞR %8.5 [2.0 … 14.1] düşüş %71.0 (kötü %10: %110.6), en kötü ay %-42.6, artı ay 7/13, doğrulama artı olasılığı %93 · likidasyon 24
+  20 slot 5x: öğr %41.5 [35.8 … 48.5] düşüş %126.3 | DOĞR %13.0 [1.6 … 23.2] düşüş %116.8 (kötü %10: %175.7), en kötü ay %-69.8, artı ay 8/13, doğrulama artı olasılığı %93 · likidasyon 126
+
+T19 · 4h | E06 Supertrend dönüşü | F1 EMA200 yönünde | X4 Chandelier iz süren stop | iki yön
+   3 slot 1x: öğr %-1.9 [-6.3 … 2.0] düşüş %123.1 | DOĞR %-5.0 [-13.3 … 0.8] düşüş %112.4 (kötü %10: %194.7), en kötü ay %-46.6, artı ay 5/13, doğrulama artı olasılığı %11 · likidasyon 0
+   3 slot 2x: öğr %-3.8 [-11.9 … 4.0] düşüş %246.3 | DOĞR %-9.9 [-26.3 … 1.5] düşüş %224.8 (kötü %10: %385.3), en kötü ay %-91.4, artı ay 5/13, doğrulama artı olasılığı %11 · likidasyon 0
+   3 slot 3x: öğr %-5.8 [-18.0 … 6.1] düşüş %369.5 | DOĞR %-16.7 [-40.0 … 0.7] düşüş %360.2 (kötü %10: %574.1), en kötü ay %-139.7, artı ay 5/13, doğrulama artı olasılığı %11 · likidasyon 2
+   3 slot 5x: öğr %-12.6 [-32.6 … 8.3] düşüş %628.1 | DOĞR %-31.4 [-67.9 … -3.4] düşüş %629.4 (kötü %10: %980.5), en kötü ay %-241.8, artı ay 5/13, doğrulama artı olasılığı %8 · likidasyon 13
+   5 slot 1x: öğr %-1.3 [-4.0 … 1.6] düşüş %93.3 | DOĞR %-5.7 [-9.7 … -0.9] düşüş %101.4 (kötü %10: %154.1), en kötü ay %-34.5, artı ay 5/13, doğrulama artı olasılığı %8 · likidasyon 0
+   5 slot 2x: öğr %-2.4 [-8.0 … 3.3] düşüş %185.8 | DOĞR %-11.4 [-20.0 … -1.8] düşüş %202.8 (kötü %10: %308.1), en kötü ay %-68.5, artı ay 5/13, doğrulama artı olasılığı %7 · likidasyon 0
+   5 slot 3x: öğr %-3.2 [-11.8 … 4.9] düşüş %278.7 | DOĞR %-18.6 [-29.5 … -3.1] düşüş %315.4 (kötü %10: %456.8), en kötü ay %-107.2, artı ay 5/13, doğrulama artı olasılığı %6 · likidasyon 3
+   5 slot 5x: öğr %-7.4 [-20.4 … 7.7] düşüş %465.3 | DOĞR %-34.4 [-56.3 … -12.2] düşüş %575.5 (kötü %10: %853.2), en kötü ay %-187.6, artı ay 5/13, doğrulama artı olasılığı %4 · likidasyon 22
+  10 slot 1x: öğr %-0.4 [-2.0 … 1.1] düşüş %55.0 | DOĞR %-4.9 [-7.5 … -1.5] düşüş %83.1 (kötü %10: %115.1), en kötü ay %-25.1, artı ay 4/13, doğrulama artı olasılığı %3 · likidasyon 0
+  10 slot 2x: öğr %-0.6 [-4.0 … 2.2] düşüş %110.1 | DOĞR %-9.2 [-14.9 … -2.6] düşüş %164.8 (kötü %10: %232.3), en kötü ay %-49.7, artı ay 4/13, doğrulama artı olasılığı %3 · likidasyon 1
+  10 slot 3x: öğr %-0.9 [-5.8 … 3.0] düşüş %165.1 | DOĞR %-15.2 [-23.0 … -5.1] düşüş %259.4 (kötü %10: %347.2), en kötü ay %-76.9, artı ay 4/13, doğrulama artı olasılığı %2 · likidasyon 6
+  10 slot 5x: öğr %-3.1 [-11.2 … 3.6] düşüş %275.8 | DOĞR %-29.5 [-41.4 … -12.0] düşüş %466.6 (kötü %10: %613.8), en kötü ay %-138.3, artı ay 4/13, doğrulama artı olasılığı %1 · likidasyon 42
+  20 slot 1x: öğr %0.7 [-0.0 … 1.6] düşüş %37.6 | DOĞR %-4.1 [-6.0 … -2.3] düşüş %69.2 (kötü %10: %89.2), en kötü ay %-21.0, artı ay 4/13, doğrulama artı olasılığı %0 · likidasyon 1
+  20 slot 2x: öğr %1.5 [-0.1 … 3.3] düşüş %74.8 | DOĞR %-8.2 [-11.8 … -4.4] düşüş %132.8 (kötü %10: %174.0), en kötü ay %-41.7, artı ay 4/13, doğrulama artı olasılığı %0 · likidasyon 3
+  20 slot 3x: öğr %2.3 [-0.3 … 4.8] düşüş %113.4 | DOĞR %-12.4 [-17.8 … -7.2] düşüş %207.4 (kötü %10: %269.7), en kötü ay %-63.8, artı ay 4/13, doğrulama artı olasılığı %0 · likidasyon 12
+  20 slot 5x: öğr %2.8 [-1.3 … 6.8] düşüş %187.3 | DOĞR %-24.2 [-31.7 … -14.8] düşüş %373.7 (kötü %10: %470.1), en kötü ay %-108.4, artı ay 4/13, doğrulama artı olasılığı %0 · likidasyon 76
+
+T20 · 4h | E06 Supertrend dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön
+   3 slot 1x: öğr %5.9 [1.9 … 9.3] düşüş %63.5 | DOĞR %9.2 [1.2 … 14.1] düşüş %70.3 (kötü %10: %119.7), en kötü ay %-35.6, artı ay 7/13, doğrulama artı olasılığı %92 · likidasyon 0
+   3 slot 2x: öğr %11.7 [3.9 … 18.6] düşüş %127.0 | DOĞR %16.8 [1.3 … 28.2] düşüş %140.6 (kötü %10: %239.4), en kötü ay %-71.2, artı ay 7/13, doğrulama artı olasılığı %91 · likidasyon 0
+   3 slot 3x: öğr %17.6 [5.8 … 27.2] düşüş %190.5 | DOĞR %26.2 [1.9 … 42.3] düşüş %210.8 (kötü %10: %359.1), en kötü ay %-106.8, artı ay 7/13, doğrulama artı olasılığı %92 · likidasyon 1
+   3 slot 5x: öğr %30.1 [10.1 … 46.3] düşüş %315.4 | DOĞR %39.4 [1.4 … 64.6] düşüş %362.0 (kötü %10: %602.6), en kötü ay %-178.6, artı ay 7/13, doğrulama artı olasılığı %91 · likidasyon 6
+   5 slot 1x: öğr %4.2 [1.8 … 6.5] düşüş %49.7 | DOĞR %8.4 [3.1 … 13.1] düşüş %54.5 (kötü %10: %85.5), en kötü ay %-28.7, artı ay 7/13, doğrulama artı olasılığı %97 · likidasyon 0
+   5 slot 2x: öğr %8.4 [3.7 … 12.9] düşüş %99.4 | DOĞR %15.0 [3.3 … 24.1] düşüş %108.9 (kötü %10: %171.0), en kötü ay %-57.3, artı ay 7/13, doğrulama artı olasılığı %96 · likidasyon 1
+   5 slot 3x: öğr %12.5 [5.2 … 19.3] düşüş %149.0 | DOĞR %23.3 [5.7 … 37.3] düşüş %164.6 (kötü %10: %261.3), en kötü ay %-86.0, artı ay 7/13, doğrulama artı olasılığı %96 · likidasyon 1
+   5 slot 5x: öğr %21.5 [9.4 … 32.6] düşüş %247.9 | DOĞR %36.1 [7.2 … 58.6] düşüş %300.0 (kötü %10: %491.8), en kötü ay %-143.7, artı ay 7/13, doğrulama artı olasılığı %93 · likidasyon 10
+  10 slot 1x: öğr %4.1 [2.7 … 5.1] düşüş %37.8 | DOĞR %6.8 [4.1 … 9.5] düşüş %31.2 (kötü %10: %49.7), en kötü ay %-18.0, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 0
+  10 slot 2x: öğr %8.2 [5.3 … 10.2] düşüş %75.7 | DOĞR %12.1 [6.7 … 17.5] düşüş %62.4 (kötü %10: %99.3), en kötü ay %-36.1, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 1
+  10 slot 3x: öğr %12.2 [8.0 … 15.3] düşüş %113.5 | DOĞR %18.7 [10.6 … 26.8] düşüş %94.6 (kötü %10: %144.3), en kötü ay %-54.1, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 3
+  10 slot 5x: öğr %21.1 [14.6 … 26.1] düşüş %189.2 | DOĞR %29.2 [16.8 … 43.2] düşüş %167.1 (kötü %10: %246.3), en kötü ay %-89.8, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 16
+  20 slot 1x: öğr %3.2 [2.7 … 3.7] düşüş %41.9 | DOĞR %4.4 [3.0 … 5.7] düşüş %20.2 (kötü %10: %30.7), en kötü ay %-14.1, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 0
+  20 slot 2x: öğr %6.5 [5.3 … 7.5] düşüş %83.8 | DOĞR %7.9 [5.2 … 10.5] düşüş %40.3 (kötü %10: %61.4), en kötü ay %-28.1, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 2
+  20 slot 3x: öğr %9.6 [7.8 … 11.1] düşüş %125.0 | DOĞR %12.3 [8.3 … 16.1] düşüş %60.5 (kötü %10: %91.2), en kötü ay %-42.2, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 5
+  20 slot 5x: öğr %16.9 [13.8 … 19.5] düşüş %203.8 | DOĞR %19.5 [12.7 … 26.2] düşüş %109.0 (kötü %10: %159.8), en kötü ay %-70.3, artı ay 7/13, doğrulama artı olasılığı %100 · likidasyon 28
