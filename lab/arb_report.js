@@ -40,9 +40,11 @@ module.exports = function arbReport(files, plan, RES) {
     let trades = 0, holdSlots = 0, util = 0, utilN = 0, rebal = 0, negSlots = 0;
     const per = {}; // coin bazında katkı
     const book = (k, key, v, ci) => { add(k, v); (k < kCut ? comp : compV)[key] += v; if (ci !== undefined) per[ci] = (per[ci] || 0) + v; };
+    const log = o.log ? [] : null;
     const close = (ci, k, s1, p1) => {
-      const h = held.get(ci), q = 1 / h.s0;
-      book(k, 'basis', q * (s1 - h.s0) - q * (p1 - h.p0), ci);
+      const h = held.get(ci), q = 1 / h.s0, bp = q * (s1 - h.s0) - q * (p1 - h.p0);
+      if (log) log.push({ sym: coins[ci].sym, t0: tOf(h.k0), t1: tOf(k), prem0: h.p0 / h.s0 - 1, prem1: p1 / s1 - 1, basis: bp, fund: h.f || 0 });
+      book(k, 'basis', bp, ci);
       book(k, 'fee', -(q * s1 * fs_ + q * p1 * ff_), ci);
       holdSlots += k - h.k0; held.delete(ci);
     };
@@ -54,7 +56,7 @@ module.exports = function arbReport(files, plan, RES) {
         if (k > h.k0) {
           const pc = A.pc[k] === A.pc[k] ? A.pc[k] : h.lp;
           const f = A.fund[k] * (1 / h.s0) * pc; if (f < 0) negSlots++;
-          book(k, 'fund', f, ci);
+          book(k, 'fund', f, ci); h.f = (h.f || 0) + f;
           if (A.ph[k] === A.ph[k] && A.ph[k] / h.ref - 1 >= 0.5 / Lf) { rebal++; book(k, 'reb', -0.002, ci); h.ref = A.ph[k]; }
         }
         if (A.pn[k] === A.pn[k]) h.lp = A.pn[k]; if (A.sn[k] === A.sn[k]) h.ls = A.sn[k];
@@ -94,7 +96,7 @@ module.exports = function arbReport(files, plan, RES) {
     const keys = [...mon.keys()].sort((a, b) => a - b), cutM = mk(plan.cut);
     const seg = ks => { const v = ks.map(m => mon.get(m) / C0 * 100); let eq = 0, pk = 0, dd = 0; for (const x of v) { eq += x; pk = Math.max(pk, eq); dd = Math.max(dd, pk - eq); } return { n: v.length, avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : 0, worst: v.length ? Math.min(...v) : 0, pos: v.filter(x => x > 0).length, dd }; };
     const top = Object.entries(per).sort((a, b) => b[1] - a[1]);
-    return { a: seg(keys.filter(m => m < cutM)), b: seg(keys.filter(m => m >= cutM)), all: seg(keys), monthly: keys.map(m => [m, mon.get(m) / C0 * 100]), trades, holdDays: trades ? holdSlots / trades / 3 : 0, util: utilN ? util / utilN * 100 : 0, rebal, negSlots, comp, compV, C0, best: top.slice(0, 5).map(([ci, v]) => [coins[ci].sym, v / C0 * 100]), worstC: top.slice(-3).map(([ci, v]) => [coins[ci].sym, v / C0 * 100]) };
+    return { a: seg(keys.filter(m => m < cutM)), b: seg(keys.filter(m => m >= cutM)), all: seg(keys), monthly: keys.map(m => [m, mon.get(m) / C0 * 100]), trades, holdDays: trades ? holdSlots / trades / 3 : 0, util: utilN ? util / utilN * 100 : 0, rebal, negSlots, comp, compV, C0, log, best: top.slice(0, 5).map(([ci, v]) => [coins[ci].sym, v / C0 * 100]), worstC: top.slice(-3).map(([ci, v]) => [coins[ci].sym, v / C0 * 100]) };
   }
 
   const f1 = x => isFinite(x) ? x.toFixed(1) : '—', f2 = x => isFinite(x) ? x.toFixed(2) : '—';
@@ -126,7 +128,12 @@ module.exports = function arbReport(files, plan, RES) {
 
   show('TABAN 1', { fixed: ['BTCUSDT'], Lf: 1 });
   show('TABAN 2', { fixed: ['BTCUSDT', 'ETHUSDT'], Lf: 1 });
-  show('ÖN KAYITLI VARSAYILAN', def);
+  const rDef = show('ÖN KAYITLI VARSAYILAN', Object.assign({ log: true }, def));
+  // Kontrol: baz farkından en çok kazandıran/kaybettiren pozisyonlar (veri hatası var mı?)
+  const pl = rDef.log.slice().sort((x, y) => Math.abs(y.basis) - Math.abs(x.basis)).slice(0, 12);
+  L.push('  KONTROL · baz farkı en büyük 12 pozisyon (pozisyon büyüklüğüne göre %, prim = vadeli/spot − 1):');
+  for (const p of pl) L.push(`    ${p.sym} ${dt(p.t0)} → ${dt(p.t1)} · giriş primi %${(p.prem0 * 100).toFixed(2)} · çıkış primi %${(p.prem1 * 100).toFixed(2)} · baz %${(p.basis * 100).toFixed(2)} · funding %${(p.fund * 100).toFixed(2)}`);
+  L.push('');
   show('VARSAYILAN, kayma %0,15', Object.assign({}, def, { slip: 0.0015 }));
   show('VARSAYILAN, vadeli teminat 3x', Object.assign({}, def, { Lf: 3 }));
   show('VARSAYILAN, ortalama 1 gün', Object.assign({}, def, { W: 3 }));
