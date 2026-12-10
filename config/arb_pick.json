@@ -1,0 +1,10 @@
+{
+ "not": "Ön kayıt kuralıyla seçildi: 3 yıllık çalışmanın öğrenme döneminde (2023-12 → 2025-12) aylık ortalaması en yüksek ızgara ayarı. 2021-12 → 2023-12 sınamasında aynı ayar kullanılır.",
+ "pick": {
+  "N": 1,
+  "entryAPR": 30,
+  "exitAPR": 0,
+  "volMin": 20000000,
+  "Lf": 3
+ }
+}

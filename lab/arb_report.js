@@ -42,7 +42,7 @@ module.exports = function arbReport(files, plan, RES) {
     const book = (k, key, v, ci) => { add(k, v); (k < kCut ? comp : compV)[key] += v; if (ci !== undefined) per[ci] = (per[ci] || 0) + v; };
     const log = o.log ? [] : null;
     const close = (ci, k, s1, p1) => {
-      const h = held.get(ci), q = 1 / h.s0, bp = q * (s1 - h.s0) - q * (p1 - h.p0);
+      const h = held.get(ci), q = 1 / h.s0, bp0 = q * (s1 - h.s0) - q * (p1 - h.p0), bp = o.capBasis ? Math.max(-o.capBasis, Math.min(o.capBasis, bp0)) : bp0;
       if (log) log.push({ sym: coins[ci].sym, t0: tOf(h.k0), t1: tOf(k), prem0: h.p0 / h.s0 - 1, prem1: p1 / s1 - 1, basis: bp, fund: h.f || 0 });
       book(k, 'basis', bp, ci);
       book(k, 'fee', -(q * s1 * fs_ + q * p1 * ff_), ci);
@@ -101,7 +101,7 @@ module.exports = function arbReport(files, plan, RES) {
 
   const f1 = x => isFinite(x) ? x.toFixed(1) : '—', f2 = x => isFinite(x) ? x.toFixed(2) : '—';
   const fmtSeg = s => `aylık ort %${f2(s.avg)} (yıllık ~%${f1(s.avg * 12)}), en kötü ay %${f2(s.worst)}, en büyük düşüş %${f2(s.dd)}, artı ay ${s.pos}/${s.n}`;
-  const name = o => o.fixed ? `Sabit: ${o.fixed.join('+')} (hep açık)` : `En yüksek ${o.N} coin · giriş yıllık funding ≥ %${o.entryAPR} · çıkış < %${o.exitAPR} · spot hacim ≥ ${o.volMin / 1e6} milyon $/gün · vadeli teminat ${o.Lf}x${o.slip !== undefined && o.slip !== 0.0005 ? ` · kayma %${(o.slip * 100).toFixed(2)}` : ''}${o.W && o.W !== W ? ` · ortalama ${o.W / 3} gün` : ''}`;
+  const name = o => o.fixed ? `Sabit: ${o.fixed.join('+')} (hep açık)` : `En yüksek ${o.N} coin · giriş yıllık funding ≥ %${o.entryAPR} · çıkış < %${o.exitAPR} · spot hacim ≥ ${o.volMin / 1e6} milyon $/gün · vadeli teminat ${o.Lf}x${o.slip !== undefined && o.slip !== 0.0005 ? ` · kayma %${(o.slip * 100).toFixed(2)}` : ''}${o.W && o.W !== W ? ` · ortalama ${o.W / 3} gün` : ''}${o.capBasis ? ` · baz farkı ±%${o.capBasis * 100} ile sınırlı` : ''}`;
   const def = Object.assign({ N: 5, entryAPR: 20, exitAPR: 5, volMin: 20e6, Lf: 1 }, cfg.default || {});
   const L = [];
   const dt = t => new Date(t).toISOString().slice(0, 10);
@@ -139,6 +139,9 @@ module.exports = function arbReport(files, plan, RES) {
   show('VARSAYILAN, ortalama 1 gün', Object.assign({}, def, { W: 3 }));
   show('VARSAYILAN, ortalama 7 gün', Object.assign({}, def, { W: 21 }));
 
+  // Baz farkı aykırıları (coin göçü, spot/vadeli kopması, veri hatası) sonucu tek başına sürükleyebilir.
+  // Gerçekçi kontrol: her pozisyonun baz kâr/zararı ±%2 ile sınırlı.
+  show('VARSAYILAN, baz farkı sınırlı', Object.assign({}, def, { capBasis: 0.02 }));
   // Izgara: öğrenmeye göre sırala, doğrulamayı yanına yaz
   const csv = ['coin_sayisi,giris_yillik,cikis_yillik,hacim_milyon,teminat,ogr_aylik,ogr_en_kotu,ogr_dusus,ogr_arti,ogr_ay,dogr_aylik,dogr_en_kotu,dogr_dusus,dogr_arti,dogr_ay,pozisyon,ort_gun,doluluk,teminat_duzeltme'];
   const grid = [];
@@ -147,6 +150,18 @@ module.exports = function arbReport(files, plan, RES) {
     csv.push([N, entryAPR, o.exitAPR, volMin / 1e6, Lf, f2(r.a.avg), f2(r.a.worst), f2(r.a.dd), r.a.pos, r.a.n, f2(r.b.avg), f2(r.b.worst), f2(r.b.dd), r.b.pos, r.b.n, r.trades, f1(r.holdDays), f1(r.util), r.rebal].join(','));
   }
   grid.sort((x, y) => y[1].a.avg - x[1].a.avg);
+  // Ön kayıtlı seçim kuralı: 3 yıllık çalışmanın öğrenme döneminde en iyi ayar. Sınama döneminde de aynı ayar raporlanır.
+  let pick = cfg.pick || grid[0][0];
+  try { const f = path.join(process.cwd(), 'config', 'arb_pick.json'); if (fs.existsSync(f)) pick = JSON.parse(fs.readFileSync(f, 'utf8')).pick; } catch (e) { }
+  const rP = show('SEÇİLEN (öğrenme döneminde en iyi ızgara ayarı)', Object.assign({ log: true }, pick));
+  for (const p of rP.log.slice().sort((x, y) => Math.abs(y.basis) - Math.abs(x.basis)).slice(0, 6)) L.push(`    ${p.sym} ${dt(p.t0)} → ${dt(p.t1)} · giriş primi %${(p.prem0 * 100).toFixed(2)} · çıkış primi %${(p.prem1 * 100).toFixed(2)} · baz %${(p.basis * 100).toFixed(2)} · funding %${(p.fund * 100).toFixed(2)}`);
+  L.push('');
+  show('SEÇİLEN, baz farkı sınırlı', Object.assign({}, pick, { capBasis: 0.02 }));
+  // ızgaranın baz sınırlı hali: öğrenmede en iyi 10'un doğrulaması
+  const g2 = grid.slice(0, 10).map(([o]) => [o, sim(Object.assign({}, o, { capBasis: 0.02 }))]);
+  L.push('IZGARA ilk 10, baz farkı ±%2 ile sınırlı:');
+  for (const [o, r] of g2) L.push(`  ${name(o)} → öğr %${f2(r.a.avg)}/ay | doğr %${f2(r.b.avg)}/ay (artı ${r.b.pos}/${r.b.n})`);
+  L.push('');
   L.push(`IZGARA (${grid.length} ayar) · öğrenme aylık ortalamasına göre ilk 25 · doğrulama yanında`);
   for (const [o, r] of grid.slice(0, 25)) L.push(`  ${name(o)}\n     öğr %${f2(r.a.avg)}/ay (düşüş %${f1(r.a.dd)}) | doğr %${f2(r.b.avg)}/ay (en kötü ay %${f2(r.b.worst)}, düşüş %${f1(r.b.dd)}, artı ${r.b.pos}/${r.b.n}) · ${r.trades} poz, ${f1(r.holdDays)} gün, doluluk %${f1(r.util)}`);
   const persist = grid.slice(0, 25).filter(([, r]) => r.b.avg > 0).length;
