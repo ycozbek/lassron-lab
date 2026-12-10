@@ -31,6 +31,20 @@ TABAN 2 · Sabit: BTCUSDT+ETHUSDT (hep açık)
   en çok kazandıran: OPUSDT %2.4 · SENTUSDT %2.1 · FILUSDT %1.8 · GALAUSDT %1.8 · NFPUSDT %1.4 · en çok kaybettiren: MATICUSDT %-0.1 · SHELLUSDT %-0.1 · FTMUSDT %-0.7
   aylık %: 2023-12 1.6 · 2024-01 0.7 · 2024-02 1.5 · 2024-03 4.2 · 2024-04 0.5 · 2024-05 0.1 · 2024-06 0.3 · 2024-07 0.0 · 2024-08 -0.1 · 2024-09 -0.1 · 2024-10 0.3 · 2024-11 1.1 · 2024-12 1.1 · 2025-01 -0.5 · 2025-02 -0.1 · 2025-03 0.7 · 2025-04 0.0 · 2025-05 0.0 · 2025-06 0.0 · 2025-07 -0.0 · 2025-08 0.1 · 2025-09 1.0 · 2025-10 0.2 · 2025-11 0.0 · 2025-12 0.0 · 2026-01 2.2 · 2026-02 0.0 · 2026-03 0.1 · 2026-04 0.1 · 2026-05 -0.0 · 2026-06 -0.0 · 2026-07 -0.0 · 2026-08 0.1 · 2026-09 0.5 · 2026-10 0.1 · 2026-11 0.0 · 2026-12 0.0
 
+  KONTROL · baz farkı en büyük 12 pozisyon (pozisyon büyüklüğüne göre %, prim = vadeli/spot − 1):
+    SENTUSDT 2026-01-26 → 2026-01-29 · giriş primi %-0.04 · çıkış primi %-16.60 · baz %23.15 · funding %-1.28
+    FTMUSDT 2025-01-04 → 2025-01-13 · giriş primi %0.06 · çıkış primi %8.94 · baz %-7.52 · funding %0.75
+    GUSDT 2026-09-19 → 2026-09-20 · giriş primi %-0.26 · çıkış primi %-5.69 · baz %6.04 · funding %-1.12
+    BAKEUSDT 2025-09-10 → 2025-09-17 · giriş primi %0.00 · çıkış primi %-3.84 · baz %1.75 · funding %1.20
+    MATICUSDT 2024-09-04 → 2024-09-10 · giriş primi %0.03 · çıkış primi %1.00 · baz %-0.94 · funding %0.72
+    HIFIUSDT 2025-09-12 → 2025-09-16 · giriş primi %0.01 · çıkış primi %0.61 · baz %-0.75 · funding %2.69
+    HEMIUSDT 2026-08-21 → 2026-09-06 · giriş primi %-0.04 · çıkış primi %-0.63 · baz %0.61 · funding %0.31
+    BNXUSDT 2025-02-28 → 2025-03-18 · giriş primi %0.12 · çıkış primi %0.36 · baz %-0.49 · funding %8.47
+    TUTUSDT 2026-08-09 → 2026-08-15 · giriş primi %0.36 · çıkış primi %-0.13 · baz %0.38 · funding %0.55
+    HEMIUSDT 2025-09-24 → 2025-09-25 · giriş primi %-0.31 · çıkış primi %0.02 · baz %-0.33 · funding %0.03
+    BROCCOLI714USDT 2026-01-04 → 2026-01-10 · giriş primi %0.05 · çıkış primi %-0.18 · baz %0.32 · funding %0.79
+    LINEAUSDT 2025-09-13 → 2025-10-11 · giriş primi %0.09 · çıkış primi %-0.29 · baz %0.31 · funding %0.92
+
 VARSAYILAN, kayma %0,15 · En yüksek 5 coin · giriş yıllık funding ≥ %20 · çıkış < %5 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x · kayma %0.15
   öğrenme  : aylık ort %0.47 (yıllık ~%5.6), en kötü ay %-0.59, en büyük düşüş %0.79, artı ay 15/24
   doğrulama: aylık ort %0.20 (yıllık ~%2.4), en kötü ay %-0.08, en büyük düşüş %0.16, artı ay 7/13
