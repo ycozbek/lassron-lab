@@ -89,6 +89,8 @@ module.exports = function arbReport(files, plan, RES) {
       }
       util += held.size / N; utilN++;
     }
+    // işlem olmayan aylar da 0 olarak sayılır (sermaye boşta bekliyor)
+    for (let k = kStart; k < S; k++) { const m = mk(tOf(k)); if (!mon.has(m)) mon.set(m, 0); }
     const keys = [...mon.keys()].sort((a, b) => a - b), cutM = mk(plan.cut);
     const seg = ks => { const v = ks.map(m => mon.get(m) / C0 * 100); let eq = 0, pk = 0, dd = 0; for (const x of v) { eq += x; pk = Math.max(pk, eq); dd = Math.max(dd, pk - eq); } return { n: v.length, avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : 0, worst: v.length ? Math.min(...v) : 0, pos: v.filter(x => x > 0).length, dd }; };
     const top = Object.entries(per).sort((a, b) => b[1] - a[1]);
@@ -102,7 +104,7 @@ module.exports = function arbReport(files, plan, RES) {
   const L = [];
   const dt = t => new Date(t).toISOString().slice(0, 10);
   L.push(`FUNDING ARBİTRAJI · ${dt(plan.start)} → ${dt(plan.end)} · öğrenme < ${dt(plan.cut)} ≤ doğrulama`);
-  L.push(`Spotu ve vadelisi olan ${NC} coin (spotsuz vadeli ${noSpot.length}, veri sorunu ${skipped.length}). Binance spot arşivinde ${spotListed} sembol.`);
+  L.push(`Spotu ve vadelisi olan ${NC} coin (spotu olmayan vadeli ${noSpot.length}, bu dönemde verisi olmayan ya da eşleşmeyen ${skipped.length}). Binance spot arşivinde ${spotListed} sembol.`);
   L.push(`Maliyet: spot %0,10 + vadeli %0,05 komisyon (normal kullanıcı, BNB indirimi yok) + her bacakta %0,05 kayma; açılış ve kapanışta 4 bacak.`);
   L.push(`Getiri: kullanılan toplam sermayeye göre (her pozisyon = 1 birim spot + 1/kaldıraç birim vadeli teminatı), bileşiksiz.`);
   L.push(`Karar: her 8 saatte bir, son 3 günün ortalama funding'ine göre; işlem 1 saat sonraki fiyattan.`, '');
@@ -143,7 +145,7 @@ module.exports = function arbReport(files, plan, RES) {
   const persist = grid.slice(0, 25).filter(([, r]) => r.b.avg > 0).length;
   L.push(`  ilk 25'in ${persist} tanesi doğrulamada da artı.`, '');
   L.push('Spotu olmayan için atlanan vadeli örnekleri: ' + noSpot.slice(0, 40).join(', '));
-  if (skipped.length) L.push('Veri sorunları: ' + skipped.slice(0, 30).join(' | '));
+  if (skipped.length) L.push('Dönemde verisi olmayan / eşleşmeyen: ' + skipped.slice(0, 30).join(' | '));
   fs.writeFileSync(path.join(OUT, 'arbitraj.txt'), L.join('\n'));
   fs.writeFileSync(path.join(OUT, 'arbitraj.csv'), csv.join('\n'));
   fs.writeFileSync(path.join(OUT, 'durum.json'), JSON.stringify({ coins: NC, noSpot: noSpot.length, skipped: skipped.length, start: plan.start, end: plan.end, cut: plan.cut }, null, 1));
