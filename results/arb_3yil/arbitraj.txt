@@ -1,5 +1,5 @@
 FUNDING ARBİTRAJI · 2023-12-02 → 2026-12-01 · öğrenme < 2025-12-01 ≤ doğrulama
-Spotu ve vadelisi olan 454 coin (spotsuz vadeli 457, veri sorunu 26). Binance spot arşivinde 3788 sembol.
+Spotu ve vadelisi olan 454 coin (spotu olmayan vadeli 457, bu dönemde verisi olmayan ya da eşleşmeyen 26). Binance spot arşivinde 3788 sembol.
 Maliyet: spot %0,10 + vadeli %0,05 komisyon (normal kullanıcı, BNB indirimi yok) + her bacakta %0,05 kayma; açılış ve kapanışta 4 bacak.
 Getiri: kullanılan toplam sermayeye göre (her pozisyon = 1 birim spot + 1/kaldıraç birim vadeli teminatı), bileşiksiz.
 Karar: her 8 saatte bir, son 3 günün ortalama funding'ine göre; işlem 1 saat sonraki fiyattan.
@@ -23,102 +23,102 @@ TABAN 2 · Sabit: BTCUSDT+ETHUSDT (hep açık)
   aylık %: 2023-12 0.8 · 2024-01 0.6 · 2024-02 0.8 · 2024-03 2.8 · 2024-04 0.7 · 2024-05 0.6 · 2024-06 0.8 · 2024-07 0.5 · 2024-08 0.1 · 2024-09 0.2 · 2024-10 0.5 · 2024-11 1.3 · 2024-12 1.3 · 2025-01 0.8 · 2025-02 0.3 · 2025-03 0.1 · 2025-04 0.1 · 2025-05 0.4 · 2025-06 0.3 · 2025-07 0.8 · 2025-08 0.7 · 2025-09 0.5 · 2025-10 0.4 · 2025-11 0.5 · 2025-12 0.4 · 2026-01 0.4 · 2026-02 -0.1 · 2026-03 -0.1 · 2026-04 -0.1 · 2026-05 0.2 · 2026-06 0.1 · 2026-07 0.3 · 2026-08 0.4 · 2026-09 0.4 · 2026-10 0.3 · 2026-11 0.3 · 2026-12 -0.1
 
 ÖN KAYITLI VARSAYILAN · En yüksek 5 coin · giriş yıllık funding ≥ %20 · çıkış < %5 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x
-  öğrenme  : aylık ort %0.60 (yıllık ~%7.2), en kötü ay %-0.51, en büyük düşüş %0.62, artı ay 16/21
-  doğrulama: aylık ort %0.26 (yıllık ~%3.1), en kötü ay %-0.05, en büyük düşüş %0.07, artı ay 9/12
+  öğrenme  : aylık ort %0.52 (yıllık ~%6.3), en kötü ay %-0.51, en büyük düşüş %0.62, artı ay 16/24
+  doğrulama: aylık ort %0.24 (yıllık ~%2.8), en kötü ay %-0.05, en büyük düşüş %0.07, artı ay 9/13
   kaynak (öğrenme): funding %15.4, komisyon+kayma %-1.7, baz farkı %-0.6, teminat düzeltme %-0.5
   kaynak (doğrulama): funding %0.6, komisyon+kayma %-0.6, baz farkı %3.2, teminat düzeltme %-0.1
   52 pozisyon, ortalama 38.1 gün, slot doluluk %36.2, teminat düzeltme 32 kez, eksi funding ödenen dilim 147
   en çok kazandıran: OPUSDT %2.4 · SENTUSDT %2.1 · FILUSDT %1.8 · GALAUSDT %1.8 · NFPUSDT %1.4 · en çok kaybettiren: MATICUSDT %-0.1 · SHELLUSDT %-0.1 · FTMUSDT %-0.7
-  aylık %: 2023-12 1.6 · 2024-01 0.7 · 2024-02 1.5 · 2024-03 4.2 · 2024-04 0.5 · 2024-05 0.1 · 2024-06 0.3 · 2024-07 0.0 · 2024-08 -0.1 · 2024-09 -0.1 · 2024-10 0.3 · 2024-11 1.1 · 2024-12 1.1 · 2025-01 -0.5 · 2025-02 -0.1 · 2025-03 0.7 · 2025-07 -0.0 · 2025-08 0.1 · 2025-09 1.0 · 2025-10 0.2 · 2025-11 0.0 · 2025-12 0.0 · 2026-01 2.2 · 2026-03 0.1 · 2026-04 0.1 · 2026-05 -0.0 · 2026-06 -0.0 · 2026-07 -0.0 · 2026-08 0.1 · 2026-09 0.5 · 2026-10 0.1 · 2026-11 0.0 · 2026-12 0.0
+  aylık %: 2023-12 1.6 · 2024-01 0.7 · 2024-02 1.5 · 2024-03 4.2 · 2024-04 0.5 · 2024-05 0.1 · 2024-06 0.3 · 2024-07 0.0 · 2024-08 -0.1 · 2024-09 -0.1 · 2024-10 0.3 · 2024-11 1.1 · 2024-12 1.1 · 2025-01 -0.5 · 2025-02 -0.1 · 2025-03 0.7 · 2025-04 0.0 · 2025-05 0.0 · 2025-06 0.0 · 2025-07 -0.0 · 2025-08 0.1 · 2025-09 1.0 · 2025-10 0.2 · 2025-11 0.0 · 2025-12 0.0 · 2026-01 2.2 · 2026-02 0.0 · 2026-03 0.1 · 2026-04 0.1 · 2026-05 -0.0 · 2026-06 -0.0 · 2026-07 -0.0 · 2026-08 0.1 · 2026-09 0.5 · 2026-10 0.1 · 2026-11 0.0 · 2026-12 0.0
 
 VARSAYILAN, kayma %0,15 · En yüksek 5 coin · giriş yıllık funding ≥ %20 · çıkış < %5 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x · kayma %0.15
-  öğrenme  : aylık ort %0.53 (yıllık ~%6.4), en kötü ay %-0.59, en büyük düşüş %0.79, artı ay 15/21
-  doğrulama: aylık ort %0.21 (yıllık ~%2.6), en kötü ay %-0.08, en büyük düşüş %0.16, artı ay 7/12
+  öğrenme  : aylık ort %0.47 (yıllık ~%5.6), en kötü ay %-0.59, en büyük düşüş %0.79, artı ay 15/24
+  doğrulama: aylık ort %0.20 (yıllık ~%2.4), en kötü ay %-0.08, en büyük düşüş %0.16, artı ay 7/13
   kaynak (öğrenme): funding %15.4, komisyon+kayma %-3.1, baz farkı %-0.6, teminat düzeltme %-0.5
   kaynak (doğrulama): funding %0.6, komisyon+kayma %-1.1, baz farkı %3.2, teminat düzeltme %-0.1
   52 pozisyon, ortalama 38.1 gün, slot doluluk %36.2, teminat düzeltme 32 kez, eksi funding ödenen dilim 147
   en çok kazandıran: OPUSDT %2.3 · SENTUSDT %2.1 · FILUSDT %1.7 · GALAUSDT %1.7 · NFPUSDT %1.4 · en çok kaybettiren: SHELLUSDT %-0.1 · HEMIUSDT %-0.1 · FTMUSDT %-0.8
-  aylık %: 2023-12 1.5 · 2024-01 0.7 · 2024-02 1.5 · 2024-03 4.2 · 2024-04 0.4 · 2024-05 0.0 · 2024-06 0.3 · 2024-07 -0.0 · 2024-08 -0.2 · 2024-09 -0.3 · 2024-10 0.3 · 2024-11 1.0 · 2024-12 1.0 · 2025-01 -0.6 · 2025-02 -0.2 · 2025-03 0.7 · 2025-07 -0.0 · 2025-08 0.1 · 2025-09 0.7 · 2025-10 0.1 · 2025-11 0.0 · 2025-12 -0.0 · 2026-01 2.1 · 2026-03 0.1 · 2026-04 0.1 · 2026-05 -0.0 · 2026-06 -0.1 · 2026-07 -0.1 · 2026-08 0.0 · 2026-09 0.3 · 2026-10 0.1 · 2026-11 0.0 · 2026-12 -0.0
+  aylık %: 2023-12 1.5 · 2024-01 0.7 · 2024-02 1.5 · 2024-03 4.2 · 2024-04 0.4 · 2024-05 0.0 · 2024-06 0.3 · 2024-07 -0.0 · 2024-08 -0.2 · 2024-09 -0.3 · 2024-10 0.3 · 2024-11 1.0 · 2024-12 1.0 · 2025-01 -0.6 · 2025-02 -0.2 · 2025-03 0.7 · 2025-04 0.0 · 2025-05 0.0 · 2025-06 0.0 · 2025-07 -0.0 · 2025-08 0.1 · 2025-09 0.7 · 2025-10 0.1 · 2025-11 0.0 · 2025-12 -0.0 · 2026-01 2.1 · 2026-02 0.0 · 2026-03 0.1 · 2026-04 0.1 · 2026-05 -0.0 · 2026-06 -0.1 · 2026-07 -0.1 · 2026-08 0.0 · 2026-09 0.3 · 2026-10 0.1 · 2026-11 0.0 · 2026-12 -0.0
 
 VARSAYILAN, vadeli teminat 3x · En yüksek 5 coin · giriş yıllık funding ≥ %20 · çıkış < %5 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-  öğrenme  : aylık ort %0.85 (yıllık ~%10.2), en kötü ay %-0.80, en büyük düşüş %0.96, artı ay 16/21
-  doğrulama: aylık ort %0.35 (yıllık ~%4.2), en kötü ay %-0.07, en büyük düşüş %0.13, artı ay 9/12
+  öğrenme  : aylık ort %0.75 (yıllık ~%9.0), en kötü ay %-0.80, en büyük düşüş %0.96, artı ay 16/24
+  doğrulama: aylık ort %0.33 (yıllık ~%3.9), en kötü ay %-0.07, en büyük düşüş %0.13, artı ay 9/13
   kaynak (öğrenme): funding %23.1, komisyon+kayma %-2.6, baz farkı %-0.9, teminat düzeltme %-1.8
   kaynak (doğrulama): funding %1.0, komisyon+kayma %-0.9, baz farkı %4.7, teminat düzeltme %-0.5
   52 pozisyon, ortalama 38.1 gün, slot doluluk %36.2, teminat düzeltme 77 kez, eksi funding ödenen dilim 147
   en çok kazandıran: OPUSDT %3.5 · SENTUSDT %3.2 · FILUSDT %2.6 · GALAUSDT %2.6 · NFPUSDT %2.0 · en çok kaybettiren: SHELLUSDT %-0.1 · HEMIUSDT %-0.1 · FTMUSDT %-1.1
-  aylık %: 2023-12 2.1 · 2024-01 1.0 · 2024-02 2.3 · 2024-03 6.1 · 2024-04 0.8 · 2024-05 0.1 · 2024-06 0.4 · 2024-07 0.0 · 2024-08 -0.2 · 2024-09 -0.2 · 2024-10 0.4 · 2024-11 1.5 · 2024-12 1.6 · 2025-01 -0.8 · 2025-02 -0.2 · 2025-03 1.1 · 2025-07 -0.0 · 2025-08 0.1 · 2025-09 1.3 · 2025-10 0.4 · 2025-11 0.1 · 2025-12 0.0 · 2026-01 3.1 · 2026-03 0.2 · 2026-04 0.2 · 2026-05 -0.0 · 2026-06 -0.1 · 2026-07 -0.1 · 2026-08 0.1 · 2026-09 0.6 · 2026-10 0.1 · 2026-11 0.0 · 2026-12 0.0
+  aylık %: 2023-12 2.1 · 2024-01 1.0 · 2024-02 2.3 · 2024-03 6.1 · 2024-04 0.8 · 2024-05 0.1 · 2024-06 0.4 · 2024-07 0.0 · 2024-08 -0.2 · 2024-09 -0.2 · 2024-10 0.4 · 2024-11 1.5 · 2024-12 1.6 · 2025-01 -0.8 · 2025-02 -0.2 · 2025-03 1.1 · 2025-04 0.0 · 2025-05 0.0 · 2025-06 0.0 · 2025-07 -0.0 · 2025-08 0.1 · 2025-09 1.3 · 2025-10 0.4 · 2025-11 0.1 · 2025-12 0.0 · 2026-01 3.1 · 2026-02 0.0 · 2026-03 0.2 · 2026-04 0.2 · 2026-05 -0.0 · 2026-06 -0.1 · 2026-07 -0.1 · 2026-08 0.1 · 2026-09 0.6 · 2026-10 0.1 · 2026-11 0.0 · 2026-12 0.0
 
 VARSAYILAN, ortalama 1 gün · En yüksek 5 coin · giriş yıllık funding ≥ %20 · çıkış < %5 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x · ortalama 1 gün
-  öğrenme  : aylık ort %0.40 (yıllık ~%4.8), en kötü ay %-1.18, en büyük düşüş %1.38, artı ay 16/23
-  doğrulama: aylık ort %0.10 (yıllık ~%1.2), en kötü ay %-0.06, en büyük düşüş %0.07, artı ay 7/10
+  öğrenme  : aylık ort %0.38 (yıllık ~%4.6), en kötü ay %-1.18, en büyük düşüş %1.38, artı ay 16/24
+  doğrulama: aylık ort %0.08 (yıllık ~%1.0), en kötü ay %-0.06, en büyük düşüş %0.07, artı ay 7/13
   kaynak (öğrenme): funding %12.8, komisyon+kayma %-3.0, baz farkı %-0.2, teminat düzeltme %-0.5
   kaynak (doğrulama): funding %1.1, komisyon+kayma %-0.9, baz farkı %1.0, teminat düzeltme %-0.1
   82 pozisyon, ortalama 24.0 gün, slot doluluk %35.9, teminat düzeltme 30 kez, eksi funding ödenen dilim 96
   en çok kazandıran: OPUSDT %2.3 · JUPUSDT %1.3 · HOOKUSDT %1.2 · ORDIUSDT %0.9 · USTCUSDT %0.9 · en çok kaybettiren: HIFIUSDT %-0.1 · FTMUSDT %-0.7 · UNFIUSDT %-1.8
-  aylık %: 2023-12 1.3 · 2024-01 0.6 · 2024-02 1.8 · 2024-03 3.3 · 2024-04 0.5 · 2024-05 0.1 · 2024-06 0.3 · 2024-07 0.1 · 2024-08 -0.1 · 2024-09 -0.1 · 2024-10 0.0 · 2024-11 -1.2 · 2024-12 0.5 · 2025-01 -0.7 · 2025-02 0.0 · 2025-03 0.8 · 2025-04 -0.1 · 2025-05 -0.0 · 2025-07 -0.1 · 2025-08 0.0 · 2025-09 0.8 · 2025-10 0.9 · 2025-11 0.0 · 2025-12 0.0 · 2026-01 0.0 · 2026-03 0.1 · 2026-04 0.1 · 2026-06 -0.1 · 2026-07 -0.0 · 2026-08 0.1 · 2026-09 0.6 · 2026-10 0.2 · 2026-11 -0.0
+  aylık %: 2023-12 1.3 · 2024-01 0.6 · 2024-02 1.8 · 2024-03 3.3 · 2024-04 0.5 · 2024-05 0.1 · 2024-06 0.3 · 2024-07 0.1 · 2024-08 -0.1 · 2024-09 -0.1 · 2024-10 0.0 · 2024-11 -1.2 · 2024-12 0.5 · 2025-01 -0.7 · 2025-02 0.0 · 2025-03 0.8 · 2025-04 -0.1 · 2025-05 -0.0 · 2025-06 0.0 · 2025-07 -0.1 · 2025-08 0.0 · 2025-09 0.8 · 2025-10 0.9 · 2025-11 0.0 · 2025-12 0.0 · 2026-01 0.0 · 2026-02 0.0 · 2026-03 0.1 · 2026-04 0.1 · 2026-05 0.0 · 2026-06 -0.1 · 2026-07 -0.0 · 2026-08 0.1 · 2026-09 0.6 · 2026-10 0.2 · 2026-11 -0.0 · 2026-12 0.0
 
 VARSAYILAN, ortalama 7 gün · En yüksek 5 coin · giriş yıllık funding ≥ %20 · çıkış < %5 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x · ortalama 7 gün
-  öğrenme  : aylık ort %0.71 (yıllık ~%8.6), en kötü ay %-0.52, en büyük düşüş %0.54, artı ay 20/22
-  doğrulama: aylık ort %0.09 (yıllık ~%1.1), en kötü ay %-0.03, en büyük düşüş %0.03, artı ay 9/12
+  öğrenme  : aylık ort %0.66 (yıllık ~%7.9), en kötü ay %-0.52, en büyük düşüş %0.54, artı ay 20/24
+  doğrulama: aylık ort %0.09 (yıllık ~%1.0), en kötü ay %-0.03, en büyük düşüş %0.03, artı ay 9/13
   kaynak (öğrenme): funding %18.0, komisyon+kayma %-1.6, baz farkı %-0.2, teminat düzeltme %-0.5
   kaynak (doğrulama): funding %0.9, komisyon+kayma %-0.3, baz farkı %0.6, teminat düzeltme %-0.0
   43 pozisyon, ortalama 47.5 gün, slot doluluk %37.3, teminat düzeltme 25 kez, eksi funding ödenen dilim 249
   en çok kazandıran: 1000PEPEUSDT %5.2 · ORDIUSDT %2.6 · 1000SHIBUSDT %2.0 · BADGERUSDT %1.4 · GASUSDT %1.3 · en çok kaybettiren: AIXBTUSDT %-0.1 · HIFIUSDT %-0.1 · FTMUSDT %-0.8
-  aylık %: 2023-12 1.8 · 2024-01 0.7 · 2024-02 1.6 · 2024-03 7.0 · 2024-04 0.9 · 2024-05 0.0 · 2024-06 0.5 · 2024-07 0.0 · 2024-08 0.0 · 2024-09 0.0 · 2024-10 0.1 · 2024-11 0.9 · 2024-12 1.0 · 2025-01 -0.5 · 2025-02 -0.0 · 2025-03 0.7 · 2025-04 0.0 · 2025-07 0.0 · 2025-08 0.1 · 2025-09 0.6 · 2025-10 0.2 · 2025-11 0.0 · 2025-12 0.0 · 2026-01 -0.0 · 2026-02 0.0 · 2026-03 0.2 · 2026-04 0.1 · 2026-05 -0.0 · 2026-07 -0.0 · 2026-08 0.0 · 2026-09 0.4 · 2026-10 0.3 · 2026-11 0.1 · 2026-12 0.0
+  aylık %: 2023-12 1.8 · 2024-01 0.7 · 2024-02 1.6 · 2024-03 7.0 · 2024-04 0.9 · 2024-05 0.0 · 2024-06 0.5 · 2024-07 0.0 · 2024-08 0.0 · 2024-09 0.0 · 2024-10 0.1 · 2024-11 0.9 · 2024-12 1.0 · 2025-01 -0.5 · 2025-02 -0.0 · 2025-03 0.7 · 2025-04 0.0 · 2025-05 0.0 · 2025-06 0.0 · 2025-07 0.0 · 2025-08 0.1 · 2025-09 0.6 · 2025-10 0.2 · 2025-11 0.0 · 2025-12 0.0 · 2026-01 -0.0 · 2026-02 0.0 · 2026-03 0.2 · 2026-04 0.1 · 2026-05 -0.0 · 2026-06 0.0 · 2026-07 -0.0 · 2026-08 0.0 · 2026-09 0.4 · 2026-10 0.3 · 2026-11 0.1 · 2026-12 0.0
 
 IZGARA (200 ayar) · öğrenme aylık ortalamasına göre ilk 25 · doğrulama yanında
   En yüksek 1 coin · giriş yıllık funding ≥ %30 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %3.33/ay (düşüş %0.6) | doğr %2.19/ay (en kötü ay %-0.26, düşüş %0.3, artı 6/8) · 15 poz, 38.1 gün, doluluk %52.1
+     öğr %2.92/ay (düşüş %0.6) | doğr %1.35/ay (en kötü ay %-0.26, düşüş %0.3, artı 6/13) · 15 poz, 38.1 gün, doluluk %52.1
   En yüksek 1 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %3.07/ay (düşüş %2.1) | doğr %0.17/ay (en kötü ay %0.09, düşüş %0.0, artı 11/11) · 9 poz, 79.0 gün, doluluk %65.0
+     öğr %2.43/ay (düşüş %2.1) | doğr %0.14/ay (en kötü ay %0.00, düşüş %0.0, artı 11/13) · 9 poz, 79.0 gün, doluluk %65.0
   En yüksek 1 coin · giriş yıllık funding ≥ %30 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x
-     öğr %2.29/ay (düşüş %0.3) | doğr %1.54/ay (en kötü ay %-0.07, düşüş %0.1, artı 6/8) · 15 poz, 38.1 gün, doluluk %52.1
-  En yüksek 1 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x
-     öğr %2.10/ay (düşüş %1.4) | doğr %0.13/ay (en kötü ay %0.06, düşüş %0.0, artı 11/11) · 9 poz, 79.0 gün, doluluk %65.0
+     öğr %2.00/ay (düşüş %0.3) | doğr %0.95/ay (en kötü ay %-0.07, düşüş %0.1, artı 6/13) · 15 poz, 38.1 gün, doluluk %52.1
   En yüksek 5 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 3x
      öğr %1.83/ay (düşüş %0.0) | doğr %-0.02/ay (en kötü ay %-5.46, düşüş %5.5, artı 10/13) · 79 poz, 69.3 gün, doluluk %100.0
-  En yüksek 3 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.43/ay (düşüş %0.7) | doğr %0.12/ay (en kötü ay %0.02, düşüş %0.0, artı 11/11) · 21 poz, 68.7 gün, doluluk %43.9
+  En yüksek 1 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x
+     öğr %1.66/ay (düşüş %1.4) | doğr %0.11/ay (en kötü ay %0.00, düşüş %0.0, artı 11/13) · 9 poz, 79.0 gün, doluluk %65.0
   En yüksek 10 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 3x
      öğr %1.43/ay (düşüş %0.1) | doğr %-0.35/ay (en kötü ay %-2.77, düşüş %5.7, artı 8/13) · 168 poz, 65.2 gün, doluluk %100.0
-  En yüksek 1 coin · giriş yıllık funding ≥ %20 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.41/ay (düşüş %0.7) | doğr %1.76/ay (en kötü ay %-0.36, düşüş %0.7, artı 6/10) · 19 poz, 33.7 gün, doluluk %58.5
-  En yüksek 3 coin · giriş yıllık funding ≥ %30 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.40/ay (düşüş %1.7) | doğr %0.63/ay (en kötü ay %-0.09, düşüş %0.1, artı 9/11) · 28 poz, 52.8 gün, doluluk %45.0
   En yüksek 3 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 3x
      öğr %1.28/ay (düşüş %0.2) | doğr %0.45/ay (en kötü ay %-0.71, düşüş %0.7, artı 11/13) · 57 poz, 57.6 gün, doluluk %100.0
   En yüksek 5 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 1x
      öğr %1.26/ay (düşüş %0.0) | doğr %0.02/ay (en kötü ay %-3.62, düşüş %3.6, artı 10/13) · 79 poz, 69.3 gün, doluluk %100.0
-  En yüksek 5 coin · giriş yıllık funding ≥ %30 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.19/ay (düşüş %0.8) | doğr %0.33/ay (en kötü ay %-0.04, düşüş %0.0, artı 12/13) · 35 poz, 67.3 gün, doluluk %43.0
+  En yüksek 1 coin · giriş yıllık funding ≥ %20 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %1.24/ay (düşüş %0.7) | doğr %1.35/ay (en kötü ay %-0.36, düşüş %0.7, artı 6/13) · 19 poz, 33.7 gün, doluluk %58.5
+  En yüksek 3 coin · giriş yıllık funding ≥ %30 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %1.23/ay (düşüş %1.7) | doğr %0.53/ay (en kötü ay %-0.09, düşüş %0.1, artı 9/13) · 28 poz, 52.8 gün, doluluk %45.0
+  En yüksek 3 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %1.20/ay (düşüş %0.7) | doğr %0.11/ay (en kötü ay %0.00, düşüş %0.0, artı 11/13) · 21 poz, 68.7 gün, doluluk %43.9
   En yüksek 20 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 3x
      öğr %1.16/ay (düşüş %1.9) | doğr %-0.31/ay (en kötü ay %-4.71, düşüş %5.5, artı 8/13) · 389 poz, 56.2 gün, doluluk %99.9
   En yüksek 3 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
      öğr %1.16/ay (düşüş %0.9) | doğr %0.43/ay (en kötü ay %-0.52, düşüş %0.9, artı 7/13) · 78 poz, 40.7 gün, doluluk %96.6
-  En yüksek 10 coin · giriş yıllık funding ≥ %20 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.07/ay (düşüş %0.1) | doğr %0.17/ay (en kötü ay %-0.02, düşüş %0.0, artı 11/13) · 63 poz, 64.7 gün, doluluk %37.2
-  En yüksek 5 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.03/ay (düşüş %0.4) | doğr %0.07/ay (en kötü ay %0.01, düşüş %0.0, artı 11/11) · 26 poz, 69.3 gün, doluluk %32.9
-  En yüksek 1 coin · giriş yıllık funding ≥ %100 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.02/ay (düşüş %0.6) | doğr %0.12/ay (en kötü ay %0.10, düşüş %0.0, artı 8/8) · 6 poz, 93.6 gün, doluluk %51.3
+  En yüksek 5 coin · giriş yıllık funding ≥ %30 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %1.04/ay (düşüş %0.8) | doğr %0.33/ay (en kötü ay %-0.04, düşüş %0.0, artı 12/13) · 35 poz, 67.3 gün, doluluk %43.0
   En yüksek 1 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %1.01/ay (düşüş %0.8) | doğr %-0.07/ay (en kötü ay %-0.93, düşüş %1.9, artı 8/12) · 26 poz, 40.9 gün, doluluk %97.2
+     öğr %1.01/ay (düşüş %0.8) | doğr %-0.07/ay (en kötü ay %-0.93, düşüş %1.9, artı 8/13) · 26 poz, 40.9 gün, doluluk %97.2
   En yüksek 5 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
      öğr %1.00/ay (düşüş %0.6) | doğr %0.29/ay (en kötü ay %-0.46, düşüş %0.9, artı 7/13) · 121 poz, 42.6 gün, doluluk %94.1
-  En yüksek 1 coin · giriş yıllık funding ≥ %20 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x
-     öğr %1.00/ay (düşüş %0.5) | doğr %1.25/ay (en kötü ay %-0.24, düşüş %0.3, artı 7/10) · 19 poz, 33.7 gün, doluluk %58.5
   En yüksek 10 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 1x
      öğr %1.00/ay (düşüş %0.0) | doğr %-0.19/ay (en kötü ay %-1.81, düşüş %3.4, artı 8/13) · 168 poz, 65.2 gün, doluluk %100.0
   En yüksek 1 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 3x
      öğr %0.99/ay (düşüş %2.1) | doğr %0.52/ay (en kötü ay %-0.18, düşüş %0.2, artı 12/13) · 14 poz, 78.2 gün, doluluk %100.0
   En yüksek 3 coin · giriş yıllık funding ≥ %10 · çıkış < %5 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
      öğr %0.98/ay (düşüş %1.8) | doğr %0.24/ay (en kötü ay %-0.82, düşüş %2.8, artı 5/13) · 144 poz, 20.4 gün, doluluk %89.5
-  En yüksek 3 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x
-     öğr %0.98/ay (düşüş %0.5) | doğr %0.10/ay (en kötü ay %0.02, düşüş %0.0, artı 11/11) · 21 poz, 68.7 gün, doluluk %43.9
-  En yüksek 10 coin · giriş yıllık funding ≥ %30 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
-     öğr %0.97/ay (düşüş %0.3) | doğr %0.17/ay (en kötü ay %-0.02, düşüş %0.0, artı 12/13) · 49 poz, 76.6 gün, doluluk %34.3
+  En yüksek 10 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %0.95/ay (düşüş %0.5) | doğr %0.18/ay (en kötü ay %-0.22, düşüş %0.5, artı 6/13) · 233 poz, 40.2 gün, doluluk %85.6
+  En yüksek 10 coin · giriş yıllık funding ≥ %20 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %0.94/ay (düşüş %0.1) | doğr %0.17/ay (en kötü ay %-0.02, düşüş %0.0, artı 11/13) · 63 poz, 64.7 gün, doluluk %37.2
+  En yüksek 20 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %0.91/ay (düşüş %0.5) | doğr %0.10/ay (en kötü ay %-0.12, düşüş %0.3, artı 7/13) · 409 poz, 40.0 gün, doluluk %74.7
+  En yüksek 3 coin · giriş yıllık funding ≥ %10 · çıkış < %0 · spot hacim ≥ 2 milyon $/gün · vadeli teminat 1x
+     öğr %0.90/ay (düşüş %0.0) | doğr %0.34/ay (en kötü ay %-0.40, düşüş %0.4, artı 11/13) · 57 poz, 57.6 gün, doluluk %100.0
+  En yüksek 1 coin · giriş yıllık funding ≥ %20 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 1x
+     öğr %0.87/ay (düşüş %0.5) | doğr %0.96/ay (en kötü ay %-0.24, düşüş %0.3, artı 7/13) · 19 poz, 33.7 gün, doluluk %58.5
+  En yüksek 5 coin · giriş yıllık funding ≥ %50 · çıkış < %0 · spot hacim ≥ 20 milyon $/gün · vadeli teminat 3x
+     öğr %0.86/ay (düşüş %0.4) | doğr %0.06/ay (en kötü ay %0.00, düşüş %0.0, artı 11/13) · 26 poz, 69.3 gün, doluluk %32.9
   ilk 25'in 20 tanesi doğrulamada da artı.
 
 Spotu olmayan için atlanan vadeli örnekleri: 4USDT, AGTUSDT, APLDUSDT, DEFIUSDT, DOTECOUSDT, FOXCONNUSDT, GWEIUSDT, IDOLUSDT, IWMUSDT, MELIUSDT, MOONSHOTUSDT, NATGASUSDT, NOWUSDT, PATHUSDT, PYPLUSDT, SHOPUSDT, SNPSUSDT, SPXUSDT, STXXUSDT, TBTUSDT, TRIAUSDT, UAIUSDT, WDCUSDT, 1000000BOBUSDT, AI16ZUSDT, APPUSDT, ATHUSDT, BACUSDT, BOBUSDT, BTWUSDT, COMMONUSDT, CTRUSDT, DEGENUSDT, GLWUSDT, KLACUSDT, MAGMAUSDT, MEMEFIUSDT, NAVERUSDT, SPYUSDT, TEAMUSDT
-Veri sorunları: BTTUSDT: vadeli verisi az | HNTUSDT: spot verisi az | ANCUSDT: vadeli verisi az | AKROUSDT: vadeli verisi az | TOMOUSDT: spot verisi az | DODOUSDT: vadeli verisi az | YFIIUSDT: vadeli verisi az | RAYUSDT: spot RAYUSDT ile fiyat uyuşmuyor (oran 0.1496) | MDTUSDT: spot MDTUSDT ile fiyat uyuşmuyor (oran 1.6937) | BTCSTUSDT: spot verisi az | COCOSUSDT: spot verisi az | KEEPUSDT: vadeli verisi az | LENDUSDT: vadeli verisi az | STRAXUSDT: spot STRAXUSDT ile fiyat uyuşmuyor (oran 31.9955) | LUNAUSDT: vadeli verisi az | MONUSDT: spot verisi az | BTSUSDT: spot verisi az | GLMRUSDT: spot GLMRUSDT ile fiyat uyuşmuyor (oran 3.3619) | IDEXUSDT: spot IDEXUSDT ile fiyat uyuşmuyor (oran 1.6001) | NUUSDT: vadeli verisi az | 1000BTTCUSDT: vadeli verisi az | SRMUSDT: spot verisi az | FTTUSDT: spot FTTUSDT ile fiyat uyuşmuyor (oran 1.6475) | BZRXUSDT: vadeli verisi az | DGBUSDT: spot DGBUSDT ile fiyat uyuşmuyor (oran 2.5190) | RADUSDT: spot RADUSDT ile fiyat uyuşmuyor (oran 2.3242)
+Dönemde verisi olmayan / eşleşmeyen: BTTUSDT: vadeli verisi az | HNTUSDT: spot verisi az | ANCUSDT: vadeli verisi az | AKROUSDT: vadeli verisi az | TOMOUSDT: spot verisi az | DODOUSDT: vadeli verisi az | YFIIUSDT: vadeli verisi az | RAYUSDT: spot RAYUSDT ile fiyat uyuşmuyor (oran 0.1496) | MDTUSDT: spot MDTUSDT ile fiyat uyuşmuyor (oran 1.6937) | BTCSTUSDT: spot verisi az | COCOSUSDT: spot verisi az | KEEPUSDT: vadeli verisi az | LENDUSDT: vadeli verisi az | STRAXUSDT: spot STRAXUSDT ile fiyat uyuşmuyor (oran 31.9955) | LUNAUSDT: vadeli verisi az | MONUSDT: spot verisi az | BTSUSDT: spot verisi az | GLMRUSDT: spot GLMRUSDT ile fiyat uyuşmuyor (oran 3.3619) | IDEXUSDT: spot IDEXUSDT ile fiyat uyuşmuyor (oran 1.6001) | NUUSDT: vadeli verisi az | 1000BTTCUSDT: vadeli verisi az | SRMUSDT: spot verisi az | FTTUSDT: spot FTTUSDT ile fiyat uyuşmuyor (oran 1.6475) | BZRXUSDT: vadeli verisi az | DGBUSDT: spot DGBUSDT ile fiyat uyuşmuyor (oran 2.5190) | RADUSDT: spot RADUSDT ile fiyat uyuşmuyor (oran 2.3242)
