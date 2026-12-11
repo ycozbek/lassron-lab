@@ -1,0 +1,9 @@
+KASA YÖNETİMİ · 2023-12-02 → 2026-12-01 · öğrenme < 2025-12-01 ≤ doğrulama
+0 işlem, 0 coin. Filtre: 30 günlük günlük hacim ≥ 10 milyon $, coin ≥ 30 gün. Kasa bileşik; aylık getiri = ay sonu kasa / ay başı kasa − 1.
+Her kural 10 farklı rastgele sinyal sırasıyla denendi; değerler ortanca, "kötü %10" = en kötü sıraların %10'u. Pozisyon teminatı kasa/K (izole); kaldıraç en fazla 3x; ters hareket teminatın %90'ına ulaşırsa likidasyon.
+
+SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural
+  Koşulu sağlayan yok.
+  Öğrenmede artı olan 0/0 kombinasyonun 0 tanesi doğrulamada da artı.
+
+ÖĞRENMEYE GÖRE İLK 15 (düşüş sınırı yok):
