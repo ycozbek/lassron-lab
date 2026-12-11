@@ -2,7 +2,7 @@
  "mode": "ema99",
  "shards": 20,
  "allListed": true,
- "days": 1095,
- "end": "2026-12-01T00:00:00Z",
- "tag": "ema99_3yil"
+ "days": 730,
+ "end": "2023-12-01T00:00:00Z",
+ "tag": "ema99_2022_2023"
 }
