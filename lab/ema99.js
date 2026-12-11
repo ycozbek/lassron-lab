@@ -69,7 +69,7 @@ module.exports = async function ema99(K, plan) {
         for (let e = 0; e < ENTRIES.length; e++) for (let x = 0; x < EXITS.length; x++) {
           const v = vIndex(ti, e, x), limitE = e === 0 || e === 2, useB = e >= 2;
           let pos = 0, ep = 0, et = 0, ei = 0, tp = NaN, mae = 0, fe = 0, sig = 0, pend = 0, pendSig = 0, pendExit = false;
-          const arm = { 1: { on: false, i0: 0, lvl: NaN }, [-1]: { on: false, i0: 0, lvl: NaN } };
+          const arm = { 1: { on: false, i0: 0, lvl: NaN, brk: false, brkI: 0 }, [-1]: { on: false, i0: 0, lvl: NaN, brk: false, brkI: 0 } };
           const book = (i, px, feeX, rsn, tEx) => {
             let r = Math.max(-1, pos * (px - ep) / ep) - fe - feeX;
             const fs_ = fundSum(et, tEx); r += pos === 1 ? -fs_ : fs_;
@@ -90,7 +90,7 @@ module.exports = async function ema99(K, plan) {
             // 2) limit girişler (önceki kapanışta bilinen seviyeye)
             let enteredByLimit = false;
             if (limitE) for (const dir of [1, -1]) {
-              const a = arm[dir]; if (!a.on || i <= a.i0) continue;
+              const a = arm[dir]; if (!a.on || i <= a.i0 || !a.brk || i <= a.brkI) continue;
               const lv = useB ? a.lvl : ema[i - 1]; if (!(lv > 0)) continue;
               if (regAt(i - 1) === -dir) continue;
               const touched = dir === 1 ? Ll <= lv : Hh >= lv;
@@ -111,11 +111,13 @@ module.exports = async function ema99(K, plan) {
             if (pos === -1 && (reg === 1 || (x === 1 && Cc > ema[i]) || i - ei >= tf.maxBars)) pendExit = true;
             if (!(ema[i] === ema[i] && ema[i - 1] === ema[i - 1])) continue;
             const up = Cc > ema[i] && d.c[i - 1] <= ema[i - 1], dn = Cc < ema[i] && d.c[i - 1] >= ema[i - 1];
-            if (up) { arm[1] = { on: true, i0: i, lvl: useB ? (lastPH[i] <= Cc && lastPH[i] > ema[i] ? lastPH[i] : NaN) : NaN }; arm[-1].on = false; if (useB && !(arm[1].lvl > 0)) arm[1].on = false; }
-            if (dn) { arm[-1] = { on: true, i0: i, lvl: useB ? (lastPL[i] >= Cc && lastPL[i] < ema[i] ? lastPL[i] : NaN) : NaN }; arm[1].on = false; if (useB && !(arm[-1].lvl > 0)) arm[-1].on = false; }
+            if (up) { arm[1] = { on: true, i0: i, lvl: useB ? lastPH[i] : NaN, brk: useB ? Cc > lastPH[i] : true, brkI: i }; arm[-1].on = false; if (useB && !(arm[1].lvl > 0)) arm[1].on = false; }
+            if (dn) { arm[-1] = { on: true, i0: i, lvl: useB ? lastPL[i] : NaN, brk: useB ? Cc < lastPL[i] : true, brkI: i }; arm[1].on = false; if (useB && !(arm[-1].lvl > 0)) arm[-1].on = false; }
             for (const dir of [1, -1]) {
               const a = arm[dir]; if (!a.on || i === a.i0) continue;
               if ((dir === 1 ? Cc < ema[i] : Cc > ema[i]) || i - a.i0 > EXPIRE) { a.on = false; continue; }
+              if (!a.brk) { if (dir === 1 ? Cc > a.lvl : Cc < a.lvl) { a.brk = true; a.brkI = i; } continue; } // seviye henüz kırılmadı
+              if (i === a.brkI) continue; // kırılım mumunda geri çekilme sayılmaz
               if (!limitE && reg !== -dir) {
                 const lv = useB ? a.lvl : ema[i];
                 if (dir === 1 ? (Ll <= lv && Cc > lv) : (Hh >= lv && Cc < lv)) { if (pos !== dir) { pend = dir; pendSig = i; pendExit = false; } a.on = false; }

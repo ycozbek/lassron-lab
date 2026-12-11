@@ -15,7 +15,8 @@ const HS = [1, 2, 3], SLS = [0.1, 0.2, 0.3];
 //   F        : tutma süresindeki funding toplamı (short alır, long öder)
 //   sL1..3, sS1..3 : %10/%20/%30 stop ile brüt getiri (açılış stopun ötesindeyse açılıştan)
 const PER_H = 5 + 2 * SLS.length;
-const NF = 5 + HS.length * PER_H;
+const HDR = 6; // coin, gün, ret24, qv24, yaş, günlük ATR% (önceki 14 gün ort. (yüksek-düşük)/kapanış)
+const NF = HDR + HS.length * PER_H;
 
 module.exports = async function rev(K, plan) {
   const OUT = process.env.OUT || 'work/out';
@@ -52,9 +53,10 @@ module.exports = async function rev(K, plan) {
         const e = P.o[iEnt]; if (!(e > 0)) continue;
         const r = new Float32Array(NF).fill(NaN);
         r[0] = ci; r[1] = k; r[2] = ret24; r[3] = qv; r[4] = (Dk - first) / DAY;
+        { let s = 0, n = 0; for (let dd = 1; dd <= 14; dd++) { const a = idx.get(Dk - dd * DAY); if (a === undefined) continue; let hi = -Infinity, lo = Infinity; for (let j = a; j < a + 24 && j < P.t.length; j++) { if (P.h[j] > hi) hi = P.h[j]; if (P.l[j] < lo) lo = P.l[j]; } const cl = P.c[Math.min(a + 23, P.t.length - 1)]; if (cl > 0 && hi > lo) { s += (hi - lo) / cl; n++; } } r[5] = n >= 7 ? s / n : NaN; }
         let ok = false;
         for (let hi = 0; hi < HS.length; hi++) {
-          const end = Dk + HS[hi] * DAY, base = 5 + hi * PER_H;
+          const end = Dk + HS[hi] * DAY, base = HDR + hi * PER_H;
           // pencere: açılışı [Dk, end) olan mumlar; çıkış end'de açılan mumun açılışı
           let j = iEnt, last = -1; while (j < P.t.length && P.t[j] < end) { last = j; j++; }
           if (last < 0) continue;
@@ -84,6 +86,6 @@ module.exports = async function rev(K, plan) {
   const buf = Buffer.alloc(recs.length * NF * 4);
   recs.forEach((r, i) => Buffer.from(r.buffer).copy(buf, i * NF * 4));
   fs.writeFileSync(`${OUT}/shard_${K}.bin.gz`, zlib.gzipSync(buf, { level: 6 }));
-  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, kind: 'rev', D0, ND, NF, HS, SLS, PER_H, coins, n: recs.length, skipped, gapDrop, sec: Math.round((Date.now() - t0) / 1000) }));
+  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, kind: 'rev', D0, ND, NF, HDR, HS, SLS, PER_H, coins, n: recs.length, skipped, gapDrop, sec: Math.round((Date.now() - t0) / 1000) }));
   console.log(`[${K}] bitti: ${coins.length} coin, ${recs.length} kayıt, ${Math.round((Date.now() - t0) / 1000)} sn`);
 };

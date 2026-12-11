@@ -183,7 +183,7 @@ module.exports.trades = async function scan2(K, plan) {
   const SEL = plan.cfg.configs; // [{id, t, e, f, x, dd}]
   const syms = plan.syms.filter((_, i) => i % plan.shards === K);
   const btc = {}; for (const tf of TFS) if (SEL.some(s => s.t === TFS.indexOf(tf))) btc[tf.id] = await C.klines('BTCUSDT', tf.id, startT - warm, endT);
-  const T = { coin: [], v: [], side: [], rsn: [], et: [], xt: [], ret: [], fund: [], mae: [], feat: [], alt: [], vol: [], age: [] }; const coins = [], skipped = [];
+  const T = { coin: [], v: [], side: [], rsn: [], et: [], xt: [], ret: [], fund: [], mae: [], feat: [], alt: [], vol: [], age: [], atrp: [] }; const coins = [], skipped = [];
   await C.pool(syms, 2, async sym => {
     try {
       const F = await C.funding(sym, startT - 7 * DAY, endT).catch(() => null);
@@ -199,16 +199,16 @@ module.exports.trades = async function scan2(K, plan) {
         const htf = aggregate(d, tf.htfMs), ent = entries(d), FL = filters(d, ent, htf, alignHTF(d, tf.ms, htf, tf.htfMs), btc[tf.id], alignBy(d, btc[tf.id]));
         for (const { s, vi } of mine) {
           const sink = []; simulate(d, tf, ent, ent.R[s.e], FL[s.f], s.x, s.dd === 1, null, 0, null, startT, cut, new Float32Array(NC * 4), F, sink);
-          for (const tr of sink) { T.coin.push(ci); T.v.push(vi); T.side.push(tr.side); T.rsn.push(tr.rsn); T.et.push(Math.round(tr.et / 60000)); T.xt.push(Math.round(tr.xt / 60000)); T.ret.push(tr.ret); T.fund.push(0); T.mae.push(tr.mae); T.feat.push(-1); T.alt.push(tr.alt); T.vol.push(volAt(tr.ei)); T.age.push((tr.et - d.t[0]) / DAY); }
+          for (const tr of sink) { T.coin.push(ci); T.v.push(vi); T.side.push(tr.side); T.rsn.push(tr.rsn); T.et.push(Math.round(tr.et / 60000)); T.xt.push(Math.round(tr.xt / 60000)); T.ret.push(tr.ret); T.fund.push(0); T.mae.push(tr.mae); T.feat.push(-1); T.alt.push(tr.alt); T.atrp.push(tr.ei > 0 ? ent.atr14[tr.ei - 1] / d.c[tr.ei - 1] : NaN); T.vol.push(volAt(tr.ei)); T.age.push((tr.et - d.t[0]) / DAY); }
         }
       }
     } catch (e) { skipped.push(sym + ': ' + (e && e.message || e)); }
   });
-  const cols = { coin: Uint16Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), rsn: Uint8Array.from(T.rsn), et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), feat: Int32Array.from(T.feat), feats: new Float32Array(0), alt: Float32Array.from(T.alt), vol: Float32Array.from(T.vol), age: Float32Array.from(T.age) };
+  const cols = { coin: Uint16Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), rsn: Uint8Array.from(T.rsn), et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ret: Float32Array.from(T.ret), fund: Float32Array.from(T.fund), mae: Float32Array.from(T.mae), feat: Int32Array.from(T.feat), feats: new Float32Array(0), alt: Float32Array.from(T.alt), vol: Float32Array.from(T.vol), age: Float32Array.from(T.age), atrp: Float32Array.from(T.atrp) };
   const meta = [], bufs = []; let off = 0;
   for (const [name, arr] of Object.entries(cols)) { const b = Buffer.from(arr.buffer, arr.byteOffset, arr.byteLength); meta.push({ name, type: arr.constructor.name, off, len: arr.length }); bufs.push(b); off += b.length; }
   fs.writeFileSync(`${OUT}/shard_${K}.bin.gz`, zlib.gzipSync(Buffer.concat(bufs), { level: 6 }));
-  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info: [], skipped, featKeys: ['yok'], variants: SEL.map(s => s.id), reasons: ['TP', 'Diğer', 'Aynı mumda ikisi: TP sayıldı', 'Aynı mumda ikisi: stop sayıldı'], sec: Math.round((Date.now() - t0) / 1000) }));
+  fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, n: T.coin.length, meta, coins, info: [], skipped, featKeys: ['yok'], kind: 'trades', variants: SEL.map(s => s.id), variantNames: SEL.map(s => s.name), reasons: ['TP', 'Diğer', 'Aynı mumda ikisi: TP sayıldı', 'Aynı mumda ikisi: stop sayıldı'], sec: Math.round((Date.now() - t0) / 1000) }));
   console.log(`[${K}] bitti: ${coins.length} coin, ${T.coin.length} işlem`);
 };
 module.exports.META = { TFS: TFS.map(t => t.id), ENTRIES, FILTERS, EXITS, DIRS, NE, NF, NX, ND, NC };

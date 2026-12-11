@@ -26,6 +26,7 @@ const status = { created: new Date().toISOString(), plan: plan ? { start: plan.s
 if (plan && plan.cfg && (plan.cfg.mode === 'ema99' || plan.cfg.mode === 'mmtrades')) { require('./mm_report.js')(files, plan, RES); process.exit(0); }
 if (plan && plan.cfg && plan.cfg.mode === 'rev') { require('./rev_report.js')(files, plan, RES); process.exit(0); }
 if (plan && plan.cfg && plan.cfg.mode === 'arb') { require('./arb_report.js')(files, plan, RES); process.exit(0); }
+if (plan && plan.cfg && plan.cfg.mode === 'scan2' && plan.cfg.mm) { require('./mm_report.js')(files, plan, RES); process.exit(0); }
 if (plan && plan.cfg && plan.cfg.mode === 'scan2') { require('./research.js')(files, plan, RES); require('./lev_report.js')(files, plan, RES); process.exit(0); }
 if (plan && plan.cfg && plan.cfg.mode === 'scan') { require('./scan_report.js')(files, plan, RES); process.exit(0); }
 if (plan && plan.cfg && plan.cfg.mode === 'features') { require('./pack_features.js')(files, plan, RES); process.exit(0); }

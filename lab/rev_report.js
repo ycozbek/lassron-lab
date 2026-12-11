@@ -9,11 +9,11 @@ const DAY = 86400000;
 module.exports = function revReport(files, plan, RES) {
   const cfg = plan.cfg || {}, OUT = path.join(RES, cfg.tag || 'ters');
   fs.mkdirSync(OUT, { recursive: true });
-  let D0 = 0, ND = 0, NF = 0, HS = [], SLS = [], PER_H = 0; const coins = [], skipped = []; let gapDrop = 0;
+  let D0 = 0, ND = 0, NF = 0, HS = [], SLS = [], PER_H = 0, HDR = 5; const coins = [], skipped = []; let gapDrop = 0;
   const chunks = [];
   for (const jf of files.filter(f => /shard_\d+\.json$/.test(f)).sort()) {
     const m = JSON.parse(fs.readFileSync(jf, 'utf8')); if (m.error || m.kind !== 'rev') { if (m.error) skipped.push('parça hatası: ' + m.error.slice(0, 200)); continue; }
-    ({ D0, ND, NF, HS, SLS, PER_H } = m); gapDrop += m.gapDrop; skipped.push(...m.skipped);
+    ({ D0, ND, NF, HS, SLS, PER_H } = m); HDR = m.HDR || 5; gapDrop += m.gapDrop; skipped.push(...m.skipped);
     const raw = zlib.gunzipSync(fs.readFileSync(jf.replace(/\.json$/, '.bin.gz')));
     const A = new Float32Array(raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.length));
     const base = coins.length; m.coins.forEach(c => coins.push(c.sym));
@@ -26,7 +26,7 @@ module.exports = function revReport(files, plan, RES) {
   const COST = 2 * (0.0005 + 0.0005);
 
   function sim(o) {
-    const hi = HS.indexOf(o.H), base = 5 + hi * PER_H, Lf = o.Lf || 1, ageMin = o.ageMin ?? 30;
+    const hi = HS.indexOf(o.H), base = HDR + hi * PER_H, Lf = o.Lf || 1, ageMin = o.ageMin ?? 30;
     const slots = o.side === 'both' ? 2 * o.N : o.N;
     const mon = new Map(); for (let k = 0; k < ND; k++) { const m = mk(D0 + (k + o.H) * DAY); if (!mon.has(m)) mon.set(m, 0); }
     const comp = [{ short: 0, long: 0, fund: 0, fee: 0 }, { short: 0, long: 0, fund: 0, fee: 0 }];
@@ -104,5 +104,33 @@ module.exports = function revReport(files, plan, RES) {
   fs.writeFileSync(path.join(OUT, 'ters.txt'), L.join('\n'));
   fs.writeFileSync(path.join(OUT, 'ters.csv'), csv.join('\n'));
   fs.writeFileSync(path.join(OUT, 'durum.json'), JSON.stringify({ coins: coins.length, recs: chunks.length, start: plan.start, end: plan.end, cut: plan.cut }, null, 1));
+  // Kasa yönetimi: seçili ayarların günlük seçimlerini işlem listesine çevirip aynı kasa kurallarıyla dene
+  if (cfg.mm && HDR >= 6) {
+    const MMC = [
+      { name: '1d · 3 yükselen short + 3 düşen long · 1 gün · stop yok · hacim 20M', N: 3, H: 1, sl: -1, volMin: 20e6, side: 'both' },
+      { name: '1d · 3 yükselen short + 3 düşen long · 1 gün · stop %20 · hacim 20M', N: 3, H: 1, sl: SLS.indexOf(0.2), volMin: 20e6, side: 'both' },
+      { name: '1d · sadece 3 yükselen short · 1 gün · stop %20 · hacim 20M', N: 3, H: 1, sl: SLS.indexOf(0.2), volMin: 20e6, side: 'short' },
+      { name: '1d · sadece 3 düşen long · 1 gün · stop %20 · hacim 5M', N: 3, H: 1, sl: SLS.indexOf(0.2), volMin: 5e6, side: 'long' },
+      { name: '1d · sadece 5 düşen long · 2 gün · stop %10 · hacim 5M', N: 5, H: 2, sl: SLS.indexOf(0.1), volMin: 5e6, side: 'long' }
+    ];
+    const T = { coin: [], v: [], side: [], et: [], xt: [], ret: [], mae: [], atrp: [], vol: [], age: [] };
+    MMC.forEach((o, vi) => {
+      const hi = HS.indexOf(o.H), base = HDR + hi * PER_H;
+      for (let k = 0; k < ND; k++) {
+        const c = byDay[k].filter(r => r[3] >= o.volMin && r[4] >= 30 && r[base] === r[base] && r[5] === r[5]);
+        const legs = [];
+        if (o.side !== 'long') for (const r of c.filter(r => r[2] > 0).sort((a, b) => b[2] - a[2]).slice(0, o.N)) legs.push([r, -1]);
+        if (o.side !== 'short') for (const r of c.filter(r => r[2] < 0).sort((a, b) => a[2] - b[2]).slice(0, o.N)) legs.push([r, 1]);
+        for (const [r, d] of legs) {
+          const gross = o.sl >= 0 ? r[base + 5 + (d === 1 ? 0 : SLS.length) + o.sl] : r[base + (d === 1 ? 0 : 1)];
+          const fund = d === 1 ? -r[base + 4] : r[base + 4], mae = o.sl >= 0 ? Math.min(r[base + (d === 1 ? 2 : 3)], SLS[o.sl] + 0.05) : r[base + (d === 1 ? 2 : 3)];
+          const et = (D0 + k * DAY) / 60000;
+          T.coin.push(r[0]); T.v.push(vi); T.side.push(d); T.et.push(et); T.xt.push(et + o.H * 1440); T.ret.push(gross + fund - COST); T.mae.push(mae); T.atrp.push(r[5]); T.vol.push(r[3]); T.age.push(r[4]);
+        }
+      }
+    });
+    const A = { coin: Uint32Array.from(T.coin), v: Uint8Array.from(T.v), side: Int8Array.from(T.side), et: Uint32Array.from(T.et), xt: Uint32Array.from(T.xt), ret: Float32Array.from(T.ret), mae: Float32Array.from(T.mae), atrp: Float32Array.from(T.atrp), vol: Float32Array.from(T.vol), age: Float32Array.from(T.age) };
+    require('./mm_report.js').core(A, A.ret.length, MMC.map(o => o.name), coins, [], Object.assign({}, plan, { cfg: Object.assign({}, cfg, { tag: (cfg.tag || 'ters') + '_kasa', pickFile: 'mm_pick_rev.json' }) }), RES);
+  }
   console.log('ters işlem raporu yazıldı: ' + coins.length + ' coin, ' + chunks.length + ' kayıt');
 };

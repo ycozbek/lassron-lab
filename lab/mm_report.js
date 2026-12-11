@@ -29,10 +29,15 @@ module.exports = function mmReport(files, plan, RES) {
     const m = JSON.parse(fs.readFileSync(jf, 'utf8')); if (m.error || m.kind !== 'trades') { if (m.error) skipped.push('parça hatası: ' + m.error.slice(0, 200)); continue; }
     const raw = zlib.gunzipSync(fs.readFileSync(jf.replace(/\.json$/, '.bin.gz')));
     const col = {}; for (const c of m.meta) { const Tp = globalThis[c.type]; col[c.name] = new Tp(raw.buffer.slice(raw.byteOffset + c.off, raw.byteOffset + c.off + c.len * Tp.BYTES_PER_ELEMENT)); }
-    parts.push({ m, col, base: coins.length }); coins.push(...m.coins); N += m.n; variants = m.variants; skipped.push(...(m.skipped || []));
+    parts.push({ m, col, base: coins.length }); coins.push(...m.coins); N += m.n; variants = m.variantNames || m.variants; skipped.push(...(m.skipped || []));
   }
   const A = { coin: new Uint32Array(N), v: new Uint8Array(N), side: new Int8Array(N), et: new Uint32Array(N), xt: new Uint32Array(N), ret: new Float32Array(N), mae: new Float32Array(N), atrp: new Float32Array(N), vol: new Float32Array(N), age: new Float32Array(N) };
   { let off = 0; for (const { m, col, base } of parts) { for (const k of Object.keys(A)) A[k].set(col[k], off); for (let i = 0; i < m.n; i++) A.coin[off + i] += base; off += m.n; } }
+  return core(A, N, variants, coins, skipped, plan, RES);
+};
+function core(A, N, variants, coins, skipped, plan, RES) {
+  const cfg = plan.cfg || {}, OUT = path.join(RES, cfg.tag || 'kasa');
+  fs.mkdirSync(OUT, { recursive: true });
   const startM = Math.floor(plan.start / 60000), cutM = Math.floor(plan.cut / 60000), endM = Math.floor(plan.end / 60000);
   const monthOf = m => { const d = new Date(m * 60000); return d.getUTCFullYear() * 12 + d.getUTCMonth(); };
   const mStart = monthOf(startM), mCut = monthOf(cutM), mEnd = monthOf(endM);
@@ -119,5 +124,6 @@ module.exports = function mmReport(files, plan, RES) {
   fs.writeFileSync(path.join(OUT, 'kasa.csv'), csv.join('\n'));
   if (sel) fs.writeFileSync(path.join(OUT, 'secilen.json'), JSON.stringify({ variant: sel.vname, rule: RULES[sel.ri].id }, null, 1));
   console.log('kasa raporu yazıldı: ' + N + ' işlem');
-};
+}
+module.exports.core = core;
 module.exports.RULES = RULES;
