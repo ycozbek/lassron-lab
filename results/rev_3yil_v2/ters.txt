@@ -1,0 +1,91 @@
+GÜNÜN YÜKSELEN/DÜŞENLERİNE TERS İŞLEM · 2023-12-02 → 2026-12-01 · öğrenme < 2025-12-01 ≤ doğrulama
+900 vadeli coin, 249084 aday coin-gün (|24s değişim| ≥ %2). Kopukluk nedeniyle atlanan 9. Karar her gün 00:00 UTC (TR 03:00), giriş aynı anda açılan mumun açılış fiyatı.
+Maliyet: her yönde %0,05 komisyon + %0,05 kayma (gidiş-dönüş %0,20). Funding gerçek. Coin en az 30 günlük. Getiri sermayenin yüzdesi, bileşiksiz.
+
+ÖN KAYITLI VARSAYILAN · 3 coin · 1 gün tut · stop yok · hacim ≥ 20 milyon $ · yükselen short + düşen long
+  öğrenme  : aylık ort %-6.11, en kötü ay %-129.46, en iyi ay %123.72, en büyük düşüş %248.1, artı ay 10/24
+  doğrulama: aylık ort %-11.64, en kötü ay %-87.80, en iyi ay %85.43, en büyük düşüş %338.7, artı ay 5/12
+  kaynak (öğrenme): short fiyat %182.5, long fiyat %89.1, funding %-120.1, komisyon+kayma %-137.2
+  kaynak (doğrulama): short fiyat %345.5, long fiyat %-66.7, funding %-61.1, komisyon+kayma %-72.4
+  6288 işlem, kazanan %50.3, likidasyon 73, eksik dolu gün 79, en kötü gün %-36.46
+  en kötü işlemler: UMAUSDT 2024-01-19 short (24s %23) → %-100 · APEUSDT 2024-10-20 short (24s %18) → %-100 · RAREUSDT 2025-03-10 short (24s %47) → %-100 · VOXELUSDT 2025-04-20 short (24s %126) → %-100 · ALPACAUSDT 2025-04-25 short (24s %47) → %-100 · ALPACAUSDT 2025-04-26 short (24s %163) → %-100
+  aylık %: 23-12 -2.7 · 24-01 -19.3 · 24-02 -27.1 · 24-03 -3.2 · 24-04 10.3 · 24-05 -9.1 · 24-06 -24.7 · 24-07 1.0 · 24-08 17.1 · 24-09 -8.7 · 24-10 -15.2 · 24-11 39.0 · 24-12 8.8 · 25-01 28.6 · 25-02 -24.1 · 25-03 -22.7 · 25-04 -71.7 · 25-05 123.7 · 25-06 20.0 · 25-07 -72.4 · 25-08 -46.3 · 25-09 -129.5 · 25-10 23.3 · 25-11 58.4 · 25-12 55.0 · 26-01 -20.6 · 26-02 -58.8 · 26-03 12.7 · 26-04 -0.3 · 26-05 -46.6 · 26-06 -87.8 · 26-07 -52.0 · 26-08 -85.2 · 26-09 56.6 · 26-10 85.4 · 26-11 1.9
+
+VARSAYILAN, sadece short tarafı · 3 coin · 1 gün tut · stop yok · hacim ≥ 20 milyon $ · sadece yükselen short
+  öğrenme  : aylık ort %-17.80, en kötü ay %-186.21, en iyi ay %58.16, en büyük düşüş %513.8, artı ay 11/24
+  doğrulama: aylık ort %-21.16, en kötü ay %-125.83, en iyi ay %50.40, en büyük düşüş %402.1, artı ay 6/12
+  kaynak (öğrenme): short fiyat %365.0, long fiyat %0.0, funding %-329.0, komisyon+kayma %-138.9
+  kaynak (doğrulama): short fiyat %691.0, long fiyat %0.0, funding %-305.1, komisyon+kayma %-72.4
+  3170 işlem, kazanan %58.5, likidasyon 73, eksik dolu gün 39, en kötü gün %-69.67
+  en kötü işlemler: UMAUSDT 2024-01-19 short (24s %23) → %-100 · APEUSDT 2024-10-20 short (24s %18) → %-100 · RAREUSDT 2025-03-10 short (24s %47) → %-100 · VOXELUSDT 2025-04-20 short (24s %126) → %-100 · ALPACAUSDT 2025-04-25 short (24s %47) → %-100 · ALPACAUSDT 2025-04-26 short (24s %163) → %-100
+  aylık %: 23-12 -4.5 · 24-01 -17.0 · 24-02 -116.5 · 24-03 -19.9 · 24-04 41.9 · 24-05 -22.8 · 24-06 21.0 · 24-07 -31.2 · 24-08 39.2 · 24-09 -43.2 · 24-10 37.6 · 24-11 39.3 · 24-12 58.2 · 25-01 56.2 · 25-02 2.6 · 25-03 -30.6 · 25-04 -114.6 · 25-05 55.6 · 25-06 -24.0 · 25-07 -108.5 · 25-08 -105.3 · 25-09 -186.2 · 25-10 44.2 · 25-11 1.3 · 25-12 16.4 · 26-01 15.7 · 26-02 39.4 · 26-03 3.3 · 26-04 -54.2 · 26-05 -111.9 · 26-06 -125.8 · 26-07 -71.5 · 26-08 -38.7 · 26-09 50.4 · 26-10 -0.0 · 26-11 23.0
+
+VARSAYILAN, sadece long tarafı · 3 coin · 1 gün tut · stop yok · hacim ≥ 20 milyon $ · sadece düşen long
+  öğrenme  : aylık ort %5.59, en kötü ay %-72.70, en iyi ay %191.86, en büyük düşüş %196.6, artı ay 12/24
+  doğrulama: aylık ort %-2.12, en kötü ay %-157.01, en iyi ay %170.88, en büyük düşüş %333.6, artı ay 6/12
+  kaynak (öğrenme): short fiyat %0.0, long fiyat %178.2, funding %88.9, komisyon+kayma %-135.5
+  kaynak (doğrulama): short fiyat %0.0, long fiyat %-133.5, funding %182.9, komisyon+kayma %-72.4
+  3118 işlem, kazanan %41.9, likidasyon 0, eksik dolu gün 68, en kötü gün %-41.55
+  en kötü işlemler: RAVEUSDT 2026-04-19 long (24s %-87) → %-80 · LABUSDT 2026-07-08 long (24s %-59) → %-77 · GUAUSDT 2026-05-27 long (24s %-28) → %-66 · JELLYJELLYUSDT 2025-11-06 long (24s %-28) → %-65 · HIFIUSDT 2025-09-15 long (24s %-27) → %-60 · BANKUSDT 2026-07-30 long (24s %-21) → %-60
+  aylık %: 23-12 -1.0 · 24-01 -21.6 · 24-02 62.2 · 24-03 13.4 · 24-04 -21.3 · 24-05 4.6 · 24-06 -70.4 · 24-07 33.2 · 24-08 -5.0 · 24-09 25.7 · 24-10 -68.1 · 24-11 38.7 · 24-12 -40.5 · 25-01 1.0 · 25-02 -50.8 · 25-03 -14.7 · 25-04 -28.8 · 25-05 191.9 · 25-06 64.1 · 25-07 -36.3 · 25-08 12.8 · 25-09 -72.7 · 25-10 2.3 · 25-11 115.5 · 25-12 93.7 · 26-01 -56.9 · 26-02 -157.0 · 26-03 22.1 · 26-04 53.5 · 26-05 18.8 · 26-06 -49.8 · 26-07 -32.5 · 26-08 -131.8 · 26-09 62.8 · 26-10 170.9 · 26-11 -19.2
+
+VARSAYILAN, stop %20 · 3 coin · 1 gün tut · stop %20 · hacim ≥ 20 milyon $ · yükselen short + düşen long
+  öğrenme  : aylık ort %-0.06, en kötü ay %-77.91, en iyi ay %126.90, en büyük düşüş %140.9, artı ay 10/24
+  doğrulama: aylık ort %-4.38, en kötü ay %-74.21, en iyi ay %100.08, en büyük düşüş %245.7, artı ay 8/12
+  kaynak (öğrenme): short fiyat %140.3, long fiyat %105.7, funding %-120.1, komisyon+kayma %-137.2
+  kaynak (doğrulama): short fiyat %151.8, long fiyat %-61.1, funding %-61.1, komisyon+kayma %-72.4
+  6288 işlem, kazanan %47.7, likidasyon 0, eksik dolu gün 79, en kötü gün %-19.82
+  en kötü işlemler: MYXUSDT 2025-08-05 short (24s %136) → %-59 · ALPACAUSDT 2025-04-25 short (24s %47) → %-49 · ALPACAUSDT 2025-04-26 short (24s %163) → %-45 · VOXELUSDT 2025-04-20 short (24s %126) → %-44 · MYXUSDT 2025-08-06 short (24s %216) → %-44 · AERGOUSDT 2025-04-18 short (24s %54) → %-39
+  aylık %: 23-12 -2.7 · 24-01 -28.7 · 24-02 -2.8 · 24-03 -19.9 · 24-04 -1.9 · 24-05 -11.4 · 24-06 -32.1 · 24-07 -3.8 · 24-08 8.6 · 24-09 0.2 · 24-10 4.5 · 24-11 33.4 · 24-12 9.9 · 25-01 21.9 · 25-02 -29.5 · 25-03 -19.7 · 25-04 -25.6 · 25-05 126.9 · 25-06 14.8 · 25-07 -45.8 · 25-08 -17.2 · 25-09 -77.9 · 25-10 16.4 · 25-11 80.9 · 25-12 23.4 · 26-01 -70.7 · 26-02 -62.0 · 26-03 2.1 · 26-04 2.2 · 26-05 4.2 · 26-06 -62.4 · 26-07 15.2 · 26-08 -74.2 · 26-09 62.1 · 26-10 100.1 · 26-11 7.6
+
+VARSAYILAN, kaldıraç 2x · 3 coin · 1 gün tut · stop yok · hacim ≥ 20 milyon $ · yükselen short + düşen long · kaldıraç 2x
+  öğrenme  : aylık ort %-10.95, en kötü ay %-246.73, en iyi ay %239.68, en büyük düşüş %430.8, artı ay 9/24
+  doğrulama: aylık ort %-26.81, en kötü ay %-146.83, en iyi ay %199.89, en büyük düşüş %630.3, artı ay 5/12
+  kaynak (öğrenme): short fiyat %365.0, long fiyat %178.2, funding %-240.1, komisyon+kayma %-274.4
+  kaynak (doğrulama): short fiyat %691.0, long fiyat %-133.5, funding %-122.2, komisyon+kayma %-144.8
+  6288 işlem, kazanan %49.9, likidasyon 282, eksik dolu gün 79, en kötü gün %-62.12
+  en kötü işlemler: UMAUSDT 2024-01-19 short (24s %23) → %-100 · COTIUSDT 2024-02-09 short (24s %9) → %-100 · CKBUSDT 2024-02-13 short (24s %21) → %-100 · JASMYUSDT 2024-02-21 short (24s %49) → %-100 · COTIUSDT 2024-02-24 short (24s %23) → %-100 · WIFUSDT 2024-02-27 short (24s %35) → %-100
+  aylık %: 23-12 -5.5 · 24-01 -22.0 · 24-02 -71.3 · 24-03 -28.5 · 24-04 11.4 · 24-05 -18.9 · 24-06 -49.5 · 24-07 2.0 · 24-08 34.1 · 24-09 -16.6 · 24-10 -24.4 · 24-11 73.3 · 24-12 2.3 · 25-01 57.2 · 25-02 -41.5 · 25-03 -33.5 · 25-04 -100.8 · 25-05 239.7 · 25-06 34.4 · 25-07 -82.0 · 25-08 -95.0 · 25-09 -246.7 · 25-10 -7.1 · 25-11 125.9 · 25-12 5.0 · 26-01 -118.7 · 26-02 -136.4 · 26-03 49.7 · 26-04 9.4 · 26-05 -19.7 · 26-06 -136.7 · 26-07 -146.8 · 26-08 -131.1 · 26-09 123.1 · 26-10 199.9 · 26-11 -19.4
+
+VARSAYILAN, kaldıraç 3x · 3 coin · 1 gün tut · stop yok · hacim ≥ 20 milyon $ · yükselen short + düşen long · kaldıraç 3x
+  öğrenme  : aylık ort %-16.28, en kötü ay %-329.59, en iyi ay %384.10, en büyük düşüş %584.3, artı ay 7/24
+  doğrulama: aylık ort %-59.15, en kötü ay %-306.18, en iyi ay %273.52, en büyük düşüş %1211.9, artı ay 4/12
+  kaynak (öğrenme): short fiyat %547.5, long fiyat %267.2, funding %-360.2, komisyon+kayma %-411.6
+  kaynak (doğrulama): short fiyat %1036.4, long fiyat %-200.2, funding %-183.3, komisyon+kayma %-217.2
+  6288 işlem, kazanan %49.3, likidasyon 604, eksik dolu gün 79, en kötü gün %-72.82
+  en kötü işlemler: TRBUSDT 2024-01-01 long (24s %-25) → %-100 · PERPUSDT 2024-01-02 short (24s %22) → %-100 · BAKEUSDT 2024-01-03 long (24s %-11) → %-100 · PEOPLEUSDT 2024-01-04 short (24s %64) → %-100 · POWRUSDT 2024-01-06 short (24s %24) → %-100 · GMTUSDT 2024-01-07 short (24s %15) → %-100
+  aylık %: 23-12 -8.2 · 24-01 -67.7 · 24-02 -107.7 · 24-03 -79.5 · 24-04 -12.8 · 24-05 -32.8 · 24-06 -98.2 · 24-07 5.6 · 24-08 51.2 · 24-09 -14.0 · 24-10 -12.0 · 24-11 94.0 · 24-12 -18.7 · 25-01 72.5 · 25-02 -99.9 · 25-03 -65.7 · 25-04 -91.6 · 25-05 384.1 · 25-06 55.7 · 25-07 -135.6 · 25-08 -52.3 · 25-09 -329.6 · 25-10 -21.1 · 25-11 193.5 · 25-12 72.6 · 26-01 -207.1 · 26-02 -226.8 · 26-03 -8.7 · 26-04 35.1 · 26-05 -40.6 · 26-06 -306.2 · 26-07 -233.6 · 26-08 -224.0 · 26-09 187.1 · 26-10 273.5 · 26-11 -31.2
+
+SEÇİLEN (3 yıllık çalışmanın öğrenme döneminde en iyi) · 3 coin · 1 gün tut · stop %20 · hacim ≥ 5 milyon $ · sadece düşen long
+  öğrenme  : aylık ort %10.40, en kötü ay %-67.08, en iyi ay %212.27, en büyük düşüş %205.1, artı ay 10/24
+  doğrulama: aylık ort %0.18, en kötü ay %-145.94, en iyi ay %161.73, en büyük düşüş %268.5, artı ay 6/12
+  kaynak (öğrenme): short fiyat %0.0, long fiyat %299.5, funding %84.6, komisyon+kayma %-136.9
+  kaynak (doğrulama): short fiyat %0.0, long fiyat %-73.9, funding %150.9, komisyon+kayma %-72.4
+  3140 işlem, kazanan %41.4, likidasyon 0, eksik dolu gün 56, en kötü gün %-20.93
+  en kötü işlemler: RVVUSDT 2026-02-10 long (24s %-50) → %-24 · ESPORTSUSDT 2026-06-19 long (24s %-77) → %-23 · SKATEUSDT 2025-12-10 long (24s %-30) → %-23 · PTBUSDT 2026-10-23 long (24s %-31) → %-22 · BULLAUSDT 2026-02-02 long (24s %-93) → %-22 · BSWUSDT 2025-09-15 long (24s %-26) → %-22
+  aylık %: 23-12 -1.0 · 24-01 -29.8 · 24-02 59.4 · 24-03 -0.3 · 24-04 -28.3 · 24-05 2.0 · 24-06 -65.4 · 24-07 37.6 · 24-08 -13.8 · 24-09 27.5 · 24-10 -54.0 · 24-11 41.5 · 24-12 -35.5 · 25-01 -11.3 · 25-02 -67.1 · 25-03 -38.0 · 25-04 7.5 · 25-05 212.3 · 25-06 75.6 · 25-07 -28.7 · 25-08 2.8 · 25-09 -29.4 · 25-10 -6.5 · 25-11 192.7 · 25-12 32.2 · 26-01 -39.0 · 26-02 -145.9 · 26-03 41.5 · 26-04 -36.0 · 26-05 59.8 · 26-06 -85.8 · 26-07 18.5 · 26-08 -81.5 · 26-09 90.4 · 26-10 161.7 · 26-11 -13.7
+
+IZGARA (216 ayar, kaldıraç 1) · öğrenme aylık ortalamasına göre ilk 20, doğrulama yanında
+  3 coin · 1 gün tut · stop %20 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %10.40/ay (düşüş %205.1) | doğr %0.18/ay (en kötü ay %-145.94, düşüş %268.5, artı 6/12)
+  3 coin · 1 gün tut · stop yok · hacim ≥ 5 milyon $ · sadece düşen long → öğr %8.94/ay (düşüş %204.4) | doğr %-1.44/ay (en kötü ay %-148.24, düşüş %310.3, artı 5/12)
+  3 coin · 1 gün tut · stop %30 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %7.78/ay (düşüş %238.1) | doğr %-6.78/ay (en kötü ay %-150.15, düşüş %356.0, artı 5/12)
+  3 coin · 1 gün tut · stop %20 · hacim ≥ 20 milyon $ · sadece düşen long → öğr %6.97/ay (düşüş %199.9) | doğr %-1.18/ay (en kötü ay %-150.77, düşüş %291.8, artı 8/12)
+  3 coin · 2 gün tut · stop %20 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %6.35/ay (düşüş %144.0) | doğr %-3.09/ay (en kötü ay %-96.86, düşüş %124.3, artı 6/12)
+  3 coin · 2 gün tut · stop yok · hacim ≥ 5 milyon $ · sadece düşen long → öğr %6.13/ay (düşüş %117.9) | doğr %-7.93/ay (en kötü ay %-119.54, düşüş %141.4, artı 7/12)
+  3 coin · 1 gün tut · stop yok · hacim ≥ 20 milyon $ · sadece düşen long → öğr %5.59/ay (düşüş %196.6) | doğr %-2.12/ay (en kötü ay %-157.01, düşüş %333.6, artı 6/12)
+  3 coin · 2 gün tut · stop %30 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %5.08/ay (düşüş %154.6) | doğr %-6.09/ay (en kötü ay %-117.35, düşüş %119.0, artı 7/12)
+  3 coin · 1 gün tut · stop %30 · hacim ≥ 20 milyon $ · sadece düşen long → öğr %4.30/ay (düşüş %223.3) | doğr %-6.73/ay (en kötü ay %-146.37, düşüş %374.0, artı 6/12)
+  3 coin · 2 gün tut · stop %10 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %4.07/ay (düşüş %178.4) | doğr %-0.15/ay (en kötü ay %-63.83, düşüş %101.7, artı 6/12)
+  5 coin · 2 gün tut · stop yok · hacim ≥ 5 milyon $ · sadece düşen long → öğr %3.84/ay (düşüş %87.8) | doğr %-1.06/ay (en kötü ay %-90.93, düşüş %92.9, artı 6/12)
+  5 coin · 1 gün tut · stop %20 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %3.58/ay (düşüş %235.1) | doğr %2.76/ay (en kötü ay %-102.02, düşüş %162.6, artı 7/12)
+  5 coin · 2 gün tut · stop %20 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %3.43/ay (düşüş %123.6) | doğr %1.24/ay (en kötü ay %-72.25, düşüş %83.1, artı 7/12)
+  5 coin · 2 gün tut · stop %30 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %3.03/ay (düşüş %113.2) | doğr %-0.09/ay (en kötü ay %-86.88, düşüş %86.9, artı 7/12)
+  5 coin · 1 gün tut · stop yok · hacim ≥ 5 milyon $ · sadece düşen long → öğr %2.89/ay (düşüş %209.6) | doğr %4.11/ay (en kötü ay %-105.98, düşüş %169.4, artı 5/12)
+  3 coin · 1 gün tut · stop %10 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %2.62/ay (düşüş %286.8) | doğr %-6.78/ay (en kötü ay %-96.62, düşüş %272.6, artı 5/12)
+  5 coin · 1 gün tut · stop %30 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %2.12/ay (düşüş %233.1) | doğr %0.69/ay (en kötü ay %-106.59, düşüş %202.6, artı 6/12)
+  3 coin · 1 gün tut · stop %20 · hacim ≥ 5 milyon $ · yükselen short + düşen long → öğr %2.01/ay (düşüş %138.7) | doğr %-3.15/ay (en kötü ay %-63.72, düşüş %251.8, artı 7/12)
+  3 coin · 3 gün tut · stop yok · hacim ≥ 5 milyon $ · sadece düşen long → öğr %1.93/ay (düşüş %89.3) | doğr %-12.69/ay (en kötü ay %-60.86, düşüş %179.6, artı 5/12)
+  5 coin · 2 gün tut · stop %10 · hacim ≥ 5 milyon $ · sadece düşen long → öğr %1.38/ay (düşüş %164.9) | doğr %6.49/ay (en kötü ay %-49.54, düşüş %56.2, artı 7/12)
+  öğrenmede artı 26/216, bunların 6 tanesi doğrulamada da artı.
+
+Atlanan: BTTUSDT: veri az | DOTECOUSDT: veri az | FOXCONNUSDT: veri az | MELIUSDT: veri az | ANCUSDT: veri az | AKROUSDT: veri az | ANDDUSDT: veri az | ARTYUSDT: veri az | ETNUSDT: veri az | DAMDUSDT: veri az | DODOUSDT: veri az | IBITUSDT: veri az | NIOUSDT: veri az | YFIIUSDT: veri az | ASEUSDT: veri az | SOXXUSDT: veri az | CCJUSDT: veri az | KEEPUSDT: veri az | LENDUSDT: veri az | MEDIATEKUSDT: veri az
