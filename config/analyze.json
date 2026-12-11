@@ -1,9 +1,9 @@
 {
- "run_id": 48891119348,
+ "run_id": 48892920213,
  "slots": 3,
  "usd": 10,
  "leverage": 1,
  "export_v0": true,
  "export_all": true,
- "not": "EMA99 sınaması, sabitlenmiş seçimle"
+ "not": "Ters işlem sınaması, sabitlenmiş kasa seçimiyle"
 }
