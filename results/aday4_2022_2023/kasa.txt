@@ -62,9 +62,9 @@ Her kural 10 farklı rastgele sinyal sırasıyla denendi; değerler ortanca, "k�
   R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %3.3/ay (kötü %10: %2.6), düşüş %17.8, kasa x1.69 | doğr %0.6/ay (kötü %10: %-0.2), düşüş %11.8, kasa x1.05, en kötü ay %-11.8, artı ay 4/9 · likidasyon 0
   R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %2.0/ay (kötü %10: %1.4), düşüş %28.5, kasa x1.38 | doğr %-1.5/ay (kötü %10: %-2.7), düşüş %19.4, kasa x0.87, en kötü ay %-14.9, artı ay 3/9 · likidasyon 0
 
-SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural
-  SEÇİLEN: 4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön · R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7
-    öğr %5.1/ay, düşüş %16.0 | doğr %-1.5/ay (kötü %10: %-2.0), düşüş %15.0, kasa x0.87, artı ay 4/9
+SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural (3 yıllık çalışmadan sabitlendi)
+  SEÇİLEN: 4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön · R2 R1 + günlük %3 zarar limiti
+    öğr %3.2/ay, düşüş %16.7 | doğr %1.6/ay (kötü %10: %-0.6), düşüş %16.6, kasa x1.16, artı ay 4/9
   Öğrenmede artı olan 42/45 kombinasyonun 14 tanesi doğrulamada da artı.
 
 ÖĞRENMEYE GÖRE İLK 15 (düşüş sınırı yok):

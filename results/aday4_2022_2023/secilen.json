@@ -1,4 +1,4 @@
 {
- "variant": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön",
- "rule": "R7"
+ "variant": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
+ "rule": "R2"
 }
