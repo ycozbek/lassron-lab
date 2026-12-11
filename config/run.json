@@ -85,7 +85,7 @@
  "rules": [],
  "mm": true,
  "pickFile": "mm_pick_4s.json",
- "days": 1095,
- "end": "2026-12-01T00:00:00Z",
- "tag": "aday4_3yil"
+ "days": 730,
+ "end": "2023-12-01T00:00:00Z",
+ "tag": "aday4_2022_2023"
 }
