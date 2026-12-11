@@ -1,0 +1,7 @@
+{
+ "not": "4s adaylar kasa seçimi: 3 yıllık öğrenme döneminden sabitlendi.",
+ "pick": {
+  "variant": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
+  "rule": "R2"
+ }
+}
