@@ -1,0 +1,6 @@
+{
+ "not": "Yükselen/düşen ters işlem ön kaydı. Sonuçlar görülmeden önce yazıldı (2026-12-12).",
+ "varsayilan": {"N": 3, "H": 1, "sl": -1, "volMin": 20000000, "side": "both", "Lf": 1},
+ "secim_kurali": "Izgaradan seçim yalnızca 3 yıllık çalışmanın öğrenme dönemine (ilk 2 yıl) göre: öğrenme aylık ortalaması en yüksek ayar. 2021-12 → 2023-12 sınamasında aynı ayar raporlanır, değiştirilmez.",
+ "maliyet": "vadeli taker %0,05 + kayma %0,05, her yön; gerçek funding"
+}

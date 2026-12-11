@@ -1,15 +1,16 @@
 {
- "mode": "arb",
+ "mode": "rev",
  "shards": 20,
  "allListed": true,
  "default": {
-  "N": 5,
-  "entryAPR": 20,
-  "exitAPR": 5,
+  "N": 3,
+  "H": 1,
+  "sl": -1,
   "volMin": 20000000,
+  "side": "both",
   "Lf": 1
  },
  "days": 1095,
  "end": "2026-12-01T00:00:00Z",
- "tag": "arb_3yil"
+ "tag": "rev_3yil"
 }
