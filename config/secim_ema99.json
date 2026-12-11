@@ -1,0 +1,6 @@
+{
+ "not": "EMA99 geri çekilme + kasa yönetimi ön kaydı. Sonuçlar görülmeden önce yazıldı (2026-12-12).",
+ "secim_kurali": "24 varyant x 9 kasa kuralı içinden: 3 yıllık çalışmanın öğrenme döneminde (ilk 2 yıl) en büyük düşüşü %30'u geçmeyenler arasında aylık bileşik getirisi en yüksek olan. 2021-12 → 2023-12 sınamasında aynı varyant ve kural raporlanır, değiştirilmez.",
+ "filtre": "30 günlük günlük hacim >= 10 milyon $, coin >= 30 gün",
+ "maliyet": "piyasa emri %0,05 + %0,03 kayma, limit/hedef %0,02; gerçek funding"
+}
