@@ -1,0 +1,7 @@
+{
+ "not": "Ön kayıt kuralıyla 3 yıllık çalışmanın öğrenme döneminden seçildi; 2021-12 → 2023-12 sınamasında değiştirilmeden kullanılır.",
+ "pick": {
+  "variant": "4h · A1 EMA99 seviyesine limit · v3 + EMA99 ters tarafta kapanışta çık",
+  "rule": "R6"
+ }
+}
