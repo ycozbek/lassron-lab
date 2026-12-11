@@ -1,4 +1,4 @@
 {
- "variant": "1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık",
- "rule": "R0"
+ "variant": "4h · A1 EMA99 seviyesine limit · v3 + EMA99 ters tarafta kapanışta çık",
+ "rule": "R6"
 }
