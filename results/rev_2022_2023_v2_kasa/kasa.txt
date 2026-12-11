@@ -62,9 +62,9 @@ Her kural 10 farklı rastgele sinyal sırasıyla denendi; değerler ortanca, "k�
   R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-2.2/ay (kötü %10: %-2.7), düşüş %36.8, kasa x0.70 | doğr %-1.8/ay (kötü %10: %-2.4), düşüş %18.4, kasa x0.85, en kötü ay %-8.8, artı ay 2/9 · likidasyon 0
   R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-4.2/ay (kötü %10: %-5.1), düşüş %62.6, kasa x0.50 | doğr %-4.5/ay (kötü %10: %-6.0), düşüş %38.4, kasa x0.66, en kötü ay %-22.2, artı ay 2/9 · likidasyon 0
 
-SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural
-  SEÇİLEN: 1d · sadece 3 yükselen short · 1 gün · stop %20 · hacim 20M · R5 R4, risk %1
-    öğr %-0.4/ay, düşüş %16.1 | doğr %-1.2/ay (kötü %10: %-1.4), düşüş %9.0, kasa x0.90, artı ay 3/9
+SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural (3 yıllık çalışmadan sabitlendi)
+  SEÇİLEN: 1d · sadece 3 düşen long · 1 gün · stop %20 · hacim 5M · R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7
+    öğr %-2.4/ay, düşüş %32.0 | doğr %-2.3/ay (kötü %10: %-2.3), düşüş %19.2, kasa x0.81, artı ay 2/9
   Öğrenmede artı olan 0/45 kombinasyonun 0 tanesi doğrulamada da artı.
 
 ÖĞRENMEYE GÖRE İLK 15 (düşüş sınırı yok):
