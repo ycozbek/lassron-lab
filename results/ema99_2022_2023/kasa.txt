@@ -1,0 +1,315 @@
+KASA YÖNETİMİ · 2021-12-01 → 2023-12-01 · öğrenme < 2023-04-01 ≤ doğrulama
+2360536 işlem, 232 coin. Filtre: 30 günlük günlük hacim ≥ 10 milyon $, coin ≥ 30 gün. Kasa bileşik; aylık getiri = ay sonu kasa / ay başı kasa − 1.
+Her kural 10 farklı rastgele sinyal sırasıyla denendi; değerler ortanca, "kötü %10" = en kötü sıraların %10'u. Pozisyon teminatı kasa/K (izole); kaldıraç en fazla 3x; ters hareket teminatın %90'ına ulaşırsa likidasyon.
+
+15m · A1 EMA99 seviyesine limit · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 301534 işlem (149187 long), ortalama %-0.091, kazanan %23.0
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-15.1/ay (kötü %10: %-19.0), düşüş %91.9, kasa x0.07 | doğr %-11.2/ay (kötü %10: %-14.9), düşüş %67.0, kasa x0.34, en kötü ay %-30.1, artı ay 2/9 · likidasyon 1
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-11.9/ay (kötü %10: %-14.8), düşüş %86.4, kasa x0.13 | doğr %-17.6/ay (kötü %10: %-20.5), düşüş %82.5, kasa x0.17, en kötü ay %-32.9, artı ay 0/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-11.5/ay (kötü %10: %-12.0), düşüş %85.7, kasa x0.14 | doğr %-17.3/ay (kötü %10: %-20.5), düşüş %82.0, kasa x0.18, en kötü ay %-32.9, artı ay 0/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-6.1/ay (kötü %10: %-7.3), düşüş %63.0, kasa x0.36 | doğr %-8.6/ay (kötü %10: %-11.0), düşüş %55.7, kasa x0.44, en kötü ay %-17.6, artı ay 0/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-7.2/ay (kötü %10: %-7.9), düşüş %63.7, kasa x0.30 | doğr %-9.4/ay (kötü %10: %-10.2), düşüş %57.6, kasa x0.41, en kötü ay %-15.0, artı ay 0/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-4.0/ay (kötü %10: %-4.4), düşüş %43.4, kasa x0.52 | doğr %-4.9/ay (kötü %10: %-5.3), düşüş %35.4, kasa x0.64, en kötü ay %-8.2, artı ay 0/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-10.1/ay (kötü %10: %-11.3), düşüş %79.6, kasa x0.18 | doğr %-12.6/ay (kötü %10: %-13.9), düşüş %69.3, kasa x0.30, en kötü ay %-22.2, artı ay 0/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-10.8/ay (kötü %10: %-11.3), düşüş %83.4, kasa x0.16 | doğr %-14.1/ay (kötü %10: %-15.4), düşüş %74.1, kasa x0.25, en kötü ay %-20.4, artı ay 0/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-12.2/ay (kötü %10: %-13.4), düşüş %87.5, kasa x0.12 | doğr %-12.4/ay (kötü %10: %-12.8), düşüş %67.6, kasa x0.30, en kötü ay %-26.2, artı ay 0/9 · likidasyon 1
+
+15m · A1 EMA99 seviyesine limit · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 430126 işlem (208853 long), ortalama %-0.105, kazanan %12.9
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-28.6/ay (kötü %10: %-30.5), düşüş %99.5, kasa x0.00 | doğr %-36.4/ay (kötü %10: %-37.8), düşüş %98.2, kasa x0.02, en kötü ay %-50.9, artı ay 1/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-31.5/ay (kötü %10: %-32.2), düşüş %99.7, kasa x0.00 | doğr %-46.9/ay (kötü %10: %-48.4), düşüş %99.7, kasa x0.00, en kötü ay %-63.2, artı ay 1/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-28.0/ay (kötü %10: %-28.6), düşüş %99.4, kasa x0.01 | doğr %-39.9/ay (kötü %10: %-41.4), düşüş %99.0, kasa x0.01, en kötü ay %-54.2, artı ay 0/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-17.6/ay (kötü %10: %-18.0), düşüş %95.0, kasa x0.04 | doğr %-27.0/ay (kötü %10: %-27.6), düşüş %94.0, kasa x0.06, en kötü ay %-38.4, artı ay 1/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-14.8/ay (kötü %10: %-15.3), düşüş %91.8, kasa x0.08 | doğr %-22.5/ay (kötü %10: %-23.3), düşüş %89.7, kasa x0.10, en kötü ay %-33.1, artı ay 1/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-8.0/ay (kötü %10: %-8.3), düşüş %72.5, kasa x0.26 | doğr %-12.3/ay (kötü %10: %-12.8), düşüş %68.7, kasa x0.31, en kötü ay %-19.1, artı ay 1/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-19.9/ay (kötü %10: %-20.5), düşüş %96.9, kasa x0.03 | doğr %-29.6/ay (kötü %10: %-30.4), düşüş %95.6, kasa x0.04, en kötü ay %-41.7, artı ay 1/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-22.9/ay (kötü %10: %-23.5), düşüş %98.4, kasa x0.02 | doğr %-32.9/ay (kötü %10: %-33.3), düşüş %97.2, kasa x0.03, en kötü ay %-45.3, artı ay 1/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-29.4/ay (kötü %10: %-30.0), düşüş %99.6, kasa x0.00 | doğr %-35.2/ay (kötü %10: %-35.8), düşüş %98.0, kasa x0.02, en kötü ay %-47.5, artı ay 1/9 · likidasyon 0
+
+15m · A2 EMA99 dokunup doğru tarafta kapanış · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 136275 işlem (67278 long), ortalama %-0.131, kazanan %42.0
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-14.2/ay (kötü %10: %-15.4), düşüş %91.1, kasa x0.09 | doğr %-11.0/ay (kötü %10: %-15.7), düşüş %65.0, kasa x0.35, en kötü ay %-28.2, artı ay 2/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-13.1/ay (kötü %10: %-13.9), düşüş %88.9, kasa x0.11 | doğr %-15.3/ay (kötü %10: %-19.4), düşüş %76.5, kasa x0.22, en kötü ay %-32.6, artı ay 1/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-12.0/ay (kötü %10: %-13.8), düşüş %86.9, kasa x0.13 | doğr %-15.4/ay (kötü %10: %-17.6), düşüş %77.7, kasa x0.22, en kötü ay %-32.9, artı ay 0/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-6.9/ay (kötü %10: %-7.7), düşüş %67.2, kasa x0.32 | doğr %-8.1/ay (kötü %10: %-12.2), düşüş %52.6, kasa x0.47, en kötü ay %-21.2, artı ay 1/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-6.4/ay (kötü %10: %-7.4), düşüş %62.3, kasa x0.34 | doğr %-7.9/ay (kötü %10: %-10.9), düşüş %49.6, kasa x0.48, en kötü ay %-16.1, artı ay 0/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-3.3/ay (kötü %10: %-3.9), düşüş %40.4, kasa x0.59 | doğr %-4.0/ay (kötü %10: %-4.8), düşüş %28.4, kasa x0.69, en kötü ay %-8.4, artı ay 0/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-9.1/ay (kötü %10: %-10.4), düşüş %77.6, kasa x0.22 | doğr %-10.7/ay (kötü %10: %-12.8), düşüş %60.4, kasa x0.36, en kötü ay %-22.6, artı ay 0/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-10.2/ay (kötü %10: %-10.9), düşüş %80.5, kasa x0.18 | doğr %-9.9/ay (kötü %10: %-10.8), düşüş %59.0, kasa x0.39, en kötü ay %-16.1, artı ay 0/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-12.3/ay (kötü %10: %-13.4), düşüş %87.7, kasa x0.12 | doğr %-8.9/ay (kötü %10: %-9.4), düşüş %55.4, kasa x0.43, en kötü ay %-19.4, artı ay 1/9 · likidasyon 1
+
+15m · A2 EMA99 dokunup doğru tarafta kapanış · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 219791 işlem (108662 long), ortalama %-0.161, kazanan %19.5
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-39.9/ay (kötü %10: %-41.8), düşüş %100.0, kasa x0.00 | doğr %-40.7/ay (kötü %10: %-43.3), düşüş %99.0, kasa x0.01, en kötü ay %-52.6, artı ay 1/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-38.3/ay (kötü %10: %-39.7), düşüş %100.0, kasa x0.00 | doğr %-50.6/ay (kötü %10: %-52.6), düşüş %99.8, kasa x0.00, en kötü ay %-65.5, artı ay 1/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-33.3/ay (kötü %10: %-34.5), düşüş %99.8, kasa x0.00 | doğr %-42.8/ay (kötü %10: %-43.7), düşüş %99.3, kasa x0.01, en kötü ay %-55.4, artı ay 0/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-21.3/ay (kötü %10: %-22.2), düşüş %97.8, kasa x0.02 | doğr %-29.3/ay (kötü %10: %-29.9), düşüş %95.3, kasa x0.04, en kötü ay %-39.5, artı ay 0/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-20.4/ay (kötü %10: %-20.8), düşüş %97.3, kasa x0.03 | doğr %-27.0/ay (kötü %10: %-28.1), düşüş %94.1, kasa x0.06, en kötü ay %-36.8, artı ay 0/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-11.1/ay (kötü %10: %-11.3), düşüş %84.3, kasa x0.15 | doğr %-14.9/ay (kötü %10: %-15.7), düşüş %76.3, kasa x0.23, en kötü ay %-21.4, artı ay 0/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-27.2/ay (kötü %10: %-28.0), düşüş %99.3, kasa x0.01 | doğr %-35.2/ay (kötü %10: %-36.3), düşüş %98.0, kasa x0.02, en kötü ay %-46.7, artı ay 0/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-27.7/ay (kötü %10: %-27.9), düşüş %99.4, kasa x0.01 | doğr %-36.8/ay (kötü %10: %-37.2), düşüş %98.4, kasa x0.02, en kötü ay %-46.4, artı ay 1/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-35.9/ay (kötü %10: %-36.8), düşüş %99.9, kasa x0.00 | doğr %-38.1/ay (kötü %10: %-39.0), düşüş %98.6, kasa x0.01, en kötü ay %-46.5, artı ay 1/9 · likidasyon 0
+
+15m · B1 kırılan tepe/dibe limit · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 95244 işlem (46810 long), ortalama %-0.044, kazanan %56.0
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %0.6/ay (kötü %10: %-1.9), düşüş %57.6, kasa x1.10 | doğr %-3.5/ay (kötü %10: %-5.5), düşüş %40.2, kasa x0.73, en kötü ay %-20.2, artı ay 3/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %1.4/ay (kötü %10: %-0.5), düşüş %36.9, kasa x1.25 | doğr %-2.6/ay (kötü %10: %-8.3), düşüş %30.1, kasa x0.79, en kötü ay %-16.3, artı ay 3/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %1.8/ay (kötü %10: %0.6), düşüş %37.5, kasa x1.34 | doğr %-4.0/ay (kötü %10: %-7.0), düşüş %33.0, kasa x0.70, en kötü ay %-19.4, artı ay 3/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %1.9/ay (kötü %10: %-0.4), düşüş %24.3, kasa x1.35 | doğr %-1.4/ay (kötü %10: %-1.8), düşüş %14.6, kasa x0.88, en kötü ay %-8.0, artı ay 3/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-0.3/ay (kötü %10: %-1.8), düşüş %22.7, kasa x0.95 | doğr %-0.5/ay (kötü %10: %-1.3), düşüş %13.4, kasa x0.96, en kötü ay %-6.4, artı ay 4/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-0.3/ay (kötü %10: %-0.7), düşüş %14.4, kasa x0.96 | doğr %-0.4/ay (kötü %10: %-0.8), düşüş %8.3, kasa x0.97, en kötü ay %-5.3, artı ay 3/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-0.9/ay (kötü %10: %-2.2), düşüş %32.4, kasa x0.87 | doğr %-0.1/ay (kötü %10: %-1.8), düşüş %18.0, kasa x0.99, en kötü ay %-8.8, artı ay 4/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-1.8/ay (kötü %10: %-2.9), düşüş %32.9, kasa x0.75 | doğr %-2.1/ay (kötü %10: %-3.2), düşüş %18.7, kasa x0.82, en kötü ay %-10.3, artı ay 3/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-2.2/ay (kötü %10: %-3.2), düşüş %55.1, kasa x0.70 | doğr %-3.1/ay (kötü %10: %-3.7), düşüş %22.6, kasa x0.76, en kötü ay %-13.7, artı ay 3/9 · likidasyon 0
+
+15m · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 131603 işlem (64601 long), ortalama %-0.063, kazanan %30.6
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-4.7/ay (kötü %10: %-5.1), düşüş %66.1, kasa x0.46 | doğr %-13.0/ay (kötü %10: %-15.8), düşüş %71.4, kasa x0.28, en kötü ay %-32.8, artı ay 2/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-4.9/ay (kötü %10: %-6.2), düşüş %65.2, kasa x0.45 | doğr %-13.8/ay (kötü %10: %-16.6), düşüş %73.6, kasa x0.26, en kötü ay %-30.8, artı ay 1/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-5.0/ay (kötü %10: %-7.4), düşüş %63.9, kasa x0.44 | doğr %-14.9/ay (kötü %10: %-15.0), düşüş %72.2, kasa x0.23, en kötü ay %-30.4, artı ay 1/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-3.6/ay (kötü %10: %-3.9), düşüş %48.7, kasa x0.56 | doğr %-7.1/ay (kötü %10: %-8.3), düşüş %47.1, kasa x0.52, en kötü ay %-16.9, artı ay 1/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-3.5/ay (kötü %10: %-3.9), düşüş %45.7, kasa x0.56 | doğr %-4.7/ay (kötü %10: %-6.7), düşüş %33.4, kasa x0.65, en kötü ay %-12.2, artı ay 3/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-2.0/ay (kötü %10: %-2.2), düşüş %29.0, kasa x0.72 | doğr %-2.4/ay (kötü %10: %-3.4), düşüş %19.2, kasa x0.80, en kötü ay %-6.6, artı ay 3/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-4.6/ay (kötü %10: %-5.2), düşüş %56.9, kasa x0.47 | doğr %-6.3/ay (kötü %10: %-9.0), düşüş %43.9, kasa x0.55, en kötü ay %-15.8, artı ay 2/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-5.7/ay (kötü %10: %-5.9), düşüş %63.7, kasa x0.39 | doğr %-7.8/ay (kötü %10: %-8.9), düşüş %50.4, kasa x0.48, en kötü ay %-14.9, artı ay 2/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-5.3/ay (kötü %10: %-5.4), düşüş %64.2, kasa x0.42 | doğr %-9.5/ay (kötü %10: %-10.2), düşüş %56.7, kasa x0.41, en kötü ay %-21.8, artı ay 1/9 · likidasyon 0
+
+15m · B2 kırılan tepe/dibe dokunup doğru tarafta kapanış · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 66399 işlem (32476 long), ortalama %-0.114, kazanan %61.3
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-4.5/ay (kötü %10: %-7.0), düşüş %73.4, kasa x0.48 | doğr %-11.2/ay (kötü %10: %-12.5), düşüş %63.7, kasa x0.34, en kötü ay %-30.3, artı ay 1/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-3.4/ay (kötü %10: %-4.9), düşüş %56.8, kasa x0.57 | doğr %-9.2/ay (kötü %10: %-12.3), düşüş %58.1, kasa x0.42, en kötü ay %-24.2, artı ay 2/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-4.5/ay (kötü %10: %-6.1), düşüş %61.8, kasa x0.48 | doğr %-9.2/ay (kötü %10: %-10.1), düşüş %57.2, kasa x0.42, en kötü ay %-24.6, artı ay 1/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-2.0/ay (kötü %10: %-2.7), düşüş %40.6, kasa x0.72 | doğr %-5.1/ay (kötü %10: %-5.8), düşüş %35.1, kasa x0.62, en kötü ay %-13.4, artı ay 2/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-3.0/ay (kötü %10: %-3.2), düşüş %39.8, kasa x0.61 | doğr %-4.1/ay (kötü %10: %-4.7), düşüş %30.7, kasa x0.69, en kötü ay %-11.6, artı ay 1/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-1.6/ay (kötü %10: %-1.8), düşüş %25.1, kasa x0.78 | doğr %-2.1/ay (kötü %10: %-2.3), düşüş %17.0, kasa x0.83, en kötü ay %-5.4, artı ay 1/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-3.6/ay (kötü %10: %-5.4), düşüş %52.2, kasa x0.55 | doğr %-5.6/ay (kötü %10: %-6.5), düşüş %40.2, kasa x0.60, en kötü ay %-14.7, artı ay 1/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-5.2/ay (kötü %10: %-5.6), düşüş %57.4, kasa x0.43 | doğr %-6.8/ay (kötü %10: %-7.6), düşüş %45.9, kasa x0.53, en kötü ay %-13.3, artı ay 0/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-6.4/ay (kötü %10: %-8.2), düşüş %73.2, kasa x0.35 | doğr %-8.1/ay (kötü %10: %-8.9), düşüş %49.7, kasa x0.47, en kötü ay %-23.1, artı ay 1/9 · likidasyon 0
+
+15m · B2 kırılan tepe/dibe dokunup doğru tarafta kapanış · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 88351 işlem (43717 long), ortalama %-0.141, kazanan %35.0
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-21.0/ay (kötü %10: %-22.1), düşüş %97.4, kasa x0.02 | doğr %-24.0/ay (kötü %10: %-26.1), düşüş %91.4, kasa x0.08, en kötü ay %-45.3, artı ay 1/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-19.0/ay (kötü %10: %-19.5), düşüş %95.5, kasa x0.03 | doğr %-27.6/ay (kötü %10: %-29.1), düşüş %94.5, kasa x0.05, en kötü ay %-38.9, artı ay 1/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-19.1/ay (kötü %10: %-20.4), düşüş %96.0, kasa x0.03 | doğr %-26.7/ay (kötü %10: %-28.4), düşüş %93.8, kasa x0.06, en kötü ay %-39.5, artı ay 0/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-10.4/ay (kötü %10: %-10.8), düşüş %80.3, kasa x0.17 | doğr %-15.0/ay (kötü %10: %-15.4), düşüş %76.2, kasa x0.23, en kötü ay %-21.6, artı ay 1/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-9.5/ay (kötü %10: %-10.0), düşüş %79.2, kasa x0.20 | doğr %-12.8/ay (kötü %10: %-13.6), düşüş %69.4, kasa x0.29, en kötü ay %-17.6, artı ay 0/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-5.1/ay (kötü %10: %-5.3), düşüş %55.9, kasa x0.43 | doğr %-6.7/ay (kötü %10: %-7.2), düşüş %45.5, kasa x0.54, en kötü ay %-9.6, artı ay 0/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-13.1/ay (kötü %10: %-14.2), düşüş %89.3, kasa x0.11 | doğr %-17.5/ay (kötü %10: %-18.6), düşüş %81.8, kasa x0.18, en kötü ay %-23.9, artı ay 0/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-13.2/ay (kötü %10: %-13.4), düşüş %89.5, kasa x0.10 | doğr %-18.6/ay (kötü %10: %-19.1), düşüş %84.3, kasa x0.16, en kötü ay %-26.3, artı ay 0/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-17.1/ay (kötü %10: %-18.0), düşüş %94.9, kasa x0.05 | doğr %-20.9/ay (kötü %10: %-21.3), düşüş %87.3, kasa x0.12, en kötü ay %-35.8, artı ay 1/9 · likidasyon 0
+
+1h · A1 EMA99 seviyesine limit · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 115324 işlem (58514 long), ortalama %-0.090, kazanan %20.0
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-8.5/ay (kötü %10: %-10.7), düşüş %77.5, kasa x0.24 | doğr %-7.6/ay (kötü %10: %-11.5), düşüş %54.4, kasa x0.49, en kötü ay %-28.1, artı ay 2/9 · likidasyon 1
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-6.9/ay (kötü %10: %-8.8), düşüş %65.6, kasa x0.32 | doğr %-6.8/ay (kötü %10: %-11.2), düşüş %56.8, kasa x0.53, en kötü ay %-27.0, artı ay 2/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-6.6/ay (kötü %10: %-7.7), düşüş %64.0, kasa x0.34 | doğr %-7.0/ay (kötü %10: %-10.9), düşüş %51.9, kasa x0.52, en kötü ay %-27.4, artı ay 2/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-4.2/ay (kötü %10: %-4.7), düşüş %46.4, kasa x0.50 | doğr %-4.1/ay (kötü %10: %-5.3), düşüş %34.4, kasa x0.68, en kötü ay %-15.6, artı ay 2/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-2.0/ay (kötü %10: %-2.4), düşüş %32.5, kasa x0.73 | doğr %-2.7/ay (kötü %10: %-3.5), düşüş %27.3, kasa x0.78, en kötü ay %-14.3, artı ay 3/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-1.2/ay (kötü %10: %-1.6), düşüş %20.6, kasa x0.82 | doğr %-1.7/ay (kötü %10: %-1.9), düşüş %15.9, kasa x0.86, en kötü ay %-7.6, artı ay 3/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-2.9/ay (kötü %10: %-3.1), düşüş %42.1, kasa x0.63 | doğr %-4.6/ay (kötü %10: %-6.2), düşüş %36.7, kasa x0.66, en kötü ay %-20.7, artı ay 3/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-4.1/ay (kötü %10: %-4.3), düşüş %48.7, kasa x0.51 | doğr %-5.0/ay (kötü %10: %-5.7), düşüş %36.3, kasa x0.63, en kötü ay %-15.0, artı ay 2/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-4.4/ay (kötü %10: %-5.2), düşüş %49.5, kasa x0.49 | doğr %-5.6/ay (kötü %10: %-7.3), düşüş %41.1, kasa x0.59, en kötü ay %-17.3, artı ay 2/9 · likidasyon 1
+
+1h · A1 EMA99 seviyesine limit · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 119909 işlem (61163 long), ortalama %-0.063, kazanan %14.7
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-0.3/ay (kötü %10: %-2.7), düşüş %37.0, kasa x0.96 | doğr %-9.7/ay (kötü %10: %-11.7), düşüş %60.1, kasa x0.40, en kötü ay %-21.5, artı ay 2/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-2.0/ay (kötü %10: %-3.6), düşüş %42.8, kasa x0.73 | doğr %-12.6/ay (kötü %10: %-14.0), düşüş %70.9, kasa x0.30, en kötü ay %-27.8, artı ay 2/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-2.1/ay (kötü %10: %-3.8), düşüş %42.7, kasa x0.71 | doğr %-12.5/ay (kötü %10: %-13.5), düşüş %69.1, kasa x0.30, en kötü ay %-27.3, artı ay 2/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-1.7/ay (kötü %10: %-2.5), düşüş %29.7, kasa x0.75 | doğr %-6.4/ay (kötü %10: %-6.9), düşüş %45.2, kasa x0.55, en kötü ay %-15.0, artı ay 2/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %0.0/ay (kötü %10: %-1.2), düşüş %20.2, kasa x1.00 | doğr %-4.4/ay (kötü %10: %-5.2), düşüş %33.6, kasa x0.67, en kötü ay %-12.4, artı ay 2/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-0.1/ay (kötü %10: %-0.3), düşüş %12.1, kasa x0.99 | doğr %-2.6/ay (kötü %10: %-3.0), düşüş %19.4, kasa x0.79, en kötü ay %-6.4, artı ay 2/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-0.7/ay (kötü %10: %-1.4), düşüş %26.1, kasa x0.89 | doğr %-6.1/ay (kötü %10: %-6.9), düşüş %43.5, kasa x0.57, en kötü ay %-17.1, artı ay 2/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-0.3/ay (kötü %10: %-0.8), düşüş %31.4, kasa x0.96 | doğr %-6.7/ay (kötü %10: %-7.3), düşüş %48.0, kasa x0.54, en kötü ay %-14.0, artı ay 1/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %0.3/ay (kötü %10: %-1.3), düşüş %27.8, kasa x1.05 | doğr %-7.6/ay (kötü %10: %-8.6), düşüş %50.1, kasa x0.49, en kötü ay %-16.7, artı ay 2/9 · likidasyon 0
+
+1h · A2 EMA99 dokunup doğru tarafta kapanış · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 51942 işlem (26604 long), ortalama %-0.128, kazanan %32.7
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-9.4/ay (kötü %10: %-10.3), düşüş %78.2, kasa x0.21 | doğr %-5.3/ay (kötü %10: %-9.0), düşüş %46.4, kasa x0.61, en kötü ay %-23.6, artı ay 3/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-6.8/ay (kötü %10: %-8.3), düşüş %67.7, kasa x0.32 | doğr %-7.5/ay (kötü %10: %-12.7), düşüş %52.9, kasa x0.50, en kötü ay %-25.6, artı ay 3/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-6.8/ay (kötü %10: %-8.5), düşüş %67.7, kasa x0.32 | doğr %-9.2/ay (kötü %10: %-9.7), düşüş %59.9, kasa x0.42, en kötü ay %-28.3, artı ay 2/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-4.2/ay (kötü %10: %-4.7), düşüş %49.9, kasa x0.50 | doğr %-3.5/ay (kötü %10: %-6.2), düşüş %29.7, kasa x0.73, en kötü ay %-13.3, artı ay 3/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-4.8/ay (kötü %10: %-5.2), düşüş %50.4, kasa x0.45 | doğr %-3.2/ay (kötü %10: %-4.4), düşüş %29.4, kasa x0.75, en kötü ay %-13.7, artı ay 3/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-2.6/ay (kötü %10: %-2.7), düşüş %32.6, kasa x0.66 | doğr %-1.8/ay (kötü %10: %-2.2), düşüş %15.4, kasa x0.85, en kötü ay %-6.2, artı ay 2/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-6.9/ay (kötü %10: %-7.7), düşüş %67.7, kasa x0.32 | doğr %-4.8/ay (kötü %10: %-7.5), düşüş %41.4, kasa x0.64, en kötü ay %-17.7, artı ay 3/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-5.1/ay (kötü %10: %-5.9), düşüş %54.8, kasa x0.44 | doğr %-4.5/ay (kötü %10: %-5.7), düşüş %34.8, kasa x0.66, en kötü ay %-15.1, artı ay 2/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-5.8/ay (kötü %10: %-7.8), düşüş %61.3, kasa x0.38 | doğr %-3.3/ay (kötü %10: %-5.3), düşüş %27.4, kasa x0.74, en kötü ay %-16.5, artı ay 2/9 · likidasyon 0
+
+1h · A2 EMA99 dokunup doğru tarafta kapanış · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 65106 işlem (33678 long), ortalama %-0.101, kazanan %21.0
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-6.7/ay (kötü %10: %-8.7), düşüş %73.2, kasa x0.33 | doğr %-11.5/ay (kötü %10: %-12.0), düşüş %64.6, kasa x0.33, en kötü ay %-24.3, artı ay 1/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-8.0/ay (kötü %10: %-9.7), düşüş %76.9, kasa x0.26 | doğr %-12.9/ay (kötü %10: %-14.1), düşüş %71.1, kasa x0.29, en kötü ay %-29.2, artı ay 1/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-8.3/ay (kötü %10: %-10.0), düşüş %76.6, kasa x0.25 | doğr %-13.6/ay (kötü %10: %-14.4), düşüş %72.3, kasa x0.27, en kötü ay %-28.0, artı ay 2/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-4.9/ay (kötü %10: %-5.5), düşüş %56.1, kasa x0.45 | doğr %-6.8/ay (kötü %10: %-7.1), düşüş %46.2, kasa x0.53, en kötü ay %-16.1, artı ay 1/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-5.3/ay (kötü %10: %-6.2), düşüş %58.3, kasa x0.42 | doğr %-6.7/ay (kötü %10: %-6.9), düşüş %46.2, kasa x0.53, en kötü ay %-12.4, artı ay 1/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-2.8/ay (kötü %10: %-3.4), düşüş %38.0, kasa x0.63 | doğr %-3.4/ay (kötü %10: %-3.6), düşüş %26.4, kasa x0.73, en kötü ay %-6.6, artı ay 1/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-7.9/ay (kötü %10: %-8.3), düşüş %72.0, kasa x0.27 | doğr %-9.8/ay (kötü %10: %-11.2), düşüş %59.8, kasa x0.40, en kötü ay %-17.2, artı ay 1/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-6.1/ay (kötü %10: %-6.3), düşüş %64.3, kasa x0.37 | doğr %-8.9/ay (kötü %10: %-10.0), düşüş %56.6, kasa x0.43, en kötü ay %-20.1, artı ay 1/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-4.5/ay (kötü %10: %-4.8), düşüş %56.8, kasa x0.48 | doğr %-9.4/ay (kötü %10: %-9.7), düşüş %58.8, kasa x0.41, en kötü ay %-22.1, artı ay 1/9 · likidasyon 0
+
+1h · B1 kırılan tepe/dibe limit · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 32929 işlem (17209 long), ortalama %0.034, kazanan %49.6
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %8.6/ay (kötü %10: %5.3), düşüş %28.3, kasa x3.75 | doğr %-2.3/ay (kötü %10: %-4.6), düşüş %31.3, kasa x0.81, en kötü ay %-29.4, artı ay 4/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %4.2/ay (kötü %10: %1.5), düşüş %31.8, kasa x1.93 | doğr %-0.9/ay (kötü %10: %-2.7), düşüş %21.3, kasa x0.92, en kötü ay %-21.3, artı ay 4/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %3.9/ay (kötü %10: %3.2), düşüş %23.7, kasa x1.86 | doğr %-1.0/ay (kötü %10: %-3.1), düşüş %20.5, kasa x0.92, en kötü ay %-16.9, artı ay 4/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %3.3/ay (kötü %10: %1.4), düşüş %20.7, kasa x1.68 | doğr %-0.1/ay (kötü %10: %-2.1), düşüş %11.4, kasa x0.99, en kötü ay %-8.8, artı ay 4/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %0.6/ay (kötü %10: %-0.6), düşüş %20.3, kasa x1.10 | doğr %-1.8/ay (kötü %10: %-2.9), düşüş %15.5, kasa x0.85, en kötü ay %-9.2, artı ay 3/9 · likidasyon 0
+  R5 R4, risk %1: öğr %0.0/ay (kötü %10: %-0.2), düşüş %15.1, kasa x1.01 | doğr %-1.2/ay (kötü %10: %-1.4), düşüş %9.3, kasa x0.90, en kötü ay %-4.9, artı ay 3/9 · likidasyon 0
+  R6 R4, risk %3: öğr %0.4/ay (kötü %10: %-2.1), düşüş %30.1, kasa x1.07 | doğr %-2.2/ay (kötü %10: %-4.0), düşüş %19.3, kasa x0.82, en kötü ay %-14.7, artı ay 4/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %3.2/ay (kötü %10: %2.0), düşüş %16.8, kasa x1.65 | doğr %-1.0/ay (kötü %10: %-1.6), düşüş %16.1, kasa x0.91, en kötü ay %-9.1, artı ay 3/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %4.7/ay (kötü %10: %3.5), düşüş %21.2, kasa x2.08 | doğr %-2.2/ay (kötü %10: %-3.1), düşüş %21.4, kasa x0.82, en kötü ay %-21.3, artı ay 3/9 · likidasyon 0
+
+1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 38892 işlem (20645 long), ortalama %0.031, kazanan %33.1
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %14.4/ay (kötü %10: %13.3), düşüş %22.8, kasa x8.62 | doğr %0.5/ay (kötü %10: %-3.9), düşüş %23.8, kasa x1.04, en kötü ay %-24.5, artı ay 4/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %8.8/ay (kötü %10: %7.7), düşüş %22.8, kasa x3.86 | doğr %-1.9/ay (kötü %10: %-6.2), düşüş %34.2, kasa x0.84, en kötü ay %-27.4, artı ay 5/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %8.5/ay (kötü %10: %6.9), düşüş %23.8, kasa x3.69 | doğr %-1.2/ay (kötü %10: %-5.5), düşüş %26.7, kasa x0.90, en kötü ay %-22.7, artı ay 4/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %7.6/ay (kötü %10: %6.0), düşüş %18.1, kasa x3.23 | doğr %-1.9/ay (kötü %10: %-3.9), düşüş %21.9, kasa x0.84, en kötü ay %-18.8, artı ay 4/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %6.9/ay (kötü %10: %5.2), düşüş %8.1, kasa x2.91 | doğr %-1.9/ay (kötü %10: %-2.8), düşüş %20.5, kasa x0.84, en kötü ay %-13.5, artı ay 4/9 · likidasyon 0
+  R5 R4, risk %1: öğr %3.1/ay (kötü %10: %2.6), düşüş %2.8, kasa x1.63 | doğr %-1.2/ay (kötü %10: %-1.8), düşüş %12.9, kasa x0.90, en kötü ay %-8.2, artı ay 4/9 · likidasyon 0
+  R6 R4, risk %3: öğr %9.2/ay (kötü %10: %6.8), düşüş %10.5, kasa x4.07 | doğr %-2.2/ay (kötü %10: %-3.3), düşüş %25.9, kasa x0.82, en kötü ay %-15.5, artı ay 4/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %7.9/ay (kötü %10: %6.1), düşüş %20.6, kasa x3.35 | doğr %-1.8/ay (kötü %10: %-2.7), düşüş %27.4, kasa x0.85, en kötü ay %-18.2, artı ay 4/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %9.6/ay (kötü %10: %8.5), düşüş %18.0, kasa x4.35 | doğr %-0.4/ay (kötü %10: %-0.9), düşüş %19.0, kasa x0.96, en kötü ay %-18.2, artı ay 5/9 · likidasyon 0
+
+1h · B2 kırılan tepe/dibe dokunup doğru tarafta kapanış · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 22687 işlem (11715 long), ortalama %-0.043, kazanan %54.4
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-2.5/ay (kötü %10: %-4.6), düşüş %51.9, kasa x0.67 | doğr %-2.5/ay (kötü %10: %-4.7), düşüş %28.1, kasa x0.79, en kötü ay %-20.1, artı ay 3/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-0.7/ay (kötü %10: %-3.8), düşüş %36.3, kasa x0.89 | doğr %-3.6/ay (kötü %10: %-8.0), düşüş %40.4, kasa x0.72, en kötü ay %-17.7, artı ay 3/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-0.8/ay (kötü %10: %-2.4), düşüş %29.2, kasa x0.87 | doğr %-5.6/ay (kötü %10: %-8.1), düşüş %43.2, kasa x0.59, en kötü ay %-20.3, artı ay 2/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-1.4/ay (kötü %10: %-2.5), düşüş %26.6, kasa x0.80 | doğr %-1.6/ay (kötü %10: %-3.5), düşüş %22.6, kasa x0.87, en kötü ay %-10.3, artı ay 3/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-2.2/ay (kötü %10: %-2.3), düşüş %31.0, kasa x0.70 | doğr %-1.2/ay (kötü %10: %-2.5), düşüş %11.3, kasa x0.89, en kötü ay %-7.7, artı ay 4/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-1.3/ay (kötü %10: %-1.5), düşüş %19.8, kasa x0.81 | doğr %-1.1/ay (kötü %10: %-1.5), düşüş %8.7, kasa x0.91, en kötü ay %-4.7, artı ay 3/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-2.6/ay (kötü %10: %-3.3), düşüş %36.3, kasa x0.66 | doğr %-1.5/ay (kötü %10: %-3.3), düşüş %17.2, kasa x0.87, en kötü ay %-12.1, artı ay 3/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-1.8/ay (kötü %10: %-2.5), düşüş %28.5, kasa x0.75 | doğr %-1.7/ay (kötü %10: %-2.4), düşüş %18.7, kasa x0.85, en kötü ay %-9.2, artı ay 2/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-1.8/ay (kötü %10: %-2.6), düşüş %35.5, kasa x0.75 | doğr %-2.4/ay (kötü %10: %-2.8), düşüş %21.5, kasa x0.81, en kötü ay %-15.9, artı ay 2/9 · likidasyon 0
+
+1h · B2 kırılan tepe/dibe dokunup doğru tarafta kapanış · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 26834 işlem (13959 long), ortalama %-0.047, kazanan %35.7
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-0.7/ay (kötü %10: %-2.3), düşüş %52.6, kasa x0.90 | doğr %-5.7/ay (kötü %10: %-6.9), düşüş %37.0, kasa x0.59, en kötü ay %-27.2, artı ay 3/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %0.4/ay (kötü %10: %-0.3), düşüş %37.0, kasa x1.06 | doğr %-6.3/ay (kötü %10: %-9.5), düşüş %45.3, kasa x0.55, en kötü ay %-26.8, artı ay 3/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %0.1/ay (kötü %10: %-1.1), düşüş %36.2, kasa x1.01 | doğr %-6.8/ay (kötü %10: %-7.8), düşüş %49.3, kasa x0.53, en kötü ay %-25.4, artı ay 3/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %0.4/ay (kötü %10: %-0.2), düşüş %26.6, kasa x1.06 | doğr %-3.1/ay (kötü %10: %-4.9), düşüş %25.2, kasa x0.76, en kötü ay %-14.3, artı ay 3/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %-1.0/ay (kötü %10: %-1.6), düşüş %26.5, kasa x0.85 | doğr %-3.7/ay (kötü %10: %-4.5), düşüş %27.6, kasa x0.71, en kötü ay %-10.2, artı ay 2/9 · likidasyon 0
+  R5 R4, risk %1: öğr %-0.5/ay (kötü %10: %-0.7), düşüş %17.3, kasa x0.92 | doğr %-1.9/ay (kötü %10: %-2.3), düşüş %14.8, kasa x0.84, en kötü ay %-5.3, artı ay 2/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-1.7/ay (kötü %10: %-2.3), düşüş %33.2, kasa x0.76 | doğr %-5.3/ay (kötü %10: %-6.4), düşüş %38.2, kasa x0.61, en kötü ay %-14.4, artı ay 2/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-0.3/ay (kötü %10: %-0.7), düşüş %33.9, kasa x0.95 | doğr %-4.9/ay (kötü %10: %-5.3), düşüş %38.1, kasa x0.64, en kötü ay %-15.8, artı ay 2/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %1.5/ay (kötü %10: %1.1), düşüş %33.5, kasa x1.28 | doğr %-5.5/ay (kötü %10: %-6.0), düşüş %40.6, kasa x0.60, en kötü ay %-26.7, artı ay 3/9 · likidasyon 0
+
+4h · A1 EMA99 seviyesine limit · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 24648 işlem (12774 long), ortalama %0.048, kazanan %25.8
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-2.3/ay (kötü %10: %-7.5), düşüş %51.9, kasa x0.69 | doğr %-1.0/ay (kötü %10: %-5.2), düşüş %19.6, kasa x0.91, en kötü ay %-16.8, artı ay 4/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-0.3/ay (kötü %10: %-4.1), düşüş %27.1, kasa x0.95 | doğr %-0.4/ay (kötü %10: %-4.4), düşüş %18.7, kasa x0.96, en kötü ay %-15.1, artı ay 4/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-0.7/ay (kötü %10: %-3.3), düşüş %30.2, kasa x0.89 | doğr %0.1/ay (kötü %10: %-3.1), düşüş %13.9, kasa x1.00, en kötü ay %-12.1, artı ay 4/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-1.0/ay (kötü %10: %-2.1), düşüş %25.0, kasa x0.85 | doğr %-0.2/ay (kötü %10: %-2.8), düşüş %12.2, kasa x0.99, en kötü ay %-8.7, artı ay 4/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %0.5/ay (kötü %10: %-1.0), düşüş %18.5, kasa x1.08 | doğr %0.4/ay (kötü %10: %-1.0), düşüş %11.2, kasa x1.04, en kötü ay %-9.2, artı ay 4/9 · likidasyon 0
+  R5 R4, risk %1: öğr %0.6/ay (kötü %10: %-0.1), düşüş %11.5, kasa x1.11 | doğr %0.5/ay (kötü %10: %-1.2), düşüş %9.4, kasa x1.05, en kötü ay %-5.6, artı ay 5/9 · likidasyon 0
+  R6 R4, risk %3: öğr %0.5/ay (kötü %10: %-0.4), düşüş %20.6, kasa x1.08 | doğr %1.4/ay (kötü %10: %-0.9), düşüş %11.2, kasa x1.13, en kötü ay %-9.7, artı ay 5/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-0.3/ay (kötü %10: %-0.7), düşüş %20.3, kasa x0.95 | doğr %0.4/ay (kötü %10: %-0.1), düşüş %11.0, kasa x1.03, en kötü ay %-9.4, artı ay 5/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-2.5/ay (kötü %10: %-3.2), düşüş %38.3, kasa x0.67 | doğr %-0.1/ay (kötü %10: %-1.4), düşüş %14.7, kasa x0.99, en kötü ay %-12.1, artı ay 4/9 · likidasyon 1
+
+4h · A1 EMA99 seviyesine limit · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 27130 işlem (14163 long), ortalama %0.077, kazanan %17.4
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %4.8/ay (kötü %10: %3.0), düşüş %23.5, kasa x2.13 | doğr %-0.1/ay (kötü %10: %-4.2), düşüş %21.0, kasa x0.99, en kötü ay %-15.3, artı ay 4/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %4.8/ay (kötü %10: %2.9), düşüş %16.0, kasa x2.11 | doğr %-0.7/ay (kötü %10: %-3.4), düşüş %22.5, kasa x0.93, en kötü ay %-15.7, artı ay 4/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %4.9/ay (kötü %10: %2.9), düşüş %16.0, kasa x2.16 | doğr %-0.5/ay (kötü %10: %-2.0), düşüş %16.9, kasa x0.96, en kötü ay %-13.6, artı ay 4/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %4.3/ay (kötü %10: %2.7), düşüş %15.7, kasa x1.96 | doğr %-0.7/ay (kötü %10: %-1.3), düşüş %16.2, kasa x0.94, en kötü ay %-11.2, artı ay 4/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %3.0/ay (kötü %10: %2.1), düşüş %13.0, kasa x1.60 | doğr %0.5/ay (kötü %10: %-0.6), düşüş %11.6, kasa x1.05, en kötü ay %-5.9, artı ay 5/9 · likidasyon 0
+  R5 R4, risk %1: öğr %1.6/ay (kötü %10: %1.3), düşüş %5.9, kasa x1.28 | doğr %1.0/ay (kötü %10: %0.1), düşüş %6.5, kasa x1.09, en kötü ay %-3.6, artı ay 6/9 · likidasyon 0
+  R6 R4, risk %3: öğr %2.7/ay (kötü %10: %1.9), düşüş %13.9, kasa x1.52 | doğr %0.3/ay (kötü %10: %-0.7), düşüş %13.0, kasa x1.03, en kötü ay %-7.1, artı ay 5/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %4.7/ay (kötü %10: %3.7), düşüş %12.8, kasa x2.08 | doğr %4.9/ay (kötü %10: %2.1), düşüş %8.5, kasa x1.54, en kötü ay %-8.5, artı ay 6/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %3.4/ay (kötü %10: %2.5), düşüş %18.8, kasa x1.71 | doğr %1.3/ay (kötü %10: %-0.1), düşüş %9.7, kasa x1.12, en kötü ay %-8.7, artı ay 6/9 · likidasyon 0
+
+4h · A2 EMA99 dokunup doğru tarafta kapanış · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 12355 işlem (6472 long), ortalama %0.176, kazanan %33.4
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-3.0/ay (kötü %10: %-5.2), düşüş %39.6, kasa x0.62 | doğr %1.0/ay (kötü %10: %-1.6), düşüş %23.8, kasa x1.09, en kötü ay %-17.1, artı ay 5/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %-1.0/ay (kötü %10: %-2.1), düşüş %28.2, kasa x0.85 | doğr %-0.4/ay (kötü %10: %-2.3), düşüş %23.7, kasa x0.97, en kötü ay %-19.3, artı ay 4/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %-1.0/ay (kötü %10: %-3.6), düşüş %33.6, kasa x0.85 | doğr %-0.0/ay (kötü %10: %-2.5), düşüş %29.7, kasa x1.00, en kötü ay %-16.4, artı ay 4/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %-0.9/ay (kötü %10: %-1.8), düşüş %25.2, kasa x0.87 | doğr %-0.3/ay (kötü %10: %-0.8), düşüş %14.4, kasa x0.98, en kötü ay %-10.0, artı ay 4/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %0.4/ay (kötü %10: %-1.4), düşüş %13.6, kasa x1.07 | doğr %0.0/ay (kötü %10: %-1.1), düşüş %16.2, kasa x1.00, en kötü ay %-13.3, artı ay 4/9 · likidasyon 0
+  R5 R4, risk %1: öğr %0.1/ay (kötü %10: %-0.5), düşüş %8.2, kasa x1.01 | doğr %0.4/ay (kötü %10: %-0.5), düşüş %7.8, kasa x1.04, en kötü ay %-4.7, artı ay 4/9 · likidasyon 0
+  R6 R4, risk %3: öğr %-0.5/ay (kötü %10: %-2.0), düşüş %21.9, kasa x0.92 | doğr %0.1/ay (kötü %10: %-0.7), düşüş %17.1, kasa x1.01, en kötü ay %-13.2, artı ay 4/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-2.0/ay (kötü %10: %-2.7), düşüş %26.1, kasa x0.72 | doğr %1.4/ay (kötü %10: %0.8), düşüş %7.4, kasa x1.13, en kötü ay %-7.8, artı ay 5/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-0.3/ay (kötü %10: %-1.9), düşüş %27.0, kasa x0.95 | doğr %3.1/ay (kötü %10: %2.5), düşüş %11.4, kasa x1.31, en kötü ay %-11.4, artı ay 6/9 · likidasyon 1
+
+4h · A2 EMA99 dokunup doğru tarafta kapanış · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 14989 işlem (7960 long), ortalama %0.132, kazanan %23.6
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %2.9/ay (kötü %10: %1.0), düşüş %29.6, kasa x1.57 | doğr %1.0/ay (kötü %10: %-1.2), düşüş %20.6, kasa x1.09, en kötü ay %-22.5, artı ay 5/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %2.3/ay (kötü %10: %1.5), düşüş %18.8, kasa x1.44 | doğr %1.5/ay (kötü %10: %-0.8), düşüş %15.6, kasa x1.14, en kötü ay %-17.0, artı ay 5/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %2.0/ay (kötü %10: %-0.1), düşüş %20.9, kasa x1.38 | doğr %1.4/ay (kötü %10: %-1.4), düşüş %16.6, kasa x1.14, en kötü ay %-16.6, artı ay 5/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %1.8/ay (kötü %10: %-0.4), düşüş %16.8, kasa x1.33 | doğr %0.2/ay (kötü %10: %-1.1), düşüş %13.1, kasa x1.02, en kötü ay %-12.2, artı ay 4/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %0.9/ay (kötü %10: %0.5), düşüş %16.1, kasa x1.16 | doğr %1.9/ay (kötü %10: %-0.2), düşüş %12.0, kasa x1.18, en kötü ay %-10.3, artı ay 5/9 · likidasyon 0
+  R5 R4, risk %1: öğr %1.0/ay (kötü %10: %0.6), düşüş %9.1, kasa x1.17 | doğr %1.6/ay (kötü %10: %-0.2), düşüş %7.1, kasa x1.15, en kötü ay %-6.3, artı ay 5/9 · likidasyon 0
+  R6 R4, risk %3: öğr %0.3/ay (kötü %10: %-0.4), düşüş %23.3, kasa x1.05 | doğr %1.2/ay (kötü %10: %-0.1), düşüş %14.2, kasa x1.11, en kötü ay %-11.1, artı ay 5/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %1.3/ay (kötü %10: %0.1), düşüş %17.0, kasa x1.24 | doğr %1.7/ay (kötü %10: %-0.5), düşüş %11.0, kasa x1.16, en kötü ay %-11.4, artı ay 6/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %2.7/ay (kötü %10: %1.2), düşüş %17.9, kasa x1.52 | doğr %0.8/ay (kötü %10: %0.7), düşüş %12.0, kasa x1.07, en kötü ay %-12.0, artı ay 5/9 · likidasyon 0
+
+4h · B1 kırılan tepe/dibe limit · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 8862 işlem (4701 long), ortalama %0.208, kazanan %44.8
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %-2.5/ay (kötü %10: %-4.0), düşüş %62.5, kasa x0.67 | doğr %2.4/ay (kötü %10: %1.7), düşüş %13.6, kasa x1.24, en kötü ay %-13.3, artı ay 6/9 · likidasyon 1
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %0.6/ay (kötü %10: %-0.3), düşüş %43.0, kasa x1.10 | doğr %3.4/ay (kötü %10: %2.3), düşüş %12.0, kasa x1.36, en kötü ay %-10.9, artı ay 5/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %2.3/ay (kötü %10: %1.7), düşüş %43.9, kasa x1.43 | doğr %5.3/ay (kötü %10: %2.7), düşüş %11.0, kasa x1.59, en kötü ay %-11.2, artı ay 6/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %1.7/ay (kötü %10: %0.7), düşüş %28.7, kasa x1.30 | doğr %2.7/ay (kötü %10: %1.1), düşüş %10.4, kasa x1.27, en kötü ay %-10.4, artı ay 6/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %0.9/ay (kötü %10: %-0.1), düşüş %20.6, kasa x1.15 | doğr %2.3/ay (kötü %10: %1.5), düşüş %7.6, kasa x1.23, en kötü ay %-6.2, artı ay 5/9 · likidasyon 0
+  R5 R4, risk %1: öğr %0.7/ay (kötü %10: %0.0), düşüş %11.2, kasa x1.13 | doğr %2.7/ay (kötü %10: %1.7), düşüş %3.1, kasa x1.27, en kötü ay %-2.9, artı ay 6/9 · likidasyon 0
+  R6 R4, risk %3: öğr %1.8/ay (kötü %10: %0.1), düşüş %24.9, kasa x1.34 | doğr %3.9/ay (kötü %10: %3.1), düşüş %8.0, kasa x1.41, en kötü ay %-9.2, artı ay 5/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %2.9/ay (kötü %10: %2.3), düşüş %22.9, kasa x1.58 | doğr %5.1/ay (kötü %10: %0.3), düşüş %7.2, kasa x1.57, en kötü ay %-7.1, artı ay 5/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %2.2/ay (kötü %10: %1.9), düşüş %43.8, kasa x1.42 | doğr %3.6/ay (kötü %10: %3.2), düşüş %10.8, kasa x1.37, en kötü ay %-11.3, artı ay 6/9 · likidasyon 1
+
+4h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 10237 işlem (5412 long), ortalama %0.177, kazanan %34.6
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %4.8/ay (kötü %10: %2.5), düşüş %32.1, kasa x2.13 | doğr %-1.6/ay (kötü %10: %-5.3), düşüş %29.9, kasa x0.86, en kötü ay %-28.7, artı ay 4/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %5.0/ay (kötü %10: %4.0), düşüş %22.8, kasa x2.17 | doğr %-0.4/ay (kötü %10: %-1.6), düşüş %20.7, kasa x0.96, en kötü ay %-22.6, artı ay 4/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %4.3/ay (kötü %10: %3.4), düşüş %28.0, kasa x1.95 | doğr %0.1/ay (kötü %10: %-0.4), düşüş %18.5, kasa x1.01, en kötü ay %-16.7, artı ay 4/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %3.3/ay (kötü %10: %2.5), düşüş %19.7, kasa x1.68 | doğr %0.0/ay (kötü %10: %-0.7), düşüş %14.7, kasa x1.00, en kötü ay %-15.0, artı ay 4/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %5.7/ay (kötü %10: %3.2), düşüş %13.3, kasa x2.42 | doğr %0.0/ay (kötü %10: %-0.7), düşüş %14.2, kasa x1.00, en kötü ay %-11.2, artı ay 5/9 · likidasyon 0
+  R5 R4, risk %1: öğr %3.2/ay (kötü %10: %1.9), düşüş %5.4, kasa x1.66 | doğr %0.4/ay (kötü %10: %-0.5), düşüş %6.9, kasa x1.04, en kötü ay %-6.3, artı ay 5/9 · likidasyon 0
+  R6 R4, risk %3: öğr %6.9/ay (kötü %10: %4.8), düşüş %17.7, kasa x2.90 | doğr %-0.2/ay (kötü %10: %-0.5), düşüş %17.6, kasa x0.98, en kötü ay %-14.0, artı ay 4/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %6.8/ay (kötü %10: %6.3), düşüş %21.4, kasa x2.86 | doğr %3.7/ay (kötü %10: %1.5), düşüş %16.7, kasa x1.38, en kötü ay %-16.7, artı ay 5/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %6.6/ay (kötü %10: %5.7), düşüş %23.5, kasa x2.77 | doğr %0.1/ay (kötü %10: %-0.9), düşüş %19.0, kasa x1.01, en kötü ay %-19.3, artı ay 3/9 · likidasyon 0
+
+4h · B2 kırılan tepe/dibe dokunup doğru tarafta kapanış · v3: hedef 3 ATR, 4s Lassron dönünce çık
+  sinyal başı (kaldıraç 1): 6161 işlem (3144 long), ortalama %-0.086, kazanan %45.4
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %3.6/ay (kötü %10: %2.9), düşüş %38.3, kasa x1.76 | doğr %-1.8/ay (kötü %10: %-4.7), düşüş %29.8, kasa x0.85, en kötü ay %-18.8, artı ay 4/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %3.5/ay (kötü %10: %1.7), düşüş %31.6, kasa x1.74 | doğr %1.6/ay (kötü %10: %-1.3), düşüş %16.0, kasa x1.15, en kötü ay %-13.6, artı ay 5/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %2.3/ay (kötü %10: %1.9), düşüş %35.9, kasa x1.43 | doğr %1.9/ay (kötü %10: %-0.7), düşüş %13.2, kasa x1.18, en kötü ay %-12.1, artı ay 6/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %1.5/ay (kötü %10: %-0.1), düşüş %25.5, kasa x1.26 | doğr %0.5/ay (kötü %10: %-1.1), düşüş %10.5, kasa x1.04, en kötü ay %-7.9, artı ay 5/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %4.3/ay (kötü %10: %2.2), düşüş %9.4, kasa x1.95 | doğr %0.8/ay (kötü %10: %0.3), düşüş %7.7, kasa x1.07, en kötü ay %-5.4, artı ay 5/9 · likidasyon 0
+  R5 R4, risk %1: öğr %2.1/ay (kötü %10: %1.9), düşüş %5.9, kasa x1.39 | doğr %0.7/ay (kötü %10: %-0.0), düşüş %6.3, kasa x1.06, en kötü ay %-4.8, artı ay 5/9 · likidasyon 0
+  R6 R4, risk %3: öğr %5.3/ay (kötü %10: %3.4), düşüş %16.3, kasa x2.29 | doğr %0.7/ay (kötü %10: %-0.8), düşüş %14.6, kasa x1.06, en kötü ay %-12.8, artı ay 5/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %3.1/ay (kötü %10: %2.7), düşüş %15.8, kasa x1.63 | doğr %-0.5/ay (kötü %10: %-1.5), düşüş %13.0, kasa x0.95, en kötü ay %-9.1, artı ay 3/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %2.0/ay (kötü %10: %-0.6), düşüş %36.8, kasa x1.37 | doğr %-2.4/ay (kötü %10: %-3.1), düşüş %25.7, kasa x0.80, en kötü ay %-21.5, artı ay 4/9 · likidasyon 1
+
+4h · B2 kırılan tepe/dibe dokunup doğru tarafta kapanış · v3 + EMA99 ters tarafta kapanışta çık
+  sinyal başı (kaldıraç 1): 6751 işlem (3478 long), ortalama %0.004, kazanan %35.4
+  R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1: öğr %1.1/ay (kötü %10: %-1.0), düşüş %47.4, kasa x1.19 | doğr %-5.7/ay (kötü %10: %-6.5), düşüş %40.8, kasa x0.59, en kötü ay %-29.9, artı ay 2/9 · likidasyon 0
+  R1 3 işlem, oynaklığa göre büyüklük: günlük 1 ATR hareket kasanın %2'si: öğr %1.4/ay (kötü %10: %1.0), düşüş %30.2, kasa x1.25 | doğr %-1.3/ay (kötü %10: %-2.3), düşüş %22.4, kasa x0.89, en kötü ay %-18.9, artı ay 4/9 · likidasyon 0
+  R2 R1 + günlük %3 zarar limiti: öğr %2.0/ay (kötü %10: %0.3), düşüş %37.1, kasa x1.37 | doğr %-2.2/ay (kötü %10: %-2.6), düşüş %23.8, kasa x0.82, en kötü ay %-21.6, artı ay 4/9 · likidasyon 0
+  R3 R2 + kasa zirveden %15 düşünce yarım boyut: öğr %1.6/ay (kötü %10: %1.0), düşüş %23.8, kasa x1.29 | doğr %-0.9/ay (kötü %10: %-2.1), düşüş %15.9, kasa x0.92, en kötü ay %-12.5, artı ay 3/9 · likidasyon 0
+  R4 R3 + aynı yönde en fazla 2 işlem: öğr %0.9/ay (kötü %10: %0.2), düşüş %18.7, kasa x1.15 | doğr %-1.6/ay (kötü %10: %-2.5), düşüş %13.8, kasa x0.87, en kötü ay %-9.8, artı ay 4/9 · likidasyon 0
+  R5 R4, risk %1: öğr %0.8/ay (kötü %10: %0.3), düşüş %9.5, kasa x1.14 | doğr %-1.1/ay (kötü %10: %-2.2), düşüş %10.1, kasa x0.90, en kötü ay %-7.9, artı ay 3/9 · likidasyon 0
+  R6 R4, risk %3: öğr %1.6/ay (kötü %10: %1.4), düşüş %23.9, kasa x1.29 | doğr %-1.8/ay (kötü %10: %-3.3), düşüş %16.6, kasa x0.85, en kötü ay %-14.0, artı ay 4/9 · likidasyon 0
+  R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %3.4/ay (kötü %10: %3.0), düşüş %23.1, kasa x1.71 | doğr %-1.1/ay (kötü %10: %-1.5), düşüş %16.7, kasa x0.91, en kötü ay %-16.8, artı ay 3/9 · likidasyon 0
+  R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %4.3/ay (kötü %10: %3.1), düşüş %27.7, kasa x1.95 | doğr %-3.9/ay (kötü %10: %-4.6), düşüş %29.8, kasa x0.70, en kötü ay %-26.5, artı ay 3/9 · likidasyon 0
+
+SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural
+  SEÇİLEN: 1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1
+    öğr %14.4/ay, düşüş %22.8 | doğr %0.5/ay (kötü %10: %-3.9), düşüş %23.8, kasa x1.04, artı ay 4/9
+  Öğrenmede artı olan 86/216 kombinasyonun 40 tanesi doğrulamada da artı.
+
+ÖĞRENMEYE GÖRE İLK 15 (düşüş sınırı yok):
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R0: öğr %14.4/ay (düşüş %22.8) | doğr %0.5/ay (düşüş %23.8)
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R8: öğr %9.6/ay (düşüş %18.0) | doğr %-0.4/ay (düşüş %19.0)
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R6: öğr %9.2/ay (düşüş %10.5) | doğr %-2.2/ay (düşüş %25.9)
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R1: öğr %8.8/ay (düşüş %22.8) | doğr %-1.9/ay (düşüş %34.2)
+  1h · B1 kırılan tepe/dibe limit · v3: hedef 3 ATR, 4s Lassron dönünce çık · R0: öğr %8.6/ay (düşüş %28.3) | doğr %-2.3/ay (düşüş %31.3)
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R2: öğr %8.5/ay (düşüş %23.8) | doğr %-1.2/ay (düşüş %26.7)
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R7: öğr %7.9/ay (düşüş %20.6) | doğr %-1.8/ay (düşüş %27.4)
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R3: öğr %7.6/ay (düşüş %18.1) | doğr %-1.9/ay (düşüş %21.9)
+  1h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R4: öğr %6.9/ay (düşüş %8.1) | doğr %-1.9/ay (düşüş %20.5)
+  4h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R6: öğr %6.9/ay (düşüş %17.7) | doğr %-0.2/ay (düşüş %17.6)
+  4h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R7: öğr %6.8/ay (düşüş %21.4) | doğr %3.7/ay (düşüş %16.7)
+  4h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R8: öğr %6.6/ay (düşüş %23.5) | doğr %0.1/ay (düşüş %19.0)
+  4h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R4: öğr %5.7/ay (düşüş %13.3) | doğr %0.0/ay (düşüş %14.2)
+  4h · B2 kırılan tepe/dibe dokunup doğru tarafta kapanış · v3: hedef 3 ATR, 4s Lassron dönünce çık · R6: öğr %5.3/ay (düşüş %16.3) | doğr %0.7/ay (düşüş %14.6)
+  4h · B1 kırılan tepe/dibe limit · v3 + EMA99 ters tarafta kapanışta çık · R1: öğr %5.0/ay (düşüş %22.8) | doğr %-0.4/ay (düşüş %20.7)
+
+Atlanan: 0GUSDT: veri az | 4USDT: veri az | AGTUSDT: veri az | APLDUSDT: veri az | BABYUSDT: veri az | DOTECOUSDT: veri az | FOXCONNUSDT: veri az | GLMUSDT: veri az | GWEIUSDT: veri az | IWMUSDT: veri az | IDOLUSDT: veri az | KITEUSDT: veri az | MELIUSDT: veri az | MOONSHOTUSDT: veri az | NATGASUSDT: veri az | NOWUSDT: veri az | PATHUSDT: veri az | POLUSDT: veri az | PYPLUSDT: veri az | SHOPUSDT: veri az
