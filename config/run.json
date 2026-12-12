@@ -1,9 +1,8 @@
 {
- "mode": "bbdip",
+ "mode": "ema99",
  "shards": 20,
  "allListed": true,
- "pickFile": "mm_pick_bb.json",
- "days": 730,
- "end": "2023-12-01T00:00:00Z",
- "tag": "bbdip_2022_2023"
+ "days": 640,
+ "end": "2021-12-01T00:00:00Z",
+ "tag": "ema99_2020_2021"
 }
