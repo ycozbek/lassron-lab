@@ -1,0 +1,8 @@
+{
+ "not": "2020-01 → 2021-12 dönemi hiç incelenmedi. Bu dönemde sınanacak adaylar, o döneme bakılmadan önce kaydedildi (2026-12-12).",
+ "adaylar": [
+  {"mod": "ema99", "varyant": "4h · A1 EMA99 seviyesine limit · v3 + EMA99 ters tarafta kapanışta çık", "kural": "R6", "neden": "EMA99 testinin ön kayıtlı seçimi"},
+  {"mod": "bbdip", "varyant": "4h · BB 20/2,5 · L alt banda limit · stop EMA99 dokunuş · kâr: v3 (3 ATR + Lassron)", "kural": "R2", "neden": "Sonuçlara bakıldıktan sonra fark edildi (dört dönemde de artı); seçim önyargısı riski var, bu yüzden yeni dönemde sınanmalı"}
+ ],
+ "basari_olcutu": "Her iki aday için 2020-01 → 2021-12 aylık bileşik getirisi artı ve en büyük düşüş %30'un altında"
+}
