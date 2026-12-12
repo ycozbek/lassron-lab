@@ -10,6 +10,10 @@ const K = +process.argv[2];
 const plan = JSON.parse(fs.readFileSync(process.env.PLAN || 'work/plan.json', 'utf8'));
 const OUT = process.env.OUT || 'work/out';
 fs.mkdirSync(OUT, { recursive: true });
+if (plan.cfg && plan.cfg.mode === 'bbdip') {
+  require('./bbdip.js')(K, plan).catch(e => { fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, error: String(e && e.stack || e) })); console.error(e); process.exitCode = 1; });
+  return;
+}
 if (plan.cfg && plan.cfg.mode === 'ema99') {
   require('./ema99.js')(K, plan).catch(e => { fs.writeFileSync(`${OUT}/shard_${K}.json`, JSON.stringify({ shard: K, error: String(e && e.stack || e) })); console.error(e); process.exitCode = 1; });
   return;

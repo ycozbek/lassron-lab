@@ -1,0 +1,6 @@
+{
+ "not": "Bollinger dip alımı (EMA99 üstü) ön kaydı. Sonuçlar görülmeden önce yazıldı (2026-12-12).",
+ "kurallar": "Long: fiyat EMA99 üstünde, alt Bollinger bandına iniş (limit ya da dokunup üstünde kapanış); stop EMA99'a dokunuş. Short tersi. Kâr: v3 (3 ATR + 4s Lassron) ya da karşı bant. Yasin'in 2026-12-12 tarifi.",
+ "secim_kurali": "24 varyant x 9 kasa kuralı içinden: 3 yıllık çalışmanın öğrenme döneminde en büyük düşüşü %30'u geçmeyenler arasında aylık bileşik getirisi en yüksek olan. 2021-12 → 2023-12 sınamasında aynı varyant ve kural raporlanır.",
+ "maliyet": "piyasa emri ve stop %0,05 + %0,03 kayma, limit/hedef %0,02; gerçek funding; aynı mumda stop ve hedef → stop"
+}
