@@ -290,9 +290,9 @@ Her kural 10 farklı rastgele sinyal sırasıyla denendi; değerler ortanca, "k�
   R7 10 işlem, risk %1, günlük limit, düşüş freni, aynı yönde en fazla 7: öğr %-2.0/ay (kötü %10: %-2.1), düşüş %28.9, kasa x0.73 | doğr %0.0/ay (kötü %10: %-0.1), düşüş %12.8, kasa x1.00, en kötü ay %-7.7, artı ay 3/9 · likidasyon 0
   R8 10 işlem, kasanın 1/10'u, kaldıraç 1: öğr %-3.9/ay (kötü %10: %-4.2), düşüş %47.4, kasa x0.53 | doğr %0.3/ay (kötü %10: %-0.2), düşüş %23.9, kasa x1.03, en kötü ay %-13.7, artı ay 4/9 · likidasyon 0
 
-SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural
-  SEÇİLEN: 1h · BB 20/2,5 · L alt banda limit · stop EMA99 dokunuş · kâr: karşı bant · R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1
-    öğr %5.6/ay, düşüş %23.5 | doğr %4.6/ay (kötü %10: %3.5), düşüş %11.1, kasa x1.49, artı ay 6/9
+SEÇİM KURALI: öğrenme döneminde en büyük düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant + kural (3 yıllık çalışmadan sabitlendi)
+  SEÇİLEN: 4h · BB 20/2,5 · K banda değip üstünde kapanış · stop EMA99 dokunuş · kâr: v3 (3 ATR + Lassron) · R0 Senin bot: 3 işlem, kasanın 1/3'ü, kaldıraç 1
+    öğr %-6.1/ay, düşüş %67.0 | doğr %-2.2/ay (kötü %10: %-3.1), düşüş %32.6, kasa x0.82, artı ay 3/9
   Öğrenmede artı olan 46/216 kombinasyonun 32 tanesi doğrulamada da artı.
 
 ÖĞRENMEYE GÖRE İLK 15 (düşüş sınırı yok):
