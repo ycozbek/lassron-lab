@@ -1,9 +1,9 @@
 {
- "mode": "bbdip",
+ "mode": "most",
  "shards": 20,
  "allListed": true,
- "pickFile": "mm_pick_bb2.json",
- "days": 640,
- "end": "2021-12-01T00:00:00Z",
- "tag": "bbdip_2020_2021"
+ "pickFile": "mm_pick_most.json",
+ "days": 1095,
+ "end": "2026-12-01T00:00:00Z",
+ "tag": "most_3yil"
 }
