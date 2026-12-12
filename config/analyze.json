@@ -1,9 +1,9 @@
 {
- "run_id": 48893976664,
+ "run_id": 48950977852,
  "slots": 3,
  "usd": 10,
  "leverage": 1,
  "export_v0": true,
  "export_all": true,
- "not": "4s adaylar sınaması, sabitlenmiş kasa seçimiyle"
+ "not": "Bollinger dip sınaması, sabitlenmiş seçimle"
 }
