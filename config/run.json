@@ -1,91 +1,9 @@
 {
- "mode": "scan2",
+ "mode": "bbdip",
  "shards": 20,
  "allListed": true,
- "prices": false,
- "configs": [
-  {
-   "id": "T13",
-   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön",
-   "t": 1,
-   "e": 19,
-   "f": 1,
-   "x": 2,
-   "dd": 1,
-   "train_t": 9.57,
-   "hold_bars": 11.3
-  },
-  {
-   "id": "T09",
-   "name": "4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
-   "t": 1,
-   "e": 19,
-   "f": 3,
-   "x": 1,
-   "dd": 1,
-   "train_t": 10.07,
-   "hold_bars": 12.8
-  },
-  {
-   "id": "T14",
-   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön",
-   "t": 1,
-   "e": 13,
-   "f": 0,
-   "x": 1,
-   "dd": 1,
-   "train_t": 9.53,
-   "hold_bars": 13.2
-  },
-  {
-   "id": "T16",
-   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
-   "t": 1,
-   "e": 13,
-   "f": 1,
-   "x": 1,
-   "dd": 1,
-   "train_t": 9.24,
-   "hold_bars": 13.2
-  },
-  {
-   "id": "T02",
-   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön",
-   "t": 1,
-   "e": 19,
-   "f": 1,
-   "x": 1,
-   "dd": 1,
-   "train_t": 12.44,
-   "hold_bars": 12.9
-  }
- ],
- "variants": [
-  {
-   "id": "T13",
-   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X3 ATR hedef 2 / stop 2 | iki yön"
-  },
-  {
-   "id": "T09",
-   "name": "4h | E20 Lassron renk dönüşü | F3 üst zaman dilimi EMA50 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
-  },
-  {
-   "id": "T14",
-   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F0 filtre yok | X2 ATR hedef 3 / stop 1,5 | iki yön"
-  },
-  {
-   "id": "T16",
-   "name": "4h | E14 Ichimoku TK kesişimi bulut üstünde | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
-  },
-  {
-   "id": "T02",
-   "name": "4h | E20 Lassron renk dönüşü | F1 EMA200 yönünde | X2 ATR hedef 3 / stop 1,5 | iki yön"
-  }
- ],
- "rules": [],
- "mm": true,
- "pickFile": "mm_pick_4s.json",
- "days": 730,
- "end": "2023-12-01T00:00:00Z",
- "tag": "aday4_2022_2023"
+ "pickFile": "mm_pick_bb.json",
+ "days": 1095,
+ "end": "2026-12-01T00:00:00Z",
+ "tag": "bbdip_3yil"
 }
