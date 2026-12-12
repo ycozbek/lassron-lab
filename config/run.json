@@ -3,7 +3,7 @@
  "shards": 20,
  "allListed": true,
  "pickFile": "mm_pick_bb.json",
- "days": 1095,
- "end": "2026-12-01T00:00:00Z",
- "tag": "bbdip_3yil"
+ "days": 730,
+ "end": "2023-12-01T00:00:00Z",
+ "tag": "bbdip_2022_2023"
 }
