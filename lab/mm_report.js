@@ -108,6 +108,19 @@ function core(A, N, variants, coins, skipped, plan, RES) {
     });
     L.push('');
   });
+  // Coin bazında döküm (ilk varyant, sinyal başı, kaldıraç 1): büyük coinler + en iyi/en kötü 10 (en az 20 işlem)
+  if (variants && variants.length) {
+    const per = new Map(); for (let i = 0; i < N; i++) { if (A.v[i] !== 0 || A.vol[i] < VOLMIN || A.age[i] < AGEMIN) continue; const c = coins[A.coin[i]]; const o = per.get(c) || { n: 0, s: 0, w: 0, a: 0, as: 0 }; o.n++; o.s += A.ret[i]; if (A.ret[i] > 0) o.w++; if (A.et[i] < cutM) { o.a++; o.as += A.ret[i]; } per.set(c, o); }
+    const fmtc = ([c, o]) => `${c} ${o.n} işlem ort %${(o.s / o.n * 100).toFixed(2)} kazanan %${Math.round(o.w / o.n * 100)}`;
+    L.push('COİN BAZINDA · ' + variants[0] + ' · sinyal başı, kaldıraç 1, tüm dönem');
+    const MAJ = ['BTCUSDT', 'ETHUSDT', 'SOLUSDT', 'BNBUSDT', 'XRPUSDT', 'DOGEUSDT', 'ADAUSDT', 'AVAXUSDT', 'LINKUSDT', 'SUIUSDT', 'LTCUSDT', 'TRXUSDT'];
+    L.push('  büyükler: ' + MAJ.filter(c => per.has(c)).map(c => fmtc([c, per.get(c)])).join(' · '));
+    const ok = [...per.entries()].filter(([, o]) => o.n >= 20).sort((x, y) => y[1].s / y[1].n - x[1].s / x[1].n);
+    L.push(`  en az 20 işlemi olan ${ok.length} coinin ${ok.filter(([, o]) => o.s > 0).length} tanesi artıda.`);
+    L.push('  en iyi 10: ' + ok.slice(0, 10).map(fmtc).join(' · '));
+    L.push('  en kötü 10: ' + ok.slice(-10).reverse().map(fmtc).join(' · '));
+    L.push('');
+  }
   // Ön kayıtlı seçim: öğrenmede düşüşü %30'u geçmeyenler içinde aylık getirisi en yüksek varyant+kural
   let pick = null;
   try { const f = path.join(process.cwd(), 'config', cfg.pickFile || 'mm_pick.json'); if (fs.existsSync(f)) pick = JSON.parse(fs.readFileSync(f, 'utf8')).pick; } catch (e) { }

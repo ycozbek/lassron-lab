@@ -1,0 +1,6 @@
+{
+ "not": "MOST (4s) + RSI 15dk < 30 long ön kaydı. Sonuçlar görülmeden önce yazıldı (2026-12-12).",
+ "kurallar": "Yasin'in tarifi: MOST 4 saatlikte yukarı yöndeyken 15 dakikalık RSI(14) 30'un altına inince long. Karşılaştırma: RSI 30'un üstüne geri dönünce giriş; MOST EMA(3,%2) ve VAR(3,%2); çıkış v3 (3 ATR + MOST dönüşü) ya da yalnızca MOST dönüşü. Yalnızca long.",
+ "secim_kurali": "8 varyant x 9 kasa kuralı içinden: 3 yıllık çalışmanın öğrenme döneminde en büyük düşüşü %30'u geçmeyenler arasında aylık bileşik getirisi en yüksek olan. 2021-12 → 2023-12 ve 2020-03 → 2021-12 sınamalarında aynı varyant ve kural raporlanır.",
+ "not_ayarlar": "MOST ayarları (uzunluk 3, yüzde 2) yaygın varsayılan; Yasin'in TradingView'daki ayarlarıyla aynı olduğu doğrulanmalı."
+}
